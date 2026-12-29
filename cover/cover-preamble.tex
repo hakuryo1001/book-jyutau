@@ -1,0 +1,24 @@
+% -----------------------------------------------------------------------------
+% Cover preamble: imports shared fonts/ruby/jyutcitzi. No \documentclass.
+% -----------------------------------------------------------------------------
+
+\usepackage{ctex}
+\IfFileExists{../latex-jyutcitzi/load.tex}{%
+  \input{../latex-jyutcitzi/load.tex}%
+}{%
+  \IfFileExists{../../latex-jyutcitzi/load.tex}{%
+    \input{../../latex-jyutcitzi/load.tex}%
+  }{%
+    \IfFileExists{../../../latex-jyutcitzi/load.tex}{%
+      \input{../../../latex-jyutcitzi/load.tex}%
+    }{%
+      \input{../../../../latex-jyutcitzi/load.tex}%
+    }%
+  }%
+}
+\IfFileExists{../preamble/fonts-and-ruby.tex}{%
+  \input{../preamble/fonts-and-ruby.tex}%
+}{%
+  \input{preamble/fonts-and-ruby.tex}%
+}
+\renewcommand{\ruby}[2]{\origRuby{#1}{\jcz{\rubyfont #2}}}

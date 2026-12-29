@@ -1,0 +1,52 @@
+% *-----------------------------------------------------------------------*
+% | Fonts, ruby, jyutcitzi, and common packages (shared with cover)        |
+% *-----------------------------------------------------------------------*
+\input{preamble/fonts-and-ruby.tex}
+
+\input{styles/numerals.tex}
+\input{styles/idc.tex}
+\input{styles/jyutau-macros.tex}
+
+\renewcommand{\contentsname}{目錄}
+\setcounter{secnumdepth}{0}
+\setcounter{tocdepth}{2}
+\usepackage{tocloft}
+\renewcommand{\cftchapfont}{\Large\bfseries}
+\renewcommand{\cftchappagefont}{\Large\bfseries}
+\renewcommand{\cftchapnumwidth}{3em}
+\renewcommand{\cftchapleader}{\cftdotfill{\cftsecdotsep}}
+\renewcommand{\cftchapaftersnum}{\quad}
+\setlength{\cftsecindent}{1.5em}
+\setlength{\cftsubsecindent}{3.0em}
+
+\makeatletter
+\renewcommand{\numberline}[1]{}
+\makeatother
+
+\usepackage{makeidx}
+\makeindex
+
+\usepackage{titlesec}
+\titleformat{\chapter}[block]
+  {\Huge\bfseries}
+  {}
+  {0em}
+  {\Huge}
+\titleformat{\section}
+  {\Large\bfseries}
+  {}
+  {0em}
+  {}
+\titleformat{\subsection}
+  {\large\bfseries}
+  {}
+  {0em}
+  {}
+
+\makeatletter
+\renewcommand\chapter{\if@openright\cleardoublepage\else\clearpage\fi
+  \thispagestyle{plain}%
+  \global\@topnum\z@
+  \@afterindentfalse
+  \secdef\@chapter\@schapter}
+\makeatother

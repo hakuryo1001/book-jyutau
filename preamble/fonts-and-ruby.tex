@@ -1,0 +1,114 @@
+% -----------------------------------------------------------------------------
+% Shared fonts, ruby, jyutcitzi, and common packages. No \documentclass.
+% Load ctex (or equivalent) before including this file.
+% Used by: preamble/main.tex (book) and cover/cover-preamble.tex.
+% -----------------------------------------------------------------------------
+
+% Latin face. Uncomment exactly one \setmainfont block.
+\setmainfont{SourceSerif4}[
+  Extension = .otf,
+  UprightFont = *-Regular,
+  ItalicFont = *-RegularIt,
+  BoldFont = *-Bold,
+  BoldItalicFont = *-BoldIt,
+  Ligatures = TeX,
+]
+% \setmainfont{EBGaramond}[
+%   Extension = .otf,
+%   UprightFont = *-Regular,
+%   ItalicFont = *-Italic,
+%   BoldFont = *-Bold,
+%   BoldItalicFont = *-BoldItalic,
+%   Ligatures = TeX,
+% ]
+\setsansfont{texgyreheros}[
+  Extension = .otf,
+  UprightFont = *-regular,
+  ItalicFont = *-italic,
+  BoldFont = *-bold,
+  BoldItalicFont = *-bolditalic,
+  Ligatures = TeX,
+  Scale = MatchLowercase,
+]
+\setmonofont{texgyrecursor}[
+  Extension = .otf,
+  UprightFont = *-regular,
+  ItalicFont = *-italic,
+  BoldFont = *-bold,
+  BoldItalicFont = *-bolditalic,
+  Scale = MatchLowercase,
+]
+\setCJKmainfont{BabelStone Han}
+\xeCJKDeclareCharClass{Default}{"2010 -> "2027, "2032 -> "2037}
+
+% Jyutcitzi Johab faces.
+\IfFileExists{../latex-jyutcitzi/load.tex}{%
+  \input{../latex-jyutcitzi/load.tex}%
+}{%
+  \IfFileExists{../../latex-jyutcitzi/load.tex}{%
+    \input{../../latex-jyutcitzi/load.tex}%
+  }{%
+    \IfFileExists{../../../latex-jyutcitzi/load.tex}{%
+      \input{../../../latex-jyutcitzi/load.tex}%
+    }{%
+      \input{../../../../latex-jyutcitzi/load.tex}%
+    }%
+  }%
+}
+\setCJKsansfont{BabelStone Han}
+
+\makeatletter
+\newif\ifjyutabatang
+\jyutabatangfalse
+\def\jyutabatangpath{}%
+\openin\@inputcheck=fonts/batang.ttf
+\ifeof\@inputcheck\else
+  \jyutabatangtrue
+  \def\jyutabatangpath{fonts/}%
+\fi
+\closein\@inputcheck
+\ifjyutabatang\else
+  \openin\@inputcheck=../fonts/batang.ttf
+  \ifeof\@inputcheck\else
+    \jyutabatangtrue
+    \def\jyutabatangpath{../fonts/}%
+  \fi
+  \closein\@inputcheck
+\fi
+\ifjyutabatang\else
+  \openin\@inputcheck=../book-poems/submodules/fonts/batang.ttf
+  \ifeof\@inputcheck\else
+    \jyutabatangtrue
+    \def\jyutabatangpath{../book-poems/submodules/fonts/}%
+  \fi
+  \closein\@inputcheck
+\fi
+\ifjyutabatang
+  \newfontfamily{\batang}{batang}[Path = \jyutabatangpath, Extension = .ttf]
+  \newCJKfontfamily\koreanfont{Batang}[Path = \jyutabatangpath, Extension = .ttf]%
+\fi
+\makeatother
+
+\setlength{\parindent}{1.5em}
+\setlength{\parskip}{0.45em}
+\frenchspacing
+\usepackage{microtype}
+
+\usepackage{enumitem}
+\usepackage{amsmath}
+\usepackage{amssymb}
+
+\usepackage{graphicx}
+\usepackage{array}
+\usepackage{tabularx}
+\usepackage{tabularray}
+\usepackage{longtable}
+\usepackage{float}
+\usepackage[table,xcdraw]{xcolor}
+
+\usepackage{ruby}
+\newcommand{\rubyfont}{\fontsize{7}{30}\selectfont}
+\let\origRuby\ruby
+\renewcommand{\ruby}[2]{\origRuby{#1}{{\rubyfont #2}}}
+
+\renewcommand{\figurename}{圗}

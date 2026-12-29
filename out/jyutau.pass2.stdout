@@ -1,0 +1,1089 @@
+This is XeTeX, Version 3.141592653-2.6-0.999998 (TeX Live 2026) (preloaded format=xelatex)
+ restricted \write18 enabled.
+entering extended mode
+(./jyutau.tex
+LaTeX2e <2025-11-01>
+L3 programming layer <2026-01-19>
+(/usr/local/texlive/2026/texmf-dist/tex/latex/base/book.cls
+Document Class: book 2025/01/22 v1.4n Standard LaTeX document class
+(/usr/local/texlive/2026/texmf-dist/tex/latex/base/bk12.clo))
+(/usr/local/texlive/2026/texmf-dist/tex/latex/geometry/geometry.sty
+(/usr/local/texlive/2026/texmf-dist/tex/latex/graphics/keyval.sty)
+(/usr/local/texlive/2026/texmf-dist/tex/generic/iftex/ifvtex.sty
+(/usr/local/texlive/2026/texmf-dist/tex/generic/iftex/iftex.sty)))
+(/usr/local/texlive/2026/texmf-dist/tex/latex/base/inputenc.sty
+
+Package inputenc Warning: inputenc package ignored with utf8 based engines.
+
+) (/usr/local/texlive/2026/texmf-dist/tex/latex/ctex/ctex.sty
+(/usr/local/texlive/2026/texmf-dist/tex/latex/l3kernel/expl3.sty
+(/usr/local/texlive/2026/texmf-dist/tex/latex/l3backend/l3backend-xetex.def))
+(/usr/local/texlive/2026/texmf-dist/tex/latex/ctex/ctexhook.sty)
+(/usr/local/texlive/2026/texmf-dist/tex/latex/ctex/ctexpatch.sty)
+(/usr/local/texlive/2026/texmf-dist/tex/latex/base/fix-cm.sty
+(/usr/local/texlive/2026/texmf-dist/tex/latex/base/ts1enc.def))
+(/usr/local/texlive/2026/texmf-dist/tex/latex/ctex/config/ctexopts.cfg)
+(/usr/local/texlive/2026/texmf-dist/tex/latex/ctex/engine/ctex-engine-xetex.def
+(/usr/local/texlive/2026/texmf-dist/tex/xelatex/xecjk/xeCJK.sty
+(/usr/local/texlive/2026/texmf-dist/tex/latex/l3packages/xtemplate/xtemplate.st
+y) (/usr/local/texlive/2026/texmf-dist/tex/latex/fontspec/fontspec.sty
+(/usr/local/texlive/2026/texmf-dist/tex/latex/l3packages/xparse/xparse.sty)
+(/usr/local/texlive/2026/texmf-dist/tex/latex/fontspec/fontspec-xetex.sty
+(/usr/local/texlive/2026/texmf-dist/tex/latex/base/fontenc.sty)
+(/usr/local/texlive/2026/texmf-dist/tex/latex/fontspec/fontspec.cfg)))
+(/usr/local/texlive/2026/texmf-dist/tex/xelatex/xecjk/xeCJK.cfg)))
+(/usr/local/texlive/2026/texmf-dist/tex/latex/zhnumber/zhnumber.sty
+(/usr/local/texlive/2026/texmf-dist/tex/latex/zhnumber/zhnumber-utf8.cfg))
+(/usr/local/texlive/2026/texmf-dist/tex/latex/ctex/scheme/ctex-scheme-chinese.d
+ef (/usr/local/texlive/2026/texmf-dist/tex/latex/ctex/config/ctex-name-utf8.cfg
+)) (/usr/local/texlive/2026/texmf-dist/tex/latex/tools/indentfirst.sty)
+(/usr/local/texlive/2026/texmf-dist/tex/latex/ctex/fontset/ctex-fontset-mac.def
+
+(/usr/local/texlive/2026/texmf-dist/tex/latex/ctex/fontset/ctex-fontset-macold.
+def))) (/usr/local/texlive/2026/texmf-dist/tex/latex/ctex/config/ctex.cfg)
+(/usr/local/texlive/2026/texmf-dist/tex/latex/needspace/needspace.sty)
+(/usr/local/texlive/2026/texmf-dist/tex/latex/fancyhdr/fancyhdr.sty)
+(./preamble/main.tex (./preamble/fonts-and-ruby.tex
+
+Package xeCJK Warning: Redefining CJKfamily `\CJKrmdefault' (STSong(0)).
+
+(../latex-jyutcitzi/load.tex (../latex-jyutcitzi/johab.tex))
+
+Package xeCJK Warning: Redefining CJKfamily `\CJKsfdefault' (STXihei).
+
+(/usr/local/texlive/2026/texmf-dist/tex/latex/microtype/microtype.sty
+(/usr/local/texlive/2026/texmf-dist/tex/latex/etoolbox/etoolbox.sty)
+(/usr/local/texlive/2026/texmf-dist/tex/latex/microtype/microtype-xetex.def)
+(/usr/local/texlive/2026/texmf-dist/tex/latex/microtype/microtype.cfg))
+(/usr/local/texlive/2026/texmf-dist/tex/latex/enumitem/enumitem.sty)
+(/usr/local/texlive/2026/texmf-dist/tex/latex/amsmath/amsmath.sty
+For additional information on amsmath, use the `?' option.
+(/usr/local/texlive/2026/texmf-dist/tex/latex/amsmath/amstext.sty
+(/usr/local/texlive/2026/texmf-dist/tex/latex/amsmath/amsgen.sty))
+(/usr/local/texlive/2026/texmf-dist/tex/latex/amsmath/amsbsy.sty)
+(/usr/local/texlive/2026/texmf-dist/tex/latex/amsmath/amsopn.sty))
+(/usr/local/texlive/2026/texmf-dist/tex/latex/amsfonts/amssymb.sty
+(/usr/local/texlive/2026/texmf-dist/tex/latex/amsfonts/amsfonts.sty))
+(/usr/local/texlive/2026/texmf-dist/tex/latex/graphics/graphicx.sty
+(/usr/local/texlive/2026/texmf-dist/tex/latex/graphics/graphics.sty
+(/usr/local/texlive/2026/texmf-dist/tex/latex/graphics/trig.sty)
+(/usr/local/texlive/2026/texmf-dist/tex/latex/graphics-cfg/graphics.cfg)
+(/usr/local/texlive/2026/texmf-dist/tex/latex/graphics-def/xetex.def)))
+(/usr/local/texlive/2026/texmf-dist/tex/latex/tools/array.sty)
+(/usr/local/texlive/2026/texmf-dist/tex/latex/tools/tabularx.sty)
+(/usr/local/texlive/2026/texmf-dist/tex/latex/tabularray/tabularray.sty)
+(/usr/local/texlive/2026/texmf-dist/tex/latex/tools/longtable.sty)
+(/usr/local/texlive/2026/texmf-dist/tex/latex/float/float.sty)
+(/usr/local/texlive/2026/texmf-dist/tex/latex/xcolor/xcolor.sty
+(/usr/local/texlive/2026/texmf-dist/tex/latex/graphics-cfg/color.cfg)
+(/usr/local/texlive/2026/texmf-dist/tex/latex/graphics/mathcolor.ltx))
+(/usr/local/texlive/2026/texmf-dist/tex/latex/colortbl/colortbl.sty)
+(/usr/local/texlive/2026/texmf-dist/tex/latex/ninecolors/ninecolors.sty)
+(/usr/local/texlive/2026/texmf-dist/tex/latex/cjk/texinput/ruby.sty
+
+Package ctexhook Warning: Package `CJK' can not be loaded with `xeCJK'.
+
+)) (./styles/numerals.tex) (./styles/idc.tex) (./styles/jyutau-macros.tex)
+(/usr/local/texlive/2026/texmf-dist/tex/latex/tocloft/tocloft.sty)
+(/usr/local/texlive/2026/texmf-dist/tex/latex/base/makeidx.sty)
+Writing index file jyutau.idx
+(/usr/local/texlive/2026/texmf-dist/tex/latex/titlesec/titlesec.sty))
+(out/jyutau.aux)
+*geometry* driver: auto-detecting
+*geometry* detected driver: xetex
+(./chapters/0-inner-cover.tex) [1] [2] [3]
+
+LaTeX Font Warning: Font shape `TU/BabelStoneHan(0)/b/n' undefined
+(Font)              using `TU/BabelStoneHan(0)/m/n' instead on input line 39.
+
+(out/jyutau.toc (/usr/local/texlive/2026/texmf-dist/tex/latex/amsfonts/umsa.fd)
+ (/usr/local/texlive/2026/texmf-dist/tex/latex/microtype/mt-msa.cfg)
+(/usr/local/texlive/2026/texmf-dist/tex/latex/amsfonts/umsb.fd)
+(/usr/local/texlive/2026/texmf-dist/tex/latex/microtype/mt-msb.cfg)
+(/usr/local/texlive/2026/texmf-dist/tex/latex/microtype/mt-cmr.cfg) [4]
+[5] [6] [7] [8] [9]) [10] [11] (./chapters/2-introduction.tex [12]
+Chapter 1.
+
+Overfull \hbox (1.84152pt too wide) in paragraph at lines 9--9
+[]\TU/SourceSerif4(0)/m/n/12 I cannot hope that in translating for the first ti
+me this small
+
+Overfull \hbox (5.82552pt too wide) in paragraph at lines 9--9
+\TU/SourceSerif4(0)/m/n/12 collection of songs, I have always found the true sh
+ade of mean-
+[13] [14] [15]
+Overfull \hbox (1.25844pt too wide) in paragraph at lines 25--25
+\TU/SourceSerif4(0)/m/n/12 Songs. Sometimes a single epithet recalls the charm 
+and fresh-
+
+Overfull \hbox (14.57843pt too wide) in paragraph at lines 25--25
+\TU/SourceSerif4(0)/m/n/12 could not charm away the tears that suffuse my autum
+n-glancing
+[16]
+Overfull \hbox (4.55844pt too wide) in paragraph at lines 31--31
+\TU/SourceSerif4(0)/m/n/12 scenes the oriole plumes himself on his speech-craft
+ (IV): swal-
+
+Overfull \hbox (15.17445pt too wide) in paragraph at lines 31--31
+\TU/SourceSerif4(0)/m/n/12 the picture is laid in sad autumn, when the elmleave
+s are whirled
+
+Overfull \hbox (15.67041pt too wide) in paragraph at lines 31--31
+\TU/SourceSerif4(0)/m/n/12 flowing autumn waves submerge the red clouds of suns
+et (LXXIV.
+[17]
+Overfull \hbox (1.82242pt too wide) in paragraph at lines 33--33
+\TU/SourceSerif4(0)/m/n/12 stalks of bruised chrysanthemum still bid defiance t
+o the frost-
+[18]
+Overfull \hbox (1.25047pt too wide) in paragraph at lines 41--41
+\TU/SourceSerif4(0)/m/n/12 songs of Greece and Italy, and whose charm has haunt
+ed West-
+
+Overfull \hbox (25.35844pt too wide) in paragraph at lines 41--41
+\TU/SourceSerif4(0)/m/n/12 In China we have left the land of golden, laughter-l
+oving Aphrodite,
+
+Overfull \hbox (4.57043pt too wide) in paragraph at lines 41--41
+\TU/SourceSerif4(0)/m/n/12 Aphrodite. Love the Cup-bearer, his tunic fastened a
+t the shoul-
+[19]
+Overfull \hbox (0.2504pt too wide) in paragraph at lines 43--43
+\TU/SourceSerif4(0)/m/n/12 metaphor the personality of the lover: and, whereas 
+the Greek
+[20]
+Overfull \hbox (1.3264pt too wide) in paragraph at lines 45--45
+[]\TU/SourceSerif4(0)/m/n/12 Accordingly it will be found that the Cantonese Lo
+ve-songs
+
+Overfull \hbox (6.46242pt too wide) in paragraph at lines 45--45
+\TU/SourceSerif4(0)/m/n/12 resemble Hebraic rather than Hellenic love-poetry. I
+n the Song
+[21]
+Overfull \hbox (12.21037pt too wide) in paragraph at lines 47--47
+\TU/SourceSerif4(0)/m/n/12 peach-blossom, the perfume, the vapour, the jewel, t
+he phoenix,
+[22]
+Overfull \hbox (4.81842pt too wide) in paragraph at lines 57--57
+[]\TU/SourceSerif4(0)/m/n/12 The principle of sexual selection does not decide 
+marriages
+
+Overfull \hbox (13.20247pt too wide) in paragraph at lines 59--59
+\TU/SourceSerif4(0)/m/n/12 Many metaphors are indeed so trite that in Chinese t
+hey scarcely
+[23]
+Overfull \hbox (2.56642pt too wide) in paragraph at lines 65--65
+\TU/SourceSerif4(0)/m/n/12 tice of prostitution as a masterpiece of political e
+conomy, mak-
+
+Overfull \hbox (10.48642pt too wide) in paragraph at lines 65--65
+\TU/SourceSerif4(0)/m/n/12 strangers and merchants coming thither from all part
+s of China,
+
+Overfull \hbox (4.51042pt too wide) in paragraph at lines 67--67
+[]\TU/SourceSerif4(0)/m/n/12 Kwun Chung?, dreading lest the silver of the count
+ry should
+[24] [25] [26]
+Overfull \hbox (3.14244pt too wide) in paragraph at lines 77--77
+\TU/SourceSerif4(0)/m/n/12 ine it holds ten thousand thousand words (XXIX). He 
+promised
+
+Overfull \hbox (1.26645pt too wide) in paragraph at lines 77--77
+\TU/SourceSerif4(0)/m/n/12 tips, she reckons that a full half-year has gone by 
+without news
+[27] [28]
+Overfull \hbox (36.36641pt too wide) in paragraph at lines 89--89
+\TU/SourceSerif4(0)/m/n/12 which they are presented through the channels of sen
+se-perceptions,
+
+Overfull \hbox (1.87042pt too wide) in paragraph at lines 89--89
+\TU/SourceSerif4(0)/m/n/12 therefore man can have knowledge of nothing beyond h
+is own
+[29]
+Overfull \hbox (0.4744pt too wide) in paragraph at lines 97--97
+\TU/SourceSerif4(0)/m/n/12 being—intellectual, moral and physical—is extinguish
+ed with-
+[30]
+Overfull \hbox (4.89839pt too wide) in paragraph at lines 99--99
+[]\TU/SourceSerif4(0)/m/n/12 Such was the philosophy of Gautama: atheistic, pes
+simistic,
+[31]
+Overfull \hbox (4.83046pt too wide) in paragraph at lines 105--105
+\TU/SourceSerif4(0)/m/n/12 tonese Songs was ‘to rescue all those who in crossin
+g this world
+
+Overfull \hbox (6.15749pt too wide) in paragraph at lines 105--105
+\TU/SourceSerif4(0)/m/n/12 sense-perception (LXXXV) have become clogged with re
+d mun-
+[32]
+Overfull \hbox (18.09042pt too wide) in paragraph at lines 107--107
+\TU/SourceSerif4(0)/m/n/12 translation of a Buddhist term. The Sanskrit maaifaa
+ayt avalokita-
+
+Overfull \hbox (4.07841pt too wide) in paragraph at lines 107--107
+\TU/SourceSerif4(0)/m/n/12 ing the samdhd and the change of sibilant, subdivide
+ avalohita-
+[33] [34]
+Overfull \hbox (13.44244pt too wide) in paragraph at lines 115--115
+\TU/SourceSerif4(0)/m/n/12 nearly always the shortest in the song and is usuall
+y commenced
+[35] [36] [37]) (./chapters/3-prefaces.tex [38]
+Chapter 2.
+
+Overfull \hbox (7.47446pt too wide) in paragraph at lines 12--12
+[]\TU/SourceSerif4(0)/m/n/12 In the autumn of the year of grace 1828, in the ei
+ghth month,
+[39]
+Overfull \hbox (1.31349pt too wide) in paragraph at lines 14--14
+[]\TU/SourceSerif4(0)/m/n/12 ‘These autumn sounds increase a man’s melancholy! 
+I pray
+
+Overfull \hbox (13.30644pt too wide) in paragraph at lines 16--16
+\TU/SourceSerif4(0)/m/n/12 house, when the white sun sinks westward, displays r
+ed lanterns
+
+Overfull \hbox (3.52641pt too wide) in paragraph at lines 16--16
+\TU/SourceSerif4(0)/m/n/12 pendants: the breath of flowers, instinct with prima
+l life, floats
+
+Overfull \hbox (0.75043pt too wide) in paragraph at lines 16--16
+\TU/SourceSerif4(0)/m/n/12 plump and slender, virtue’s demeanour takes a myriad
+ phases:
+
+Overfull \hbox (12.98645pt too wide) in paragraph at lines 16--16
+\TU/SourceSerif4(0)/m/n/12 Chit lyre: then, flushed with wine, with tingling ea
+rs they change
+
+Overfull \hbox (9.18642pt too wide) in paragraph at lines 16--16
+\TU/SourceSerif4(0)/m/n/12 my liking.—Quoth the retired scholar: ‘When the Lé-l
+ung house-
+[40] [41]
+Overfull \hbox (16.25044pt too wide) in paragraph at lines 23--23
+[]\TU/SourceSerif4(0)/m/n/12 Born and bred in southern villages we ply the coun
+try speech: 
+
+Overfull \hbox (10.7545pt too wide) in paragraph at lines 35--35
+[]\TU/SourceSerif4(0)/m/n/12 The willow catkins are like men: maidens are like 
+the willow-
+
+Overfull \hbox (2.22646pt too wide) in paragraph at lines 41--41
+[]\TU/SourceSerif4(0)/m/n/12 The author pours forth a new song: let not the rea
+der doubt
+[42] [43] [44]
+Overfull \hbox (6.77043pt too wide) in paragraph at lines 99--99
+[]\TU/SourceSerif4(0)/m/n/12 Men say that he merits reading, and compare the ne
+w poem
+[45]
+Overfull \hbox (17.63045pt too wide) in paragraph at lines 128--128
+[]\TU/SourceSerif4(0)/m/n/12 To my grief the startled swan has vanished, leavin
+g no shadow
+[46] [47]
+Overfull \hbox (7.17044pt too wide) in paragraph at lines 166--166
+[]\TU/SourceSerif4(0)/m/n/12 Why fold your hands before Maitreya Buddha, whose 
+mercy
+
+Overfull \hbox (9.52646pt too wide) in paragraph at lines 180--180
+[]\TU/SourceSerif4(0)/m/n/12 No one can sing the song of the ‘Land of Flowers a
+nd Vapour.’
+[48] [49] [50] [51]
+Overfull \hbox (1.2815pt too wide) in paragraph at lines 267--267
+[]\TU/SourceSerif4(0)/m/n/12 I thank my master for cleansing throughly the ears
+ attuned
+[52]
+Overfull \hbox (5.45042pt too wide) in paragraph at lines 302--302
+\TU/SourceSerif4(0)/m/n/12 the chin string adds Z. On the accompanying diagram 
+the notes
+) (./chapters/4-songs.tex [53]
+Chapter 3.
+(./chapters/songs/01.tex
+
+LaTeX Font Warning: Font shape `TU/JyutcitziJohabPMingLiU(0)/b/n' undefined
+(Font)              using `TU/JyutcitziJohabPMingLiU(0)/m/n' instead on input l
+ine 1.
+
+
+Underfull \hbox (badness 10000) in alignment at lines 5--18
+[] []
+ [54] [55]
+Underfull \hbox (badness 10000) in alignment at lines 21--35
+[] []
+ [56]) (./chapters/songs/02.tex [57]
+Underfull \hbox (badness 10000) in alignment at lines 4--18
+[] []
+ [58]) (./chapters/songs/03.tex
+Underfull \hbox (badness 10000) in alignment at lines 3--13
+[] []
+[59] [60]) (./chapters/songs/04.tex
+Underfull \hbox (badness 10000) in alignment at lines 4--21
+[] []
+ [61] [62]) (./chapters/songs/05.tex
+Underfull \hbox (badness 10000) in alignment at lines 4--25
+[] []
+ [63] [64] [65]) (./chapters/songs/06.tex
+Underfull \hbox (badness 10000) in alignment at lines 4--17
+[] []
+ [66] [67]) (./chapters/songs/07.tex
+Underfull \hbox (badness 10000) in alignment at lines 4--17
+[] []
+ [68]) (./chapters/songs/08.tex
+Underfull \hbox (badness 10000) in alignment at lines 4--16
+[] []
+[69] [70]) (./chapters/songs/09.tex
+Underfull \hbox (badness 10000) in alignment at lines 4--15
+[] []
+ [71]) (./chapters/songs/10.tex
+Underfull \hbox (badness 10000) in alignment at lines 4--14
+[] []
+[72]) (./chapters/songs/11.tex [73]
+Underfull \hbox (badness 10000) in alignment at lines 5--25
+[] []
+ [74] [75]
+Underfull \hbox (badness 10000) in alignment at lines 28--43
+[] []
+ [76] [77]
+Underfull \hbox (badness 10000) in alignment at lines 46--59
+[] []
+ [78] [79]
+Underfull \hbox (badness 10000) in alignment at lines 62--79
+[] []
+ [80] [81]
+Underfull \hbox (badness 10000) in alignment at lines 82--95
+[] []
+ [82]) (./chapters/songs/12.tex [83]
+Underfull \hbox (badness 10000) in alignment at lines 5--17
+[] []
+ [84]
+Underfull \hbox (badness 10000) in alignment at lines 20--32
+[] []
+ [85] [86]
+Underfull \hbox (badness 10000) in alignment at lines 35--48
+[] []
+ [87]
+Underfull \hbox (badness 10000) in alignment at lines 51--64
+[] []
+ [88] [89]
+Underfull \hbox (badness 10000) in alignment at lines 67--80
+[] []
+ [90]
+Underfull \hbox (badness 10000) in alignment at lines 83--96
+[] []
+[91] [92]) (./chapters/songs/13.tex
+Underfull \hbox (badness 10000) in alignment at lines 5--22
+[] []
+ [93] [94]
+Underfull \hbox (badness 10000) in alignment at lines 25--38
+[] []
+[95] [96]) (./chapters/songs/14.tex
+Underfull \hbox (badness 10000) in alignment at lines 4--21
+[] []
+ [97] [98]) (./chapters/songs/15.tex
+Underfull \hbox (badness 10000) in alignment at lines 4--16
+[] []
+[99] [100]) (./chapters/songs/16.tex
+Underfull \hbox (badness 10000) in alignment at lines 4--15
+[] []
+ [101]) (./chapters/songs/17.tex
+Underfull \hbox (badness 10000) in alignment at lines 4--26
+[] []
+[102] [103] [104]) (./chapters/songs/18.tex
+Underfull \hbox (badness 10000) in alignment at lines 4--20
+[] []
+ [105] [106]) (./chapters/songs/19.tex
+Underfull \hbox (badness 10000) in alignment at lines 4--16
+[] []
+ [107] [108]) (./chapters/songs/20.tex
+Underfull \hbox (badness 10000) in alignment at lines 4--16
+[] []
+ [109]) (./chapters/songs/21.tex
+Underfull \hbox (badness 10000) in alignment at lines 4--18
+[] []
+[110] [111] [112]) (./chapters/songs/22.tex
+Underfull \hbox (badness 10000) in alignment at lines 4--19
+[] []
+ [113] [114]) (./chapters/songs/23.tex
+Underfull \hbox (badness 10000) in alignment at lines 4--18
+[] []
+ [115]) (./chapters/songs/24.tex [116]
+Underfull \hbox (badness 10000) in alignment at lines 4--20
+[] []
+ [117]) (./chapters/songs/25.tex [118]
+Underfull \hbox (badness 10000) in alignment at lines 4--20
+[] []
+ [119]) (./chapters/songs/26.tex [120]
+Underfull \hbox (badness 10000) in alignment at lines 4--16
+[] []
+ [121]) (./chapters/songs/27.tex
+Underfull \hbox (badness 10000) in alignment at lines 4--20
+[] []
+ [122] [123]) (./chapters/songs/28.tex
+Underfull \hbox (badness 10000) in alignment at lines 4--22
+[] []
+[124] [125]) (./chapters/songs/29.tex [126]
+Underfull \hbox (badness 10000) in alignment at lines 4--17
+[] []
+ [127]) (./chapters/songs/30.tex
+Underfull \hbox (badness 10000) in alignment at lines 4--18
+[] []
+ [128] [129]) (./chapters/songs/31.tex
+Underfull \hbox (badness 10000) in alignment at lines 5--27
+[] []
+ [130] [131] [132]
+Underfull \hbox (badness 10000) in alignment at lines 30--43
+[] []
+ [133]) (./chapters/songs/32.tex
+Underfull \hbox (badness 10000) in alignment at lines 4--19
+[] []
+[134] [135]) (./chapters/songs/33.tex
+Underfull \hbox (badness 10000) in alignment at lines 4--16
+[] []
+[136] [137]) (./chapters/songs/34.tex
+Underfull \hbox (badness 10000) in alignment at lines 4--19
+[] []
+ [138] [139]) (./chapters/songs/35.tex
+Underfull \hbox (badness 10000) in alignment at lines 5--20
+[] []
+ [140] [141]
+Underfull \hbox (badness 10000) in alignment at lines 24--38
+[] []
+ [142] [143]
+Underfull \hbox (badness 10000) in alignment at lines 41--54
+[] []
+ [144]
+Underfull \hbox (badness 10000) in alignment at lines 57--72
+[] []
+ [145] [146]
+Underfull \hbox (badness 10000) in alignment at lines 75--90
+[] []
+ [147]
+Underfull \hbox (badness 10000) in alignment at lines 93--108
+[] []
+[148] [149]) (./chapters/songs/36.tex
+Underfull \hbox (badness 10000) in alignment at lines 4--15
+[] []
+ [150] [151]) (./chapters/songs/37.tex
+Underfull \hbox (badness 10000) in alignment at lines 4--21
+[] []
+ [152] [153]) (./chapters/songs/38.tex
+Underfull \hbox (badness 10000) in alignment at lines 4--21
+[] []
+ [154] [155]) (./chapters/songs/39.tex
+Underfull \hbox (badness 10000) in alignment at lines 4--23
+[] []
+[156] [157] [158]) (./chapters/songs/40.tex
+Underfull \hbox (badness 10000) in alignment at lines 4--19
+[] []
+ [159] [160]) (./chapters/songs/41.tex
+Underfull \hbox (badness 10000) in alignment at lines 4--14
+[] []
+ [161]) (./chapters/songs/42.tex
+Underfull \hbox (badness 10000) in alignment at lines 4--21
+[] []
+ [162] [163]) (./chapters/songs/43.tex
+Underfull \hbox (badness 10000) in alignment at lines 4--18
+[] []
+ [164] [165]) (./chapters/songs/44.tex
+Underfull \hbox (badness 10000) in alignment at lines 4--19
+[] []
+ [166] [167]) (./chapters/songs/45.tex
+Underfull \hbox (badness 10000) in alignment at lines 4--24
+[] []
+ [168] [169]) (./chapters/songs/46.tex
+Underfull \hbox (badness 10000) in alignment at lines 4--26
+[] []
+[170] [171] [172]) (./chapters/songs/47.tex
+Underfull \hbox (badness 10000) in alignment at lines 4--36
+[] []
+ [173] [174] [175] [176]) (./chapters/songs/48.tex [177]
+Underfull \hbox (badness 10000) in alignment at lines 4--15
+[] []
+ [178]) (./chapters/songs/49.tex
+Underfull \hbox (badness 10000) in alignment at lines 4--13
+[] []
+ [179]) (./chapters/songs/50.tex
+Underfull \hbox (badness 10000) in alignment at lines 4--18
+[] []
+ [180] [181]) (./chapters/songs/51.tex
+Underfull \hbox (badness 10000) in alignment at lines 4--16
+[] []
+[182] [183]) (./chapters/songs/52.tex
+Underfull \hbox (badness 10000) in alignment at lines 4--17
+[] []
+ [184] [185]) (./chapters/songs/53.tex
+Underfull \hbox (badness 10000) in alignment at lines 4--21
+[] []
+ [186] [187]) (./chapters/songs/54.tex
+Underfull \hbox (badness 10000) in alignment at lines 4--15
+[] []
+ [188]) (./chapters/songs/55.tex
+Underfull \hbox (badness 10000) in alignment at lines 4--16
+[] []
+ [189] [190]) (./chapters/songs/56.tex
+Underfull \hbox (badness 10000) in alignment at lines 5--17
+[] []
+ [191]
+Underfull \hbox (badness 10000) in alignment at lines 20--31
+[] []
+[192] [193]
+Underfull \hbox (badness 10000) in alignment at lines 34--41
+[] []
+ [194]) (./chapters/songs/57.tex
+Underfull \hbox (badness 10000) in alignment at lines 4--14
+[] []
+ [195]) (./chapters/songs/58.tex [196]
+Underfull \hbox (badness 10000) in alignment at lines 4--15
+[] []
+ [197]) (./chapters/songs/59.tex
+Underfull \hbox (badness 10000) in alignment at lines 3--14
+[] []
+ [198]) (./chapters/songs/60.tex
+Underfull \hbox (badness 10000) in alignment at lines 4--18
+[] []
+ [199] [200]) (./chapters/songs/61.tex
+Underfull \hbox (badness 10000) in alignment at lines 4--17
+[] []
+ [201] [202]) (./chapters/songs/62.tex
+Underfull \hbox (badness 10000) in alignment at lines 4--19
+[] []
+ [203] [204]) (./chapters/songs/63.tex
+Underfull \hbox (badness 10000) in alignment at lines 4--15
+[] []
+ [205]) (./chapters/songs/64.tex
+Underfull \hbox (badness 10000) in alignment at lines 4--16
+[] []
+[206] [207]) (./chapters/songs/65.tex
+Underfull \hbox (badness 10000) in alignment at lines 4--14
+[] []
+ [208]) (./chapters/songs/66.tex
+Underfull \hbox (badness 10000) in alignment at lines 4--17
+[] []
+[209] [210] [211]) (./chapters/songs/67.tex
+Underfull \hbox (badness 10000) in alignment at lines 4--15
+[] []
+ [212]) (./chapters/songs/68.tex
+Underfull \hbox (badness 10000) in alignment at lines 4--25
+[] []
+[213] [214] [215]) (./chapters/songs/69.tex
+Underfull \hbox (badness 10000) in alignment at lines 4--29
+[] []
+ [216] [217] [218]) (./chapters/songs/70.tex
+Underfull \hbox (badness 10000) in alignment at lines 4--16
+[] []
+[219] [220]) (./chapters/songs/71.tex
+Underfull \hbox (badness 10000) in alignment at lines 4--19
+[] []
+ [221] [222]) (./chapters/songs/72.tex
+Underfull \hbox (badness 10000) in alignment at lines 4--15
+[] []
+ [223]) (./chapters/songs/73.tex
+Underfull \hbox (badness 10000) in alignment at lines 4--21
+[] []
+[224] [225] [226]) (./chapters/songs/74.tex
+Underfull \hbox (badness 10000) in alignment at lines 5--19
+[] []
+ [227] [228]
+Underfull \hbox (badness 10000) in alignment at lines 23--36
+[] []
+ [229]
+Underfull \hbox (badness 10000) in alignment at lines 40--55
+[] []
+ [230] [231]
+Underfull \hbox (badness 10000) in alignment at lines 59--72
+[] []
+ [232] [233]) (./chapters/songs/75.tex
+Underfull \hbox (badness 10000) in alignment at lines 4--15
+[] []
+ [234]) (./chapters/songs/76.tex [235]
+Underfull \hbox (badness 10000) in alignment at lines 5--16
+[] []
+ [236]
+Underfull \hbox (badness 10000) in alignment at lines 19--30
+[] []
+ [237]) (./chapters/songs/77.tex
+Underfull \hbox (badness 10000) in alignment at lines 4--15
+[] []
+[238] [239]) (./chapters/songs/78.tex
+Underfull \hbox (badness 10000) in alignment at lines 4--14
+[] []
+ [240]) (./chapters/songs/79.tex
+Underfull \hbox (badness 10000) in alignment at lines 5--17
+[] []
+[241] [242]
+Underfull \hbox (badness 10000) in alignment at lines 20--31
+[] []
+ [243] [244]) (./chapters/songs/80.tex [245]
+Underfull \hbox (badness 10000) in alignment at lines 4--15
+[] []
+ [246]) (./chapters/songs/81.tex
+Underfull \hbox (badness 10000) in alignment at lines 4--16
+[] []
+ [247] [248]) (./chapters/songs/82.tex
+Underfull \hbox (badness 10000) in alignment at lines 4--18
+[] []
+ [249]) (./chapters/songs/83.tex [250]
+Underfull \hbox (badness 10000) in alignment at lines 4--16
+[] []
+ [251]) (./chapters/songs/84.tex
+Underfull \hbox (badness 10000) in alignment at lines 4--16
+[] []
+ [252] [253]) (./chapters/songs/85.tex
+Underfull \hbox (badness 10000) in alignment at lines 4--18
+[] []
+ [254] [255]) (./chapters/songs/86.tex
+Underfull \hbox (badness 10000) in alignment at lines 4--15
+[] []
+ [256]) (./chapters/songs/87.tex [257]
+Underfull \hbox (badness 10000) in alignment at lines 4--16
+[] []
+ [258]) (./chapters/songs/88.tex
+Underfull \hbox (badness 10000) in alignment at lines 4--17
+[] []
+ [259] [260]) (./chapters/songs/89.tex
+Underfull \hbox (badness 10000) in alignment at lines 4--19
+[] []
+ [261] [262]) (./chapters/songs/90.tex
+Underfull \hbox (badness 10000) in alignment at lines 4--14
+[] []
+ [263]) (./chapters/songs/91.tex
+Underfull \hbox (badness 10000) in alignment at lines 4--19
+[] []
+[264] [265]) (./chapters/songs/92.tex [266]
+Underfull \hbox (badness 10000) in alignment at lines 4--15
+[] []
+ [267]) (./chapters/songs/93.tex [268]
+Underfull \hbox (badness 10000) in alignment at lines 4--15
+[] []
+ [269]) (./chapters/songs/94.tex
+Underfull \hbox (badness 10000) in alignment at lines 4--14
+[] []
+ [270]) (./chapters/songs/95.tex
+Underfull \hbox (badness 10000) in alignment at lines 4--15
+[] []
+[271] [272]) (./chapters/songs/96.tex
+Underfull \hbox (badness 10000) in alignment at lines 4--22
+[] []
+ [273] [274]) (./chapters/songs/97.tex
+Underfull \hbox (badness 10000) in alignment at lines 3--14
+[] []
+ [275])) (./chapters/5-notes.tex [276]
+Chapter 4.
+
+Overfull \hbox (0.91042pt too wide) in paragraph at lines 4--4
+\TU/SourceSerif4(0)/m/n/12 is even more restricted, referring only to the Canto
+n province. 
+[277]
+Overfull \hbox (3.63843pt too wide) in paragraph at lines 18--18
+\TU/SourceSerif4(0)/m/n/12 jecture that FiH, the author of these songs, complet
+ed his work
+[278]
+Overfull \hbox (6.49046pt too wide) in paragraph at lines 32--32
+[]\TU/SourceSerif4(0)/m/n/12 a part of the State of Tsun 84, the modern provinc
+e of Sh4nsi
+
+Overfull \hbox (8.29442pt too wide) in paragraph at lines 36--36
+[]\TU/SourceSerif4(0)/m/n/12 the Chifi family holding the north, the Ngai famil
+y the south-
+[279] [280]
+Overfull \hbox (6.67447pt too wide) in paragraph at lines 72--72
+\TU/SourceSerif4(0)/m/n/12 province). Lau Yii-sik (Mayers, No. 423; Giles, No. 
+wrote a poem
+[281] [282] [283]
+Overfull \hbox (2.20555pt too wide) in paragraph at lines 102--102
+\TU/SourceSerif4(0)/m/n/12 Rites: but Thé starved himself to death.’ Cf. also a
+k A He, which
+[284]
+Overfull \hbox (3.30551pt too wide) in paragraph at lines 122--122
+[]\TU/SourceSerif4(0)/m/n/12 SixtH Prerace. Bg %z$ Ndm-pé: see the Ww ap a book
+ about
+[285]
+Overfull \hbox (0.15042pt too wide) in paragraph at lines 136--136
+[]\TU/SourceSerif4(0)/m/n/12 ledged, the capital was once more removed from Lok
+-yéng
+
+Overfull \hbox (18.63846pt too wide) in paragraph at lines 136--136
+\TU/SourceSerif4(0)/m/n/12 to Wai Sheng, which then received its most famous na
+me Chhéng-
+[286] [287]
+Overfull \hbox (23.85751pt too wide) in paragraph at lines 156--156
+[]\TU/SourceSerif4(0)/m/n/12 803-852. <A native of Lok-yéng Ke: took his degree
+ as metropoli-
+
+Overfull \hbox (1.49844pt too wide) in paragraph at lines 160--160
+[]\TU/SourceSerif4(0)/m/n/12 ‘The dreams of Yéng-chau’: cf.a poem by T6 Muk-chf
+ called
+[288]
+Overfull \hbox (9.52649pt too wide) in paragraph at lines 176--176
+\TU/SourceSerif4(0)/m/n/12 boy. On his back was an embroidered bag. If struck b
+y a thought,
+[289]
+Overfull \hbox (5.5785pt too wide) in paragraph at lines 192--192
+[]\TU/SourceSerif4(0)/m/n/12 very ticklish, how nice it would be to use her nai
+ls to scratch
+
+Overfull \hbox (13.37047pt too wide) in paragraph at lines 192--192
+\TU/SourceSerif4(0)/m/n/12 girl, arrayed in gorgeous apparel, and who waited on
+ her brother
+
+Overfull \hbox (0.39046pt too wide) in paragraph at lines 192--192
+\TU/SourceSerif4(0)/m/n/12 and chrysoprase. Tshoi King admired her finger-nails
+ and was
+[290] [291]
+Overfull \hbox (10.03046pt too wide) in paragraph at lines 206--206
+[]\TU/SourceSerif4(0)/m/n/12 252; Giles, No. and though an excellent Buddhist w
+hen sober,
+
+Overfull \hbox (6.6304pt too wide) in paragraph at lines 214--214
+[]\TU/SourceSerif4(0)/m/n/12 Maitreya is therefore the expected Messiah of the 
+Buddhists
+[292]
+Overfull \hbox (6.13448pt too wide) in paragraph at lines 234--234
+[]\TU/SourceSerif4(0)/m/n/12 yy is the popular name of Std Yin Ft who in 502 A.
+D. founded
+[293]
+Overfull \hbox (11.42645pt too wide) in paragraph at lines 242--242
+[]\TU/SourceSerif4(0)/m/n/12 weeps: her tears fall on her silken kerchief. Once
+ the prince’s
+
+Overfull \hbox (15.48643pt too wide) in paragraph at lines 254--254
+[]\TU/SourceSerif4(0)/m/n/12 ‘In the evening the azure clouds unite: yet still 
+the fair maiden
+[294]
+Overfull \hbox (7.7584pt too wide) in paragraph at lines 266--266
+[]\TU/SourceSerif4(0)/m/n/12 is symbolical of transience, and is therefore freq
+uently used
+[295]
+Overfull \hbox (2.58247pt too wide) in paragraph at lines 274--274
+\TU/SourceSerif4(0)/m/n/12 writer, her name was given by her admirers to the or
+namented
+
+Overfull \hbox (5.78642pt too wide) in paragraph at lines 284--284
+[]\TU/SourceSerif4(0)/m/n/12 ‘In 806 a.p., Sft Thé liked the fir-flower notepap
+er: but, when
+[296] [297]
+Overfull \hbox (7.02646pt too wide) in paragraph at lines 306--306
+\TU/SourceSerif4(0)/m/n/12 of Ke Py and combined with him in writing court poem
+s. When,
+[298]
+Overfull \hbox (5.04646pt too wide) in paragraph at lines 316--316
+[]\TU/SourceSerif4(0)/m/n/12 and was popularly known as Rp. On the death of Sii
+n Chhak,
+[299]
+Overfull \hbox (7.46242pt too wide) in paragraph at lines 326--326
+\TU/SourceSerif4(0)/m/n/12 ful.’ It is the fourth of the six Devalokas Saas, or
+ Celestial Worlds
+
+Overfull \hbox (9.1584pt too wide) in paragraph at lines 328--328
+\TU/SourceSerif4(0)/m/n/12 other Bodhisattvas, who have reached Tushita, alread
+y engaged
+
+Overfull \hbox (1.64557pt too wide) in paragraph at lines 338--338
+[]\TU/SourceSerif4(0)/m/n/12 iS 34 fill Ke ‘Pak Shek was a Mean of the aged sch
+olar Chung
+[300]
+Overfull \hbox (6.16643pt too wide) in paragraph at lines 342--342
+\TU/SourceSerif4(0)/m/n/12 are many transcendent beings, the waiting upon whom 
+is more
+
+Overfull \hbox (14.39044pt too wide) in paragraph at lines 348--348
+\TU/SourceSerif4(0)/m/n/12 saying attributed to Tsd Weng of the Northern Ngai p
+il dynasty:—
+[301]
+Overfull \hbox (0.37445pt too wide) in paragraph at lines 366--366
+\TU/SourceSerif4(0)/m/n/12 Before long the maid with the double top-knot broke 
+into song
+
+Overfull \hbox (0.37445pt too wide) in paragraph at lines 366--366
+\TU/SourceSerif4(0)/m/n/12 and said: “The Yellow River mounts afar into the whi
+te clouds”
+[302]
+Overfull \hbox (3.41042pt too wide) in paragraph at lines 368--368
+[]\TU/SourceSerif4(0)/m/n/12 passed as metropolitan graduate on and distinguish
+ed him-
+[303]
+Overfull \hbox (8.28642pt too wide) in paragraph at lines 384--384
+[]\TU/SourceSerif4(0)/m/n/12 which was built by the Imperial Bodyguard, the Lif
+e-Guards,
+
+Overfull \hbox (0.12244pt too wide) in paragraph at lines 392--392
+\TU/SourceSerif4(0)/m/n/12 a.p, Asachild he was most precocious in his knowledg
+e of writ-
+[304]
+Overfull \hbox (16.20055pt too wide) in paragraph at lines 408--408
+[]\TU/SourceSerif4(0)/m/n/12 ExeventH Prerace. ‘Brahmans.’ The Sanskrit AT@W is
+ translit-
+[305]
+Overfull \hbox (7.06953pt too wide) in paragraph at lines 418--418
+\TU/SourceSerif4(0)/m/n/12 ‘“Who wrote that?” Y6ng Shan replied and said: “A yo
+ung cousin
+
+Overfull \hbox (0.45448pt too wide) in paragraph at lines 418--418
+\TU/SourceSerif4(0)/m/n/12 Shan so that he might request his cousin to write he
+r a poem.””
+[306]
+Overfull \hbox (1.65047pt too wide) in paragraph at lines 432--432
+\TU/SourceSerif4(0)/m/n/12 K4 Lin sec while she herself was still unmarried, bu
+t had made
+[307] [308]
+Overfull \hbox (3.66243pt too wide) in paragraph at lines 444--444
+\TU/SourceSerif4(0)/m/n/12 rounding Lake Balkash, where he tended the ay flocks
+ for nine-
+
+Overfull \hbox (6.41045pt too wide) in paragraph at lines 448--448
+[]\TU/SourceSerif4(0)/m/n/12 established itself in 255 B.c. and the period of D
+ivided China
+[309]
+Overfull \hbox (4.60641pt too wide) in paragraph at lines 456--456
+[]\TU/SourceSerif4(0)/m/n/12 g. ‘The fragrant sticks’ Ae, i.e. the incense stic
+ks, commonly
+[310] [311]
+Overfull \hbox (4.37836pt too wide) in paragraph at lines 468--468
+\TU/SourceSerif4(0)/m/n/12 With unutterable anguish, the still fondlyenamoured 
+monarch
+[312] [313]
+Overfull \hbox (5.68643pt too wide) in paragraph at lines 478--478
+[]\TU/SourceSerif4(0)/m/n/12 After once reading it, she was word-perfect. The o
+ld woman
+
+Overfull \hbox (2.09843pt too wide) in paragraph at lines 484--484
+[]\TU/SourceSerif4(0)/m/n/12 her maids: “Bid the artists’ studios send.me a goo
+d portrait-
+[314] [315]
+Overfull \hbox (4.64243pt too wide) in paragraph at lines 498--498
+[]\TU/SourceSerif4(0)/m/n/12 Shap NéGng, learning of the bargain, when she was 
+handed
+
+Overfull \hbox (4.29749pt too wide) in paragraph at lines 504--504
+\TU/SourceSerif4(0)/m/n/12 tronomer K Be at the Imperial Chinese court, who, wh
+en asked
+[316]
+Overfull \hbox (0.2985pt too wide) in paragraph at lines 518--518
+\TU/SourceSerif4(0)/m/n/12 of Pak Koii-y? as By in describing the slender waist
+ of his hand-
+
+Overfull \hbox (9.45444pt too wide) in paragraph at lines 524--524
+\TU/SourceSerif4(0)/m/n/12 Ea, the 27th:— “Sometimes, however, a shade of serio
+us thought
+[317] [318]
+Overfull \hbox (2.01843pt too wide) in paragraph at lines 554--554
+[]\TU/SourceSerif4(0)/m/n/12 ‘How many cash must you spend to bribe the green s
+pring?’
+[319]
+Overfull \hbox (5.53043pt too wide) in paragraph at lines 562--562
+\TU/SourceSerif4(0)/m/n/12 sentence 17:— fh Ye mh St Buddhdchinga manifested hi
+s magic
+
+Overfull \hbox (0.31844pt too wide) in paragraph at lines 568--568
+[]\TU/SourceSerif4(0)/m/n/12 Kor Hid Be The ‘He built the mansion at Chhoa. He 
+planted
+[320]
+Overfull \hbox (12.93842pt too wide) in paragraph at lines 574--574
+[]\TU/SourceSerif4(0)/m/n/12 As the handle of this instrument still retained si
+gns of scorch-
+
+Overfull \hbox (2.49045pt too wide) in paragraph at lines 578--578
+[]\TU/SourceSerif4(0)/m/n/12 16. ‘The green fir deep hidden in the river-glen’ 
+ria ye There 
+
+Overfull \hbox (4.99846pt too wide) in paragraph at lines 580--580
+\TU/SourceSerif4(0)/m/n/12 of men. The fir-tree grew old and died, but the craf
+tsmen found
+
+Overfull \hbox (0.55443pt too wide) in paragraph at lines 580--580
+\TU/SourceSerif4(0)/m/n/12 of wooden rafters, the which men sought, and here th
+ey might
+
+Overfull \hbox (8.95844pt too wide) in paragraph at lines 580--580
+\TU/SourceSerif4(0)/m/n/12 cicada-gauze. But, though sable and cicada-gauze dif
+fer in value
+[321]
+Overfull \hbox (1.12645pt too wide) in paragraph at lines 588--588
+[]\TU/SourceSerif4(0)/m/n/12 jade-trees stated by Wai N4m-tsz ae (Mayers, No. 2
+10; Giles,
+[322]
+Overfull \hbox (7.63043pt too wide) in paragraph at lines 600--600
+\TU/SourceSerif4(0)/m/n/12 genii whose lustrous forms are nourished upon the ge
+ms which
+[323]
+Overfull \hbox (0.4944pt too wide) in paragraph at lines 622--622
+\TU/SourceSerif4(0)/m/n/12 Then she suddenly disappeared, but was afterwards in
+carnate
+[324] [325]
+Overfull \hbox (8.39256pt too wide) in paragraph at lines 640--640
+\TU/SourceSerif4(0)/m/n/12 legend: but I confess that I cannot explain why the 
+Moon should
+
+Overfull \hbox (10.90642pt too wide) in paragraph at lines 640--640
+\TU/SourceSerif4(0)/m/n/12 have been confused with the Spinning Damsel and the 
+Cowherd.
+[326]
+Overfull \hbox (3.27843pt too wide) in paragraph at lines 650--650
+[]\TU/SourceSerif4(0)/m/n/12 ‘Who among us wept most bitterly? The green garb o
+f Kong-
+
+Overfull \hbox (2.17845pt too wide) in paragraph at lines 654--654
+\TU/SourceSerif4(0)/m/n/12 there was a custom that the emperor once in every ye
+ar should
+[327] [328] [329]
+Overfull \hbox (4.4024pt too wide) in paragraph at lines 678--678
+[]\TU/SourceSerif4(0)/m/n/12 to explain the meaning of some clouds of marvellou
+s shape,
+
+Overfull \hbox (2.23845pt too wide) in paragraph at lines 682--682
+\TU/SourceSerif4(0)/m/n/12 ing and every night at the Bright Tower’s foot. When
+ the prince
+
+Overfull \hbox (2.92242pt too wide) in paragraph at lines 682--682
+\TU/SourceSerif4(0)/m/n/12 phrase Lr. has acquired the signification of sexual 
+intercourse. 
+
+Overfull \hbox (0.62549pt too wide) in paragraph at lines 684--684
+\TU/SourceSerif4(0)/m/n/12 take, for I know of no such subdivision in statistic
+al Buddhism.
+[330] [331] [332]
+Overfull \hbox (1.96642pt too wide) in paragraph at lines 716--716
+[]\TU/SourceSerif4(0)/m/n/12 ‘The fifth watch’ Bi, i.e, daybreak: cf. the popul
+ar precept:—
+
+Underfull \hbox (badness 10000) in paragraph at lines 716--716
+
+
+Overfull \hbox (5.19046pt too wide) in paragraph at lines 720--720
+\TU/SourceSerif4(0)/m/n/12 during the reign of Hoan Shun Tai ee at (126-145 Was
+ appointed
+[333] [334]
+Overfull \hbox (3.51843pt too wide) in paragraph at lines 744--744
+[]\TU/SourceSerif4(0)/m/n/12 oath of eternal fidelity. So they parted, but wrot
+e each other
+[335]
+Overfull \hbox (16.76955pt too wide) in paragraph at lines 756--756
+[]\TU/SourceSerif4(0)/m/n/12 phrase ARE ‘passing to and fro like fish and geese
+,’ a metaphor
+
+Overfull \hbox (0.93042pt too wide) in paragraph at lines 756--756
+\TU/SourceSerif4(0)/m/n/12 for epistolary correspondence. Reference is here mad
+e to, var-
+
+Overfull \hbox (8.31046pt too wide) in paragraph at lines 758--758
+[]\TU/SourceSerif4(0)/m/n/12 that missives have been found in the bellies of fi
+sh v1. notes).
+[336] [337] [338]
+Overfull \hbox (5.99841pt too wide) in paragraph at lines 786--786
+[]\TU/SourceSerif4(0)/m/n/12 the Empress Hoii af whose downfall she shared. The
+ phrase
+[339]
+Overfull \hbox (1.28242pt too wide) in paragraph at lines 810--810
+\TU/SourceSerif4(0)/m/n/12 the perfume and the colour: then further the flower-
+spirit cun-
+
+Overfull \hbox (3.00645pt too wide) in paragraph at lines 814--814
+\TU/SourceSerif4(0)/m/n/12 wine: the fragrant peony in the evening dyes her dre
+ss.’ ff (May-
+[340]
+Overfull \hbox (6.00246pt too wide) in paragraph at lines 826--826
+\TU/SourceSerif4(0)/m/n/12 separated from him in the disorder that ensued upon 
+the down-
+[341]
+Overfull \hbox (7.58241pt too wide) in paragraph at lines 832--832
+\TU/SourceSerif4(0)/m/n/12 condemned to the labour of hewing down the cassia-tr
+ee which
+[342] [343]
+Overfull \hbox (8.37445pt too wide) in paragraph at lines 862--862
+\TU/SourceSerif4(0)/m/n/12 gate, a girlish face and the peach-blossom reflected
+ each other’s
+
+Overfull \hbox (4.70244pt too wide) in paragraph at lines 866--866
+\TU/SourceSerif4(0)/m/n/12 collecting water-caltrops Ba jue the awning was made
+ of reeled
+[344] [345] [346]
+Overfull \hbox (2.53044pt too wide) in paragraph at lines 946--946
+\TU/SourceSerif4(0)/m/n/12 the Witches’ Mountain, first wrote a poem on the whi
+tewashed
+[347] [348]
+Overfull \hbox (13.87445pt too wide) in paragraph at lines 964--964
+[]\TU/SourceSerif4(0)/m/n/12 Prince Sung invited Dame ‘Sik to ascend with him t
+he Tsheng-
+[349]
+Overfull \hbox (1.0584pt too wide) in paragraph at lines 968--968
+\TU/SourceSerif4(0)/m/n/12 Suddenly one night twin trees sprang up beside the t
+wo graves.
+
+Overfull \hbox (3.63847pt too wide) in paragraph at lines 972--972
+\TU/SourceSerif4(0)/m/n/12 ‘‘These are the transformed spirits of Hoan Phang an
+d his wife.’
+
+Overfull \hbox (2.90247pt too wide) in paragraph at lines 976--976
+\TU/SourceSerif4(0)/m/n/12 also an i. — Ae ily rH. ‘The mountain Phung-loi is i
+n mid-ocean,
+[350]
+Overfull \hbox (18.06548pt too wide) in paragraph at lines 988--988
+[]\TU/SourceSerif4(0)/m/n/12 this plant, known on that account as vA Af. The tw
+o princesses
+[351] [352]
+Overfull \hbox (0.91443pt too wide) in paragraph at lines 1008--1008
+[]\TU/SourceSerif4(0)/m/n/12 Meanwhile his wife, perpetually bewailing his abse
+nce, oc-
+
+Overfull \hbox (3.71445pt too wide) in paragraph at lines 1018--1018
+\TU/SourceSerif4(0)/m/n/12 priests were looking on and decided that the death o
+f the goose
+[353]
+Overfull \hbox (3.81041pt too wide) in paragraph at lines 1026--1026
+[]\TU/SourceSerif4(0)/m/n/12 as metropolitan graduates were inscribed here.’ Cf
+. ae chap.
+[354]
+Overfull \hbox (19.28644pt too wide) in paragraph at lines 1046--1046
+[]\TU/SourceSerif4(0)/m/n/12 Sone LXIV. Line ‘The peacock’ Ae: see xvi. notes. 
+‘The phoenix’
+
+Overfull \hbox (3.39444pt too wide) in paragraph at lines 1046--1046
+\TU/SourceSerif4(0)/m/n/12 with that of the male in the compound Jal JAl forms 
+the generic
+[355]
+Overfull \hbox (0.75046pt too wide) in paragraph at lines 1062--1062
+[]\TU/SourceSerif4(0)/m/n/12 ‘Spring grass will be green next year: but will my
+ lord come
+[356]
+Overfull \hbox (15.69751pt too wide) in paragraph at lines 1068--1068
+\TU/SourceSerif4(0)/m/n/12 green. I speed my lord down the Naém-phé: how sorely
+ wounded
+
+Overfull \hbox (1.02646pt too wide) in paragraph at lines 1074--1074
+\TU/SourceSerif4(0)/m/n/12 Mountain notes). Here the reference is to an elegy o
+f his called
+
+Overfull \hbox (0.73044pt too wide) in paragraph at lines 1078--1078
+[]\TU/SourceSerif4(0)/m/n/12 ‘Alas, alack! the autumn wind whistles! Oh! grass 
+and wood
+
+Overfull \hbox (2.04245pt too wide) in paragraph at lines 1084--1084
+[]\TU/SourceSerif4(0)/m/n/12 Ay Ak, tee Ae Fh. ‘“The aster in autumn and peach-
+blossom
+[357]
+Overfull \hbox (5.63844pt too wide) in paragraph at lines 1094--1094
+\TU/SourceSerif4(0)/m/n/12 oan fe the ancient capital of China. It is celebrate
+d as the bridge
+
+Overfull \hbox (15.73444pt too wide) in paragraph at lines 1096--1096
+\TU/SourceSerif4(0)/m/n/12 reach the jade-stone capital?’ One day after this Ph
+i Hong crossed
+[358] [359]
+Overfull \hbox (4.30643pt too wide) in paragraph at lines 1112--1112
+[]\TU/SourceSerif4(0)/m/n/12 but could not speak. Suddenly they heard Toi-yuk c
+ry aloud,
+[360] [361] [362]
+Overfull \hbox (0.35043pt too wide) in paragraph at lines 1166--1166
+[]\TU/SourceSerif4(0)/m/n/12 ‘Men’s passions are thin as paper, leaf after leaf
+: the world’s
+[363]
+Overfull \hbox (0.13042pt too wide) in paragraph at lines 1192--1192
+\TU/SourceSerif4(0)/m/n/12 unbroken in spite of the solicitations of two powerf
+ul officials. 
+[364])
+No file jyutau.ind.
+[365] [366] [367] [368] (out/jyutau.aux)
+
+LaTeX Font Warning: Some font shapes were not available, defaults substituted.
+
+ )
+(see the transcript file for additional information)
+Output written on out/jyutau.pdf (368 pages).
+Transcript written on out/jyutau.log.
