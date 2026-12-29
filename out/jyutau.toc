@@ -1,0 +1,147 @@
+\contentsline {chapter}{\numberline {1}Introduction}{13}{}%
+\contentsline {chapter}{\numberline {2}Prefaces}{39}{}%
+\contentsline {section}{Author's Preface}{39}{}%
+\contentsline {section}{Second Preface}{39}{}%
+\contentsline {section}{The Preface of Shek the Taoist}{42}{}%
+\contentsline {section}{Fourth Preface}{43}{}%
+\contentsline {section}{Fifth Preface}{44}{}%
+\contentsline {section}{Sixth Preface}{45}{}%
+\contentsline {section}{Seventh Preface}{47}{}%
+\contentsline {section}{Eighth Preface}{47}{}%
+\contentsline {section}{Ninth Preface}{49}{}%
+\contentsline {section}{Tenth Preface}{50}{}%
+\contentsline {section}{Eleventh Preface}{51}{}%
+\contentsline {section}{Twelfth Preface}{53}{}%
+\contentsline {chapter}{\numberline {3}Songs}{54}{}%
+\contentsline {section}{\ruby {解}{{\fontsize {7}{30}\selectfont \jc {􋊭́}}}\ruby {心}{{\fontsize {7}{30}\selectfont \jc {􋉆̕}}}\ruby {事}{{\fontsize {7}{30}\selectfont \jc {􋉕゙}}}}{54}{}%
+\contentsline {subsection}{解心事一}{54}{}%
+\contentsline {subsection}{解心事二}{56}{}%
+\contentsline {section}{\ruby {揀}{{\fontsize {7}{30}\selectfont \jc {􋊰́}}}\ruby {心}{{\fontsize {7}{30}\selectfont \jc {􋉆̕}}}}{58}{}%
+\contentsline {section}{\ruby {唔}{{\fontsize {7}{30}\selectfont \jc {􍍔̈}}}\ruby {好}{{\fontsize {7}{30}\selectfont \jc {􋍃́}}}\ruby {死}{{\fontsize {7}{30}\selectfont \jc {􋉍́}}}}{59}{}%
+\contentsline {section}{\ruby {聽}{{\fontsize {7}{30}\selectfont \jc {􋄴̕}}}\ruby {春}{{\fontsize {7}{30}\selectfont \jc {􋈵̕}}}\ruby {鶯}{{\fontsize {7}{30}\selectfont \jc {􍍣̕}}}}{61}{}%
+\contentsline {section}{\ruby {思}{{\fontsize {7}{30}\selectfont \jc {􋉕̕}}}\ruby {想}{{\fontsize {7}{30}\selectfont \jc {􋉫́}}}\ruby {起}{{\fontsize {7}{30}\selectfont \jc {􋌱́}}}}{63}{}%
+\contentsline {section}{\ruby {緣}{{\fontsize {7}{30}\selectfont \jc {􋊪̈}}}\ruby {慳}{{\fontsize {7}{30}\selectfont \jc {􋌢̕}}}}{66}{}%
+\contentsline {section}{\ruby {花}{{\fontsize {7}{30}\selectfont \jc {􋂫̕}}}\ruby {花}{{\fontsize {7}{30}\selectfont \jc {􋂫̕}}}\ruby {世}{{\fontsize {7}{30}\selectfont \jc {􋉄̀}}}\ruby {界}{{\fontsize {7}{30}\selectfont \jc {􋊭̀}}}}{68}{}%
+\contentsline {section}{\ruby {離}{{\fontsize {7}{30}\selectfont \jc {􋆢̈}}}\ruby {筵}{{\fontsize {7}{30}\selectfont \jc {􋊑̈}}}}{69}{}%
+\contentsline {section}{\ruby {訢}{{\fontsize {7}{30}\selectfont \jc {􋊀̕}}}\ruby {恨}{{\fontsize {7}{30}\selectfont \jc {􋌫゙}}}}{71}{}%
+\contentsline {section}{\ruby {辯}{{\fontsize {7}{30}\selectfont \jc {􋀞゙}}}\ruby {癡}{{\fontsize {7}{30}\selectfont \jc {􋈜̕}}}}{72}{}%
+\contentsline {section}{\ruby {嗟}{{\fontsize {7}{30}\selectfont \jc {􋇚̕}}}\ruby {怨}{{\fontsize {7}{30}\selectfont \jc {􋊪̀}}}\ruby {薄}{{\fontsize {7}{30}\selectfont \jc {􋀩゙}}}\ruby {命}{{\fontsize {7}{30}\selectfont \jc {􋂑゙}}}}{74}{}%
+\contentsline {subsection}{嗟怨薄命一}{74}{}%
+\contentsline {subsection}{嗟怨薄命二}{76}{}%
+\contentsline {subsection}{嗟怨薄命三}{78}{}%
+\contentsline {subsection}{嗟怨薄命四}{80}{}%
+\contentsline {subsection}{嗟怨薄命五}{82}{}%
+\contentsline {section}{\ruby {真}{{\fontsize {7}{30}\selectfont \jc {􋇕̕}}}\ruby {正}{{\fontsize {7}{30}\selectfont \jc {􋇧̀}}}\ruby {攞}{{\fontsize {7}{30}\selectfont \jc {􋆲́}}}\ruby {命}{{\fontsize {7}{30}\selectfont \jc {􋂉゙}}}}{84}{}%
+\contentsline {subsection}{真正攞命一}{84}{}%
+\contentsline {subsection}{真正攞命二}{85}{}%
+\contentsline {subsection}{真正攞命三}{87}{}%
+\contentsline {subsection}{真正攞命四}{88}{}%
+\contentsline {subsection}{真正攞命五}{90}{}%
+\contentsline {subsection}{真正攞命六}{92}{}%
+\contentsline {section}{\ruby {花}{{\fontsize {7}{30}\selectfont \jc {􋂫̕}}}\ruby {本}{{\fontsize {7}{30}\selectfont \jc {􋀬́}}}\ruby {一}{{\fontsize {7}{30}\selectfont \jc {􋊃̕}}}\ruby {樣}{{\fontsize {7}{30}\selectfont \jc {􋊤゙}}}}{93}{}%
+\contentsline {subsection}{花本一樣一}{93}{}%
+\contentsline {subsection}{花本一樣二}{95}{}%
+\contentsline {section}{\ruby {薄}{{\fontsize {7}{30}\selectfont \jc {􋀩゙}}}\ruby {命}{{\fontsize {7}{30}\selectfont \jc {􋂑゙}}}\ruby {多}{{\fontsize {7}{30}\selectfont \jc {􋄇̕}}}\ruby {情}{{\fontsize {7}{30}\selectfont \jc {􋈠̈}}}}{97}{}%
+\contentsline {section}{\ruby {難}{{\fontsize {7}{30}\selectfont \jc {􋅚̈}}}\ruby {忍}{{\fontsize {7}{30}\selectfont \jc {􋊀́}}}\ruby {淚}{{\fontsize {7}{30}\selectfont \jc {􋇂゙}}}}{99}{}%
+\contentsline {section}{\ruby {瀟}{{\fontsize {7}{30}\selectfont \jc {􋉖̕}}}\ruby {湘}{{\fontsize {7}{30}\selectfont \jc {􋉫̕}}}\ruby {雁}{{\fontsize {7}{30}\selectfont \jc {􋍛゙}}}}{101}{}%
+\contentsline {section}{\ruby {同}{{\fontsize {7}{30}\selectfont \jc {􋅊̈}}}\ruby {心}{{\fontsize {7}{30}\selectfont \jc {􋉆̕}}}\ruby {草}{{\fontsize {7}{30}\selectfont \jc {􋈦́}}}}{102}{}%
+\contentsline {section}{\ruby {花}{{\fontsize {7}{30}\selectfont \jc {􋂫̕}}}\ruby {貌}{{\fontsize {7}{30}\selectfont \jc {􋁴゙}}}\ruby {好}{{\fontsize {7}{30}\selectfont \jc {􋍃́}}}}{105}{}%
+\contentsline {section}{\ruby {心}{{\fontsize {7}{30}\selectfont \jc {􋉆̕}}}\ruby {點}{{\fontsize {7}{30}\selectfont \jc {􋄁́}}}\ruby {忿}{{\fontsize {7}{30}\selectfont \jc {􋂸̋}}}}{107}{}%
+\contentsline {section}{\ruby {累}{{\fontsize {7}{30}\selectfont \jc {􋇂̋}}}\ruby {世}{{\fontsize {7}{30}\selectfont \jc {􋉄̀}}}}{109}{}%
+\contentsline {section}{\ruby {花}{{\fontsize {7}{30}\selectfont \jc {􋂫̕}}}\ruby {本}{{\fontsize {7}{30}\selectfont \jc {􋀬́}}}\ruby {快}{{\fontsize {7}{30}\selectfont \jc {􋂬̀}}}\ruby {活}{{\fontsize {7}{30}\selectfont \jc {􋐰゙}}}}{110}{}%
+\contentsline {section}{\ruby {春}{{\fontsize {7}{30}\selectfont \jc {􋈵̕}}}\ruby {果}{{\fontsize {7}{30}\selectfont \jc {􋎳́}}}\ruby {有}{{\fontsize {7}{30}\selectfont \jc {􋉾̋}}}\ruby {恨}{{\fontsize {7}{30}\selectfont \jc {􋌫゙}}}}{113}{}%
+\contentsline {section}{\ruby {多}{{\fontsize {7}{30}\selectfont \jc {􋄇̕}}}\ruby {情}{{\fontsize {7}{30}\selectfont \jc {􋈠̈}}}\ruby {月}{{\fontsize {7}{30}\selectfont \jc {􋊫゙}}}}{115}{}%
+\contentsline {section}{\ruby {無}{{\fontsize {7}{30}\selectfont \jc {􋂗̈}}}\ruby {情}{{\fontsize {7}{30}\selectfont \jc {􋈠̈}}}\ruby {月}{{\fontsize {7}{30}\selectfont \jc {􋊫゙}}}}{117}{}%
+\contentsline {section}{\ruby {心}{{\fontsize {7}{30}\selectfont \jc {􋉆̕}}}}{119}{}%
+\contentsline {section}{\ruby {天}{{\fontsize {7}{30}\selectfont \jc {􋄻̕}}}\ruby {邊}{{\fontsize {7}{30}\selectfont \jc {􋀞̕}}}\ruby {月}{{\fontsize {7}{30}\selectfont \jc {􋊫゙}}}}{121}{}%
+\contentsline {section}{\ruby {樓}{{\fontsize {7}{30}\selectfont \jc {􋆚́}}}\ruby {頭}{{\fontsize {7}{30}\selectfont \jc {􋄨̈}}}\ruby {月}{{\fontsize {7}{30}\selectfont \jc {􋊫゙}}}}{122}{}%
+\contentsline {section}{\ruby {孤}{{\fontsize {7}{30}\selectfont \jc {􋋖̕}}}\ruby {飛}{{\fontsize {7}{30}\selectfont \jc {􋂾̕}}}\ruby {雁}{{\fontsize {7}{30}\selectfont \jc {􋍜゙}}}}{124}{}%
+\contentsline {section}{\ruby {傳}{{\fontsize {7}{30}\selectfont \jc {􋈸̈}}}\ruby {書}{{\fontsize {7}{30}\selectfont \jc {􋉰̕}}}\ruby {雁}{{\fontsize {7}{30}\selectfont \jc {􋍛゙}}}}{127}{}%
+\contentsline {section}{\ruby {多}{{\fontsize {7}{30}\selectfont \jc {􋄇̕}}}\ruby {情}{{\fontsize {7}{30}\selectfont \jc {􋈠̈}}}\ruby {雁}{{\fontsize {7}{30}\selectfont \jc {􋍛゙}}}}{128}{}%
+\contentsline {section}{\ruby {烟}{{\fontsize {7}{30}\selectfont \jc {􋊑̕}}}\ruby {花}{{\fontsize {7}{30}\selectfont \jc {􋂫̕}}}\ruby {地}{{\fontsize {7}{30}\selectfont \jc {􋃷゙}}}}{130}{}%
+\contentsline {subsection}{烟花地一}{130}{}%
+\contentsline {subsection}{烟花地二}{133}{}%
+\contentsline {section}{\ruby {楊}{{\fontsize {7}{30}\selectfont \jc {􋊤̈}}}\ruby {花}{{\fontsize {7}{30}\selectfont \jc {􋂫̕}}}}{134}{}%
+\contentsline {section}{\ruby {鏡}{{\fontsize {7}{30}\selectfont \jc {􋋃̀}}}\ruby {花}{{\fontsize {7}{30}\selectfont \jc {􋂫̕}}}}{136}{}%
+\contentsline {section}{\ruby {花}{{\fontsize {7}{30}\selectfont \jc {􋂫̕}}}\ruby {有}{{\fontsize {7}{30}\selectfont \jc {􋉾̋}}}\ruby {淚}{{\fontsize {7}{30}\selectfont \jc {􋇂゙}}}}{138}{}%
+\contentsline {section}{\ruby {容}{{\fontsize {7}{30}\selectfont \jc {􋊠̈}}}\ruby {乜}{{\fontsize {7}{30}\selectfont \jc {􋂂̕}}}\ruby {易}{{\fontsize {7}{30}\selectfont \jc {􋊎゙}}}}{140}{}%
+\contentsline {subsection}{容乜易一}{140}{}%
+\contentsline {subsection}{容乜易二}{142}{}%
+\contentsline {subsection}{容乜易三}{144}{}%
+\contentsline {subsection}{容乜易四}{145}{}%
+\contentsline {subsection}{容乜易五}{147}{}%
+\contentsline {subsection}{容乜易六}{148}{}%
+\contentsline {section}{\ruby {水}{{\fontsize {7}{30}\selectfont \jc {􋉭́}}}\ruby {噲}{{\fontsize {7}{30}\selectfont \jc {􋂬̀}}}\ruby {退}{{\fontsize {7}{30}\selectfont \jc {􋅐̀}}}}{150}{}%
+\contentsline {section}{\ruby {花}{{\fontsize {7}{30}\selectfont \jc {􋂫̕}}}\ruby {易}{{\fontsize {7}{30}\selectfont \jc {􋊎゙}}}\ruby {落}{{\fontsize {7}{30}\selectfont \jc {􋆸゙}}}}{152}{}%
+\contentsline {section}{\ruby {蝴}{{\fontsize {7}{30}\selectfont \jc {􋐬̈}}}\ruby {蝶}{{\fontsize {7}{30}\selectfont \jc {􋄄́}}}\ruby {夢}{{\fontsize {7}{30}\selectfont \jc {􋂟゙}}}}{154}{}%
+\contentsline {section}{\ruby {月}{{\fontsize {7}{30}\selectfont \jc {􋊫゙}}}\ruby {難}{{\fontsize {7}{30}\selectfont \jc {􋅚̈}}}\ruby {圓}{{\fontsize {7}{30}\selectfont \jc {􋊪̈}}}}{156}{}%
+\contentsline {section}{\ruby {想}{{\fontsize {7}{30}\selectfont \jc {􋉫́}}}\ruby {前}{{\fontsize {7}{30}\selectfont \jc {􋈟̈}}}\ruby {因}{{\fontsize {7}{30}\selectfont \jc {􋊀̕}}}}{159}{}%
+\contentsline {section}{\ruby {自}{{\fontsize {7}{30}\selectfont \jc {􋇣゙}}}\ruby {悔}{{\fontsize {7}{30}\selectfont \jc {􋃖̀}}}}{161}{}%
+\contentsline {section}{\ruby {義}{{\fontsize {7}{30}\selectfont \jc {􋊎゙}}}\ruby {女}{{\fontsize {7}{30}\selectfont \jc {􋆉̋}}}\ruby {情}{{\fontsize {7}{30}\selectfont \jc {􋈠̈}}}\ruby {男}{{\fontsize {7}{30}\selectfont \jc {􋅙̈}}}}{162}{}%
+\contentsline {section}{\ruby {唔}{{\fontsize {7}{30}\selectfont \jc {􍍔̈}}}\ruby {好}{{\fontsize {7}{30}\selectfont \jc {􋍃́}}}\ruby {熱}{{\fontsize {7}{30}\selectfont \jc {􋊔゙}}}}{164}{}%
+\contentsline {section}{\ruby {留}{{\fontsize {7}{30}\selectfont \jc {􋆚̈}}}\ruby {客}{{\fontsize {7}{30}\selectfont \jc {􋌦̀}}}}{166}{}%
+\contentsline {section}{\ruby {心}{{\fontsize {7}{30}\selectfont \jc {􋉆̕}}}\ruby {把}{{\fontsize {7}{30}\selectfont \jc {􋀀́}}}\ruby {定}{{\fontsize {7}{30}\selectfont \jc {􋄃゙}}}}{168}{}%
+\contentsline {section}{\ruby {奴}{{\fontsize {7}{30}\selectfont \jc {􋅻̈}}}\ruby {等}{{\fontsize {7}{30}\selectfont \jc {􋃲́}}}\ruby {你}{{\fontsize {7}{30}\selectfont \jc {􋅩̋}}}}{170}{}%
+\contentsline {section}{\ruby {弔}{{\fontsize {7}{30}\selectfont \jc {􋄀̀}}}\ruby {秋}{{\fontsize {7}{30}\selectfont \jc {􋈌̕}}}\ruby {喜}{{\fontsize {7}{30}\selectfont \jc {􋌱́}}}}{173}{}%
+\contentsline {section}{\ruby {傷}{{\fontsize {7}{30}\selectfont \jc {􋉫̕}}}\ruby {春}{{\fontsize {7}{30}\selectfont \jc {􋈵̕}}}}{178}{}%
+\contentsline {section}{\ruby {花}{{\fontsize {7}{30}\selectfont \jc {􋂫̕}}}\ruby {心}{{\fontsize {7}{30}\selectfont \jc {􋉆̕}}}\ruby {蝶}{{\fontsize {7}{30}\selectfont \jc {􋄄゙}}}}{179}{}%
+\contentsline {section}{\ruby {燈}{{\fontsize {7}{30}\selectfont \jc {􋃲̕}}}\ruby {蛾}{{\fontsize {7}{30}\selectfont \jc {􋍺̈}}}}{180}{}%
+\contentsline {section}{\ruby {長}{{\fontsize {7}{30}\selectfont \jc {􋈲̈}}}\ruby {發}{{\fontsize {7}{30}\selectfont \jc {􋂲̀}}}\ruby {夢}{{\fontsize {7}{30}\selectfont \jc {􋂟゙}}}}{182}{}%
+\contentsline {section}{\ruby {唔}{{\fontsize {7}{30}\selectfont \jc {􍍔̈}}}\ruby {好}{{\fontsize {7}{30}\selectfont \jc {􋍃́}}}\ruby {發}{{\fontsize {7}{30}\selectfont \jc {􋂲̀}}}\ruby {夢}{{\fontsize {7}{30}\selectfont \jc {􋂟゙}}}}{184}{}%
+\contentsline {section}{\ruby {相}{{\fontsize {7}{30}\selectfont \jc {􋉫̕}}}\ruby {思}{{\fontsize {7}{30}\selectfont \jc {􋉕̕}}}\ruby {索}{{\fontsize {7}{30}\selectfont \jc {􋉣̀}}}}{186}{}%
+\contentsline {section}{\ruby {相}{{\fontsize {7}{30}\selectfont \jc {􋉫̕}}}\ruby {思}{{\fontsize {7}{30}\selectfont \jc {􋉕̕}}}\ruby {樹}{{\fontsize {7}{30}\selectfont \jc {􋉰゙}}}}{188}{}%
+\contentsline {section}{\ruby {相}{{\fontsize {7}{30}\selectfont \jc {􋉫̕}}}\ruby {思}{{\fontsize {7}{30}\selectfont \jc {􋉕̕}}}\ruby {結}{{\fontsize {7}{30}\selectfont \jc {􋋍̀}}}}{189}{}%
+\contentsline {section}{\ruby {分}{{\fontsize {7}{30}\selectfont \jc {􋂸̕}}}\ruby {別}{{\fontsize {7}{30}\selectfont \jc {􋀡゙}}}\ruby {淚}{{\fontsize {7}{30}\selectfont \jc {􋇂゙}}}}{191}{}%
+\contentsline {subsection}{分別淚一}{191}{}%
+\contentsline {subsection}{分別淚二}{193}{}%
+\contentsline {subsection}{分別淚三}{194}{}%
+\contentsline {section}{\ruby {無}{{\fontsize {7}{30}\selectfont \jc {􋂗̈}}}\ruby {情}{{\fontsize {7}{30}\selectfont \jc {􋈠̈}}}\ruby {語}{{\fontsize {7}{30}\selectfont \jc {􋊩̋}}}}{195}{}%
+\contentsline {section}{\ruby {無}{{\fontsize {7}{30}\selectfont \jc {􋂗̈}}}\ruby {情}{{\fontsize {7}{30}\selectfont \jc {􋈠̈}}}\ruby {眼}{{\fontsize {7}{30}\selectfont \jc {􋍛̋}}}}{197}{}%
+\contentsline {section}{\ruby {無}{{\fontsize {7}{30}\selectfont \jc {􋂗̈}}}\ruby {情}{{\fontsize {7}{30}\selectfont \jc {􋈠̈}}}\ruby {曲}{{\fontsize {7}{30}\selectfont \jc {􋌔̕}}}}{198}{}%
+\contentsline {section}{\ruby {三}{{\fontsize {7}{30}\selectfont \jc {􋈽̕}}}\ruby {生}{{\fontsize {7}{30}\selectfont \jc {􋈿̕}}}\ruby {債}{{\fontsize {7}{30}\selectfont \jc {􋇉̀}}}}{199}{}%
+\contentsline {section}{\ruby {桄}{{\fontsize {7}{30}\selectfont \jc {􋎷̕}}}\ruby {榔}{{\fontsize {7}{30}\selectfont \jc {􋆶̈}}}\ruby {樹}{{\fontsize {7}{30}\selectfont \jc {􋉰゙}}}}{201}{}%
+\contentsline {section}{\ruby {無}{{\fontsize {7}{30}\selectfont \jc {􋂗̋}}}\ruby {了}{{\fontsize {7}{30}\selectfont \jc {􋆫̋}}}\ruby {賴}{{\fontsize {7}{30}\selectfont \jc {􋆐゙}}}}{203}{}%
+\contentsline {section}{\ruby {對}{{\fontsize {7}{30}\selectfont \jc {􋄗̀}}}\ruby {垂}{{\fontsize {7}{30}\selectfont \jc {􋉭̈}}}\ruby {楊}{{\fontsize {7}{30}\selectfont \jc {􋊤̈}}}}{205}{}%
+\contentsline {section}{\ruby {聽}{{\fontsize {7}{30}\selectfont \jc {􋄴̕}}}\ruby {哀}{{\fontsize {7}{30}\selectfont \jc {􍍹̕}}}\ruby {鴻}{{\fontsize {7}{30}\selectfont \jc {􋍋̈}}}}{206}{}%
+\contentsline {section}{\ruby {我}{{\fontsize {7}{30}\selectfont \jc {􋍺̋}}}\ruby {生}{{\fontsize {7}{30}\selectfont \jc {􋈿̕}}}\ruby {得}{{\fontsize {7}{30}\selectfont \jc {􋃵̕}}}\ruby {咁}{{\fontsize {7}{30}\selectfont \jc {􋊸̀}}}\ruby {俏}{{\fontsize {7}{30}\selectfont \jc {􋈝̀}}}}{208}{}%
+\contentsline {section}{\ruby {唔}{{\fontsize {7}{30}\selectfont \jc {􍍔̈}}}\ruby {係}{{\fontsize {7}{30}\selectfont \jc {􋌨゙}}}\ruby {乜}{{\fontsize {7}{30}\selectfont \jc {􋂂̕}}}\ruby {靚}{{\fontsize {7}{30}\selectfont \jc {􋆦̀}}}}{209}{}%
+\contentsline {section}{\ruby {乜}{{\fontsize {7}{30}\selectfont \jc {􋂂̕}}}\ruby {得}{{\fontsize {7}{30}\selectfont \jc {􋃵̕}}}\ruby {咁}{{\fontsize {7}{30}\selectfont \jc {􋊸̀}}}\ruby {瘦}{{\fontsize {7}{30}\selectfont \jc {􋉅̀}}}}{212}{}%
+\contentsline {section}{\ruby {心}{{\fontsize {7}{30}\selectfont \jc {􋉆̕}}}\ruby {肝}{{\fontsize {7}{30}\selectfont \jc {􋋒̕}}}}{213}{}%
+\contentsline {section}{\ruby {真}{{\fontsize {7}{30}\selectfont \jc {􋇕̕}}}\ruby {正}{{\fontsize {7}{30}\selectfont \jc {􋇧̀}}}\ruby {惡}{{\fontsize {7}{30}\selectfont \jc {􍍾̀}}}\ruby {做}{{\fontsize {7}{30}\selectfont \jc {􋇭゙}}}}{216}{}%
+\contentsline {section}{\ruby {辛}{{\fontsize {7}{30}\selectfont \jc {􋉇̕}}}\ruby {苦}{{\fontsize {7}{30}\selectfont \jc {􋃕́}}}\ruby {半}{{\fontsize {7}{30}\selectfont \jc {􋀬̀}}}\ruby {世}{{\fontsize {7}{30}\selectfont \jc {􋉄̀}}}}{219}{}%
+\contentsline {section}{\ruby {人}{{\fontsize {7}{30}\selectfont \jc {􋊀̈}}}\ruby {實}{{\fontsize {7}{30}\selectfont \jc {􋉊゙}}}\ruby {首}{{\fontsize {7}{30}\selectfont \jc {􋉅́}}}\ruby {惡}{{\fontsize {7}{30}\selectfont \jc {􍍾̀}}}\ruby {做}{{\fontsize {7}{30}\selectfont \jc {􋇭゙}}}}{221}{}%
+\contentsline {section}{\ruby {無}{{\fontsize {7}{30}\selectfont \jc {􋂗̈}}}\ruby {可}{{\fontsize {7}{30}\selectfont \jc {􋍁́}}}\ruby {奈}{{\fontsize {7}{30}\selectfont \jc {􋅺゙}}}}{223}{}%
+\contentsline {section}{\ruby {寄}{{\fontsize {7}{30}\selectfont \jc {􋊿̀}}}\ruby {遠}{{\fontsize {7}{30}\selectfont \jc {􋊪̋}}}}{224}{}%
+\contentsline {section}{\ruby {春}{{\fontsize {7}{30}\selectfont \jc {􋈵̕}}}\ruby {花}{{\fontsize {7}{30}\selectfont \jc {􋂫̕}}}\ruby {秋}{{\fontsize {7}{30}\selectfont \jc {􋈌̕}}}\ruby {月}{{\fontsize {7}{30}\selectfont \jc {􋊫゙}}}}{227}{}%
+\contentsline {subsection}{春}{227}{}%
+\contentsline {subsection}{花}{229}{}%
+\contentsline {subsection}{秋}{230}{}%
+\contentsline {subsection}{月}{232}{}%
+\contentsline {section}{\ruby {情}{{\fontsize {7}{30}\selectfont \jc {􋈠̈}}}\ruby {一}{{\fontsize {7}{30}\selectfont \jc {􋊃̕}}}\ruby {個}{{\fontsize {7}{30}\selectfont \jc {􋋏̀}}}\ruby {字}{{\fontsize {7}{30}\selectfont \jc {􋇣゙}}}}{234}{}%
+\contentsline {section}{\ruby {多}{{\fontsize {7}{30}\selectfont \jc {􋄇̕}}}\ruby {情}{{\fontsize {7}{30}\selectfont \jc {􋈠̈}}}\ruby {柳}{{\fontsize {7}{30}\selectfont \jc {􋆚̋}}}}{236}{}%
+\contentsline {subsection}{多情柳一}{236}{}%
+\contentsline {subsection}{多情柳二}{237}{}%
+\contentsline {section}{\ruby {愁}{{\fontsize {7}{30}\selectfont \jc {􋉅̈}}}\ruby {到}{{\fontsize {7}{30}\selectfont \jc {􋄉́}}}\ruby {冇}{{\fontsize {7}{30}\selectfont \jc {􋂗̋}}}\ruby {解}{{\fontsize {7}{30}\selectfont \jc {􋊭́}}}}{238}{}%
+\contentsline {section}{\ruby {愁}{{\fontsize {7}{30}\selectfont \jc {􋉅̈}}}\ruby {到}{{\fontsize {7}{30}\selectfont \jc {􋄉̀}}}\ruby {極}{{\fontsize {7}{30}\selectfont \jc {􋋎゙}}}\ruby {地}{{\fontsize {7}{30}\selectfont \jc {􋃷゙}}}}{240}{}%
+\contentsline {section}{\ruby {點}{{\fontsize {7}{30}\selectfont \jc {􋄁́}}}\ruby {算}{{\fontsize {7}{30}\selectfont \jc {􋉱̀}}}\ruby {好}{{\fontsize {7}{30}\selectfont \jc {􋍃́}}}}{241}{}%
+\contentsline {subsection}{點算好一}{241}{}%
+\contentsline {subsection}{點算好二}{243}{}%
+\contentsline {section}{\ruby {身}{{\fontsize {7}{30}\selectfont \jc {􋉇̕}}}\ruby {只}{{\fontsize {7}{30}\selectfont \jc {􋇣́}}}\ruby {一}{{\fontsize {7}{30}\selectfont \jc {􋊃̕}}}\ruby {箇}{{\fontsize {7}{30}\selectfont \jc {􋋏̀}}}}{246}{}%
+\contentsline {section}{\ruby {唔}{{\fontsize {7}{30}\selectfont \jc {􍍔̈}}}\ruby {怕}{{\fontsize {7}{30}\selectfont \jc {􋀹̀}}}\ruby {命}{{\fontsize {7}{30}\selectfont \jc {􋂉゙}}}\ruby {蹇}{{\fontsize {7}{30}\selectfont \jc {􋋊́}}}}{247}{}%
+\contentsline {section}{\ruby {嗟}{{\fontsize {7}{30}\selectfont \jc {􋇚̕}}}\ruby {怨}{{\fontsize {7}{30}\selectfont \jc {􋊪̀}}}\ruby {命}{{\fontsize {7}{30}\selectfont \jc {􋂉゙}}}\ruby {少}{{\fontsize {7}{30}\selectfont \jc {􋉖́}}}}{249}{}%
+\contentsline {section}{\ruby {吹}{{\fontsize {7}{30}\selectfont \jc {􋈴̕}}}\ruby {不}{{\fontsize {7}{30}\selectfont \jc {􋀐̕}}}\ruby {斷}{{\fontsize {7}{30}\selectfont \jc {􋄛゙}}}}{251}{}%
+\contentsline {section}{\ruby {相}{{\fontsize {7}{30}\selectfont \jc {􋉫̕}}}\ruby {思}{{\fontsize {7}{30}\selectfont \jc {􋉕̕}}}\ruby {纜}{{\fontsize {7}{30}\selectfont \jc {􋆒́}}}}{252}{}%
+\contentsline {section}{\ruby {相}{{\fontsize {7}{30}\selectfont \jc {􋉫̕}}}\ruby {思}{{\fontsize {7}{30}\selectfont \jc {􋉕̕}}}\ruby {病}{{\fontsize {7}{30}\selectfont \jc {􋀗゙}}}}{254}{}%
+\contentsline {section}{\ruby {銷}{{\fontsize {7}{30}\selectfont \jc {􋉖̕}}}\ruby {魂}{{\fontsize {7}{30}\selectfont \jc {􋐏̈}}}\ruby {柳}{{\fontsize {7}{30}\selectfont \jc {􋆚̋}}}}{256}{}%
+\contentsline {section}{\ruby {煙}{{\fontsize {7}{30}\selectfont \jc {􋊑̕}}}\ruby {花}{{\fontsize {7}{30}\selectfont \jc {􋂫̕}}}\ruby {地}{{\fontsize {7}{30}\selectfont \jc {􋃷゙}}}}{258}{}%
+\contentsline {section}{\ruby {鴛}{{\fontsize {7}{30}\selectfont \jc {􋊑̕}}}\ruby {鴦}{{\fontsize {7}{30}\selectfont \jc {􋊤̕}}}}{259}{}%
+\contentsline {section}{\ruby {齊}{{\fontsize {7}{30}\selectfont \jc {􋈋̈}}}\ruby {紈}{{\fontsize {7}{30}\selectfont \jc {􋊪̈}}}\ruby {扇}{{\fontsize {7}{30}\selectfont \jc {􋉘̀}}}}{261}{}%
+\contentsline {section}{\ruby {結}{{\fontsize {7}{30}\selectfont \jc {􋋍̀}}}\ruby {絲}{{\fontsize {7}{30}\selectfont \jc {􋉕̕}}}\ruby {蘿}{{\fontsize {7}{30}\selectfont \jc {􋆲̈}}}}{263}{}%
+\contentsline {section}{\ruby {對}{{\fontsize {7}{30}\selectfont \jc {􋄗̀}}}\ruby {孤}{{\fontsize {7}{30}\selectfont \jc {􋋖̕}}}\ruby {燈}{{\fontsize {7}{30}\selectfont \jc {􋃲̕}}}}{264}{}%
+\contentsline {section}{\ruby {桃}{{\fontsize {7}{30}\selectfont \jc {􋅂̈}}}\ruby {花}{{\fontsize {7}{30}\selectfont \jc {􋂫̕}}}\ruby {扇}{{\fontsize {7}{30}\selectfont \jc {􋉘̀}}}}{267}{}%
+\contentsline {section}{\ruby {船}{{\fontsize {7}{30}\selectfont \jc {􋉱̈}}}\ruby {頭}{{\fontsize {7}{30}\selectfont \jc {􋄨̈}}}\ruby {浪}{{\fontsize {7}{30}\selectfont \jc {􋆶̈}}}}{269}{}%
+\contentsline {section}{\ruby {聽}{{\fontsize {7}{30}\selectfont \jc {􋄴̕}}}\ruby {烏}{{\fontsize {7}{30}\selectfont \jc {􋐬̕}}}\ruby {啼}{{\fontsize {7}{30}\selectfont \jc {􋄧̈}}}}{270}{}%
+\contentsline {section}{\ruby {梳}{{\fontsize {7}{30}\selectfont \jc {􋉝̕}}}\ruby {髻}{{\fontsize {7}{30}\selectfont \jc {􋌓̀}}}}{271}{}%
+\contentsline {section}{\ruby {還}{{\fontsize {7}{30}\selectfont \jc {􋐆̈}}}\ruby {花}{{\fontsize {7}{30}\selectfont \jc {􋂫̕}}}\ruby {債}{{\fontsize {7}{30}\selectfont \jc {􋇉̀}}}}{273}{}%
+\contentsline {section}{\ruby {點}{{\fontsize {7}{30}\selectfont \jc {􋄁́}}}\ruby {清}{{\fontsize {7}{30}\selectfont \jc {􋈠̕}}}\ruby {油}{{\fontsize {7}{30}\selectfont \jc {􋉾́}}}}{275}{}%
+\contentsline {chapter}{\numberline {4}Notes}{277}{}%

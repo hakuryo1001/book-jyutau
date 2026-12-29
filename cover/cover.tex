@@ -1,0 +1,71 @@
+% =============================================================================
+% Outer cover — KDP 6" x 9" paperback. Compile from cover/:
+%   xelatex -output-directory=out cover.tex
+% Spine reset for the 334-page interior (white paper: 0.002252 in/page).
+% =============================================================================
+
+\documentclass[11pt]{article}
+
+\usepackage[
+  paperwidth=13.002168in,
+  paperheight=9.25in,
+  margin=0in,
+  headheight=0pt,
+  headsep=0pt,
+  footskip=0pt,
+]{geometry}
+
+\usepackage{import}
+\subimport{}{cover-preamble.tex}
+
+\usepackage{tikz}
+
+\newlength{\bleed}
+\setlength{\bleed}{0.125in}
+
+\newlength{\trimwidth}
+\setlength{\trimwidth}{6in}
+
+\newlength{\trimheight}
+\setlength{\trimheight}{9in}
+
+\newlength{\spinewidth}
+\setlength{\spinewidth}{0.752168in}
+
+\newlength{\safemargin}
+\setlength{\safemargin}{0.125in}
+
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+
+\begin{document}
+\jcz{}
+\normalfont
+\thispagestyle{empty}
+
+\begin{tikzpicture}[
+  x=1in,
+  y=1in,
+  every node/.style={inner sep=0pt, outer sep=0pt},
+]
+  \useasboundingbox (0,0) rectangle (13.002168,9.25);
+
+  \node[anchor=center, inner sep=0] at (3.125,6.5) {\includegraphics[width=1.25in]{../pics/kowloon-publishing-logo.jpg}};
+  \node[anchor=center, align=center, font=\Large\bfseries] at (3.125,5.5) {Kowloon Publishing};
+  \node[anchor=center, align=center, font=\Large\bfseries] at (3.125,5.3) {九龍印書館};
+
+  \node[anchor=center, font=\scriptsize\sffamily, black, align=center] at (6.501084,8.75) {粵};
+  \node[anchor=center, font=\scriptsize\sffamily, black, align=center] at (6.501084,8.50) {謳};
+
+  \node[anchor=center, font=\scriptsize\sffamily, black, align=center] at (6.501084,1.5) {九};
+  \node[anchor=center, font=\scriptsize\sffamily, black, align=center] at (6.501084,1.25) {龍};
+  \node[anchor=center, font=\scriptsize\sffamily, black, align=center] at (6.501084,1.0) {印};
+  \node[anchor=center, font=\scriptsize\sffamily, black, align=center] at (6.501084,0.75) {書};
+  \node[anchor=center, font=\scriptsize\sffamily, black, align=center] at (6.501084,0.5) {館};
+
+  \node[anchor=center, align=center] at (9.877168,5.6) {\fontsize{28}{34}\selectfont \ruby{粵}{\jc{􋊫゙}}\ruby{謳}{\jc{􍍠̕}}};
+  \node[anchor=center, align=center, font=\Large] at (9.877168,4.7) {\ruby{招}{\jc{􋇤̕}}\ruby{子}{\jc{􋇣́}}\ruby{庸}{\jc{􋊠̈}}};
+  \node[anchor=center, align=center, font=\large] at (9.877168,3.9) {Cantonese Love-Songs};
+\end{tikzpicture}
+
+\end{document}

@@ -1,25 +1,24 @@
-This is XeTeX, Version 3.141592653-2.6-0.999998 (TeX Live 2026) (preloaded format=xelatex 2026.5.14)  20 DEC 2026 23:48
+This is XeTeX, Version 3.141592653-2.6-0.999998 (TeX Live 2026) (preloaded format=xelatex 2026.5.14)  30 DEC 2026 00:55
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
-**main.tex
-(./main.tex
+**cover.tex
+(./cover.tex
 LaTeX2e <2025-11-01>
 L3 programming layer <2026-01-19>
-(/usr/local/texlive/2026/texmf-dist/tex/latex/base/book.cls
-Document Class: book 2025/01/22 v1.4n Standard LaTeX document class
-(/usr/local/texlive/2026/texmf-dist/tex/latex/base/bk10.clo
-File: bk10.clo 2025/01/22 v1.4n Standard LaTeX file (size option)
+(/usr/local/texlive/2026/texmf-dist/tex/latex/base/article.cls
+Document Class: article 2025/01/22 v1.4n Standard LaTeX document class
+(/usr/local/texlive/2026/texmf-dist/tex/latex/base/size11.clo
+File: size11.clo 2025/01/22 v1.4n Standard LaTeX file (size option)
 )
 \c@part=\count271
-\c@chapter=\count272
-\c@section=\count273
-\c@subsection=\count274
-\c@subsubsection=\count275
-\c@paragraph=\count276
-\c@subparagraph=\count277
-\c@figure=\count278
-\c@table=\count279
+\c@section=\count272
+\c@subsection=\count273
+\c@subsubsection=\count274
+\c@paragraph=\count275
+\c@subparagraph=\count276
+\c@figure=\count277
+\c@table=\count278
 \abovecaptionskip=\skip49
 \belowcaptionskip=\skip50
 \bibindent=\dimen148
@@ -37,9 +36,9 @@ Package: ifvtex 2019/10/25 v1.7 ifvtex legacy package. Use iftex instead.
 (/usr/local/texlive/2026/texmf-dist/tex/generic/iftex/iftex.sty
 Package: iftex 2024/12/12 v1.0g TeX engine tests
 ))
-\Gm@cnth=\count280
-\Gm@cntv=\count281
-\c@Gm@tempcnt=\count282
+\Gm@cnth=\count279
+\Gm@cntv=\count280
+\c@Gm@tempcnt=\count281
 \Gm@bindingoffset=\dimen149
 \Gm@wd@mp=\dimen150
 \Gm@odd@mp=\dimen151
@@ -50,23 +49,19 @@ Package: iftex 2024/12/12 v1.0g TeX engine tests
 \Gm@layoutvoffset=\dimen156
 \Gm@dimlist=\toks18
 )
-(/usr/local/texlive/2026/texmf-dist/tex/latex/base/inputenc.sty
-Package: inputenc 2024/02/08 v1.3d Input encoding file
-\inpenc@prehook=\toks19
-\inpenc@posthook=\toks20
-
-
-Package inputenc Warning: inputenc package ignored with utf8 based engines.
-
-) (/usr/local/texlive/2026/texmf-dist/tex/latex/ctex/ctex.sty
+(/usr/local/texlive/2026/texmf-dist/tex/latex/import/import.sty
+Package: import 2020/04/01  v 6.2
+)
+(./cover-preamble.tex
+(/usr/local/texlive/2026/texmf-dist/tex/latex/ctex/ctex.sty
 (/usr/local/texlive/2026/texmf-dist/tex/latex/l3kernel/expl3.sty
 Package: expl3 2026-01-19 L3 programming layer (loader) 
 
 (/usr/local/texlive/2026/texmf-dist/tex/latex/l3backend/l3backend-xetex.def
 File: l3backend-xetex.def 2025-10-09 L3 backend support: XeTeX
-\g__graphics_track_int=\count283
-\g__pdfannot_backend_int=\count284
-\g__pdfannot_backend_link_int=\count285
+\g__graphics_track_int=\count282
+\g__pdfannot_backend_int=\count283
+\g__pdfannot_backend_link_int=\count284
 ))
 Package: ctex 2022/07/14 v2.5.10 Chinese adapter in LaTeX (CTEX)
 
@@ -337,11 +332,11 @@ put line 193.
 LaTeX Encoding Info:    Redeclaring text symbol \textdiv (encoding TS1) on inpu
 t line 194.
 ))
-\l__ctex_tmp_int=\count286
+\l__ctex_tmp_int=\count285
 \l__ctex_tmp_box=\box53
 \l__ctex_tmp_dim=\dimen157
-\g__ctex_section_depth_int=\count287
-\g__ctex_font_size_int=\count288
+\g__ctex_section_depth_int=\count286
+\g__ctex_font_size_int=\count287
 
 (/usr/local/texlive/2026/texmf-dist/tex/latex/ctex/config/ctexopts.cfg
 File: ctexopts.cfg 2022/07/14 v2.5.10 Option configuration file (CTEX)
@@ -355,13 +350,13 @@ Package: xeCJK 2022/08/05 v3.9.1 Typesetting CJK scripts with XeLaTeX
 y
 Package: xtemplate 2025-10-09 L3 Experimental prototype document functions
 )
-\l__xeCJK_tmp_int=\count289
+\l__xeCJK_tmp_int=\count288
 \l__xeCJK_tmp_box=\box54
 \l__xeCJK_tmp_dim=\dimen158
 \l__xeCJK_tmp_skip=\skip51
-\g__xeCJK_space_factor_int=\count290
-\l__xeCJK_begin_int=\count291
-\l__xeCJK_end_int=\count292
+\g__xeCJK_space_factor_int=\count289
+\l__xeCJK_begin_int=\count290
+\l__xeCJK_end_int=\count291
 \c__xeCJK_CJK_class_int=\XeTeXcharclass1
 \c__xeCJK_FullLeft_class_int=\XeTeXcharclass2
 \c__xeCJK_FullRight_class_int=\XeTeXcharclass3
@@ -371,8 +366,8 @@ Package: xtemplate 2025-10-09 L3 Experimental prototype document functions
 \c__xeCJK_CM_class_int=\XeTeXcharclass7
 \c__xeCJK_HangulJamo_class_int=\XeTeXcharclass8
 \l__xeCJK_last_skip=\skip52
-\c__xeCJK_none_node=\count293
-\g__xeCJK_node_int=\count294
+\c__xeCJK_none_node=\count292
+\g__xeCJK_node_int=\count293
 \c__xeCJK_CJK_node_dim=\dimen159
 \c__xeCJK_CJK-space_node_dim=\dimen160
 \c__xeCJK_default_node_dim=\dimen161
@@ -383,10 +378,10 @@ Package: xtemplate 2025-10-09 L3 Experimental prototype document functions
 \l__xeCJK_ecglue_skip=\skip55
 \l__xeCJK_punct_kern_skip=\skip56
 \l__xeCJK_indent_box=\box55
-\l__xeCJK_last_penalty_int=\count295
+\l__xeCJK_last_penalty_int=\count294
 \l__xeCJK_last_bound_dim=\dimen164
 \l__xeCJK_last_kern_dim=\dimen165
-\l__xeCJK_widow_penalty_int=\count296
+\l__xeCJK_widow_penalty_int=\count295
 
 LaTeX template Info: Declaring template type 'xeCJK/punctuation' taking 0
 (template)           argument(s) on line 2396.
@@ -410,10 +405,10 @@ LaTeX template Info: Declaring template type 'xeCJK/punctuation' taking 0
 \l__xeCJK_margin_dim=\dimen182
 \l__xeCJK_minimum_bound_dim=\dimen183
 \l__xeCJK_kerning_margin_dim=\dimen184
-\g__xeCJK_family_int=\count297
-\l__xeCJK_fam_int=\count298
-\g__xeCJK_fam_allocation_int=\count299
-\l__xeCJK_verb_case_int=\count300
+\g__xeCJK_family_int=\count296
+\l__xeCJK_fam_int=\count297
+\g__xeCJK_fam_allocation_int=\count298
+\l__xeCJK_verb_case_int=\count299
 \l__xeCJK_verb_exspace_skip=\skip57
  (/usr/local/texlive/2026/texmf-dist/tex/latex/fontspec/fontspec.sty
 (/usr/local/texlive/2026/texmf-dist/tex/latex/l3packages/xparse/xparse.sty
@@ -424,17 +419,17 @@ Package: fontspec 2025/09/29 v2.9g Font selection for XeLaTeX and LuaLaTeX
 (/usr/local/texlive/2026/texmf-dist/tex/latex/fontspec/fontspec-xetex.sty
 Package: fontspec-xetex 2025/09/29 v2.9g Font selection for XeLaTeX and LuaLaTe
 X
-\l__fontspec_script_int=\count301
-\l__fontspec_language_int=\count302
-\l__fontspec_strnum_int=\count303
-\l__fontspec_tmp_int=\count304
-\l__fontspec_tmpa_int=\count305
-\l__fontspec_tmpb_int=\count306
-\l__fontspec_tmpc_int=\count307
-\l__fontspec_em_int=\count308
-\l__fontspec_emdef_int=\count309
-\l__fontspec_strong_int=\count310
-\l__fontspec_strongdef_int=\count311
+\l__fontspec_script_int=\count300
+\l__fontspec_language_int=\count301
+\l__fontspec_strnum_int=\count302
+\l__fontspec_tmp_int=\count303
+\l__fontspec_tmpa_int=\count304
+\l__fontspec_tmpb_int=\count305
+\l__fontspec_tmpc_int=\count306
+\l__fontspec_em_int=\count307
+\l__fontspec_emdef_int=\count308
+\l__fontspec_strong_int=\count309
+\l__fontspec_strongdef_int=\count310
 \l__fontspec_tmpa_dim=\dimen185
 \l__fontspec_tmpb_dim=\dimen186
 \l__fontspec_tmpc_dim=\dimen187
@@ -453,8 +448,8 @@ File: xeCJK.cfg 2022/08/05 v3.9.1 Configuration file for xeCJK package
 
 (/usr/local/texlive/2026/texmf-dist/tex/latex/zhnumber/zhnumber.sty
 Package: zhnumber 2022/07/14 v3.0 Typesetting numbers with Chinese glyphs
-\l__zhnum_scale_int=\count312
-\l__zhnum_tmp_int=\count313
+\l__zhnum_scale_int=\count311
+\l__zhnum_tmp_int=\count312
 
 (/usr/local/texlive/2026/texmf-dist/tex/latex/zhnumber/zhnumber-utf8.cfg
 File: zhnumber-utf8.cfg 2022/07/14 v3.0 Chinese numerals with UTF8 encoding
@@ -516,55 +511,7 @@ Package fontspec Info:
 ))) (/usr/local/texlive/2026/texmf-dist/tex/latex/ctex/config/ctex.cfg
 File: ctex.cfg 2022/07/14 v2.5.10 Configuration file (CTEX)
 )
-(/usr/local/texlive/2026/texmf-dist/tex/latex/fancyhdr/fancyhdr.sty
-Package: fancyhdr 2025/02/07 v5.2 Extensive control of page headers and footers
-
-\f@nch@headwidth=\skip59
-\f@nch@offset@elh=\skip60
-\f@nch@offset@erh=\skip61
-\f@nch@offset@olh=\skip62
-\f@nch@offset@orh=\skip63
-\f@nch@offset@elf=\skip64
-\f@nch@offset@erf=\skip65
-\f@nch@offset@olf=\skip66
-\f@nch@offset@orf=\skip67
-\f@nch@height=\skip68
-\f@nch@footalignment=\skip69
-\f@nch@widthL=\skip70
-\f@nch@widthC=\skip71
-\f@nch@widthR=\skip72
-\@temptokenb=\toks21
-)
-
-Package xeCJK Warning: Redefining CJKfamily `\CJKrmdefault' (STSong(0)).
-
-
-Package fontspec Info: 
-(fontspec)             Could not resolve font "BabelStone Han/BI" (it probably
-(fontspec)             doesn't exist).
-
-
-Package fontspec Info: 
-(fontspec)             Could not resolve font "BabelStone Han/B" (it probably
-(fontspec)             doesn't exist).
-
-
-Package fontspec Info: 
-(fontspec)             Could not resolve font "BabelStone Han/I" (it probably
-(fontspec)             doesn't exist).
-
-
-Package fontspec Info: 
-(fontspec)             Font family 'BabelStoneHan(0)' created for font
-(fontspec)             'BabelStone Han' with options [Script={CJK}].
-(fontspec)              
-(fontspec)              This font family consists of the following NFSS
-(fontspec)             series/shapes:
-(fontspec)              
-(fontspec)             - 'normal' (m/n) with NFSS spec.: <->"BabelStone
-(fontspec)             Han/OT:script=hani;language=dflt;"
-
-(../latex-jyutcitzi/load.tex (../latex-jyutcitzi/johab.tex
+(../../latex-jyutcitzi/load.tex (../../latex-jyutcitzi/johab.tex
 
 Package fontspec Info: 
 (fontspec)             Could not resolve font "Jyutcitzi Johab Serif/BI" (it
@@ -675,66 +622,239 @@ Package fontspec Info:
 (fontspec)             BabelStone/OT:script=DFLT;language=dflt;+ccmp,+liga,+rli
 g;"
 
+\jcz@seat@class=\XeTeXcharclass9
+\l_jcz_peek_int=\count313
 ))
+(../preamble/fonts-and-ruby.tex
 
-! Package fontspec Error: 
-(fontspec)                The font "batang" cannot be found; this may be but
-(fontspec)                usually is not a fontspec bug. Either there is a
-(fontspec)                typo in the font name/file, the font is not
-(fontspec)                installed (correctly), or there is a bug in the
-(fontspec)                underlying font loading engine (XeTeX/luaotfload).
-
-For immediate help type H <return>.
- ...                                              
-                                                  
-l.59 ...atang}[Path = ../fonts/, Extension = .ttf]
-                                                  
-
-A font might not be found for many reasons.
- Check the spelling, where the font is installed etc. etc.
-
- When in doubt, ask someone for help!
-
-
-
-! Package fontspec Error: 
-(fontspec)                The font "batang" cannot be found; this may be but
-(fontspec)                usually is not a fontspec bug. Either there is a
-(fontspec)                typo in the font name/file, the font is not
-(fontspec)                installed (correctly), or there is a bug in the
-(fontspec)                underlying font loading engine (XeTeX/luaotfload).
-
-For immediate help type H <return>.
- ...                                              
-                                                  
-l.59 ...atang}[Path = ../fonts/, Extension = .ttf]
-                                                  
-
-A font might not be found for many reasons.
- Check the spelling, where the font is installed etc. etc.
-
- When in doubt, ask someone for help!
+Package fontspec Info: 
+(fontspec)             Font family 'SourceSerif4(0)' created for font
+(fontspec)             'SourceSerif4' with options [Ligatures=TeX,Extension =
+(fontspec)             .otf,UprightFont = *-Regular,ItalicFont =
+(fontspec)             *-RegularIt,BoldFont = *-Bold,BoldItalicFont =
+(fontspec)             *-BoldIt,Ligatures = TeX].
+(fontspec)              
+(fontspec)              This font family consists of the following NFSS
+(fontspec)             series/shapes:
+(fontspec)              
+(fontspec)             - 'normal' (m/n) with NFSS spec.:
+(fontspec)             <->"[SourceSerif4-Regular.otf]/OT:script=latn;language=d
+flt;mapping=tex-text;"
+(fontspec)             - 'small caps'  (m/sc) with NFSS spec.:
+(fontspec)             <->"[SourceSerif4-Regular.otf]/OT:script=latn;language=d
+flt;+smcp;mapping=tex-text;"
+(fontspec)             - 'bold' (b/n) with NFSS spec.:
+(fontspec)             <->"[SourceSerif4-Bold.otf]/OT:script=latn;language=dflt
+;mapping=tex-text;"
+(fontspec)             - 'bold small caps'  (b/sc) with NFSS spec.:
+(fontspec)             <->"[SourceSerif4-Bold.otf]/OT:script=latn;language=dflt
+;+smcp;mapping=tex-text;"
+(fontspec)             - 'italic' (m/it) with NFSS spec.:
+(fontspec)             <->"[SourceSerif4-RegularIt.otf]/OT:script=latn;language
+=dflt;mapping=tex-text;"
+(fontspec)             - 'bold italic' (b/it) with NFSS spec.:
+(fontspec)             <->"[SourceSerif4-BoldIt.otf]/OT:script=latn;language=df
+lt;mapping=tex-text;"
 
 
+Package fontspec Info: 
+(fontspec)             texgyreheros-regular scale = 0.906486930668319.
 
-! Package fontspec Error: 
-(fontspec)                The font "batang" cannot be found; this may be but
-(fontspec)                usually is not a fontspec bug. Either there is a
-(fontspec)                typo in the font name/file, the font is not
-(fontspec)                installed (correctly), or there is a bug in the
-(fontspec)                underlying font loading engine (XeTeX/luaotfload).
 
-For immediate help type H <return>.
- ...                                              
-                                                  
-l.59 ...atang}[Path = ../fonts/, Extension = .ttf]
-                                                  
+Package fontspec Info: 
+(fontspec)             texgyreheros-regular scale = 0.906486930668319.
 
-A font might not be found for many reasons.
- Check the spelling, where the font is installed etc. etc.
 
- When in doubt, ask someone for help!
+Package fontspec Info: 
+(fontspec)             texgyreheros-regular scale = 0.906486930668319.
 
+
+Package fontspec Info: 
+(fontspec)             texgyreheros-bold scale = 0.879627885372179.
+
+
+Package fontspec Info: 
+(fontspec)             texgyreheros-bold scale = 0.879627885372179.
+
+
+Package fontspec Info: 
+(fontspec)             texgyreheros-italic scale = 0.906486930668319.
+
+
+Package fontspec Info: 
+(fontspec)             texgyreheros-italic scale = 0.906486930668319.
+
+
+Package fontspec Info: 
+(fontspec)             texgyreheros-bolditalic scale = 0.879627885372179.
+
+
+Package fontspec Info: 
+(fontspec)             texgyreheros-bolditalic scale = 0.879627885372179.
+
+
+Package fontspec Info: 
+(fontspec)             Font family 'texgyreheros(0)' created for font
+(fontspec)             'texgyreheros' with options [Ligatures=TeX,Extension =
+(fontspec)             .otf,UprightFont = *-regular,ItalicFont =
+(fontspec)             *-italic,BoldFont = *-bold,BoldItalicFont =
+(fontspec)             *-bolditalic,Ligatures = TeX,Scale = MatchLowercase].
+(fontspec)              
+(fontspec)              This font family consists of the following NFSS
+(fontspec)             series/shapes:
+(fontspec)              
+(fontspec)             - 'normal' (m/n) with NFSS spec.:
+(fontspec)             <->s*[0.906486930668319]"[texgyreheros-regular.otf]/OT:s
+cript=latn;language=dflt;mapping=tex-text;"
+(fontspec)             - 'small caps'  (m/sc) with NFSS spec.:
+(fontspec)             <->s*[0.906486930668319]"[texgyreheros-regular.otf]/OT:s
+cript=latn;language=dflt;+smcp;mapping=tex-text;"
+(fontspec)             - 'bold' (b/n) with NFSS spec.:
+(fontspec)             <->s*[0.879627885372179]"[texgyreheros-bold.otf]/OT:scri
+pt=latn;language=dflt;mapping=tex-text;"
+(fontspec)             - 'bold small caps'  (b/sc) with NFSS spec.:
+(fontspec)             <->s*[0.879627885372179]"[texgyreheros-bold.otf]/OT:scri
+pt=latn;language=dflt;+smcp;mapping=tex-text;"
+(fontspec)             - 'italic' (m/it) with NFSS spec.:
+(fontspec)             <->s*[0.906486930668319]"[texgyreheros-italic.otf]/OT:sc
+ript=latn;language=dflt;mapping=tex-text;"
+(fontspec)             - 'italic small caps'  (m/scit) with NFSS spec.:
+(fontspec)             <->s*[0.906486930668319]"[texgyreheros-italic.otf]/OT:sc
+ript=latn;language=dflt;+smcp;mapping=tex-text;"
+(fontspec)             - 'bold italic' (b/it) with NFSS spec.:
+(fontspec)             <->s*[0.879627885372179]"[texgyreheros-bolditalic.otf]/O
+T:script=latn;language=dflt;mapping=tex-text;"
+(fontspec)             - 'bold italic small caps'  (b/scit) with NFSS spec.:
+(fontspec)             <->s*[0.879627885372179]"[texgyreheros-bolditalic.otf]/O
+T:script=latn;language=dflt;+smcp;mapping=tex-text;"
+
+
+Package fontspec Info: 
+(fontspec)             texgyrecursor-regular scale = 1.139085307169973.
+
+
+Package fontspec Info: 
+(fontspec)             texgyrecursor-regular scale = 1.139085307169973.
+
+
+Package fontspec Info: 
+(fontspec)             texgyrecursor-regular scale = 1.139085307169973.
+
+
+Package fontspec Info: 
+(fontspec)             texgyrecursor-bold scale = 1.086954719387755.
+
+
+Package fontspec Info: 
+(fontspec)             texgyrecursor-bold scale = 1.086954719387755.
+
+
+Package fontspec Info: 
+(fontspec)             texgyrecursor-italic scale = 1.139085307169973.
+
+
+Package fontspec Info: 
+(fontspec)             texgyrecursor-italic scale = 1.139085307169973.
+
+
+Package fontspec Info: 
+(fontspec)             texgyrecursor-bolditalic scale = 1.086954719387755.
+
+
+Package fontspec Info: 
+(fontspec)             texgyrecursor-bolditalic scale = 1.086954719387755.
+
+
+Package fontspec Info: 
+(fontspec)             Font family 'texgyrecursor(0)' created for font
+(fontspec)             'texgyrecursor' with options
+(fontspec)             [WordSpace={1,0,0},HyphenChar=None,PunctuationSpace=Word
+Space,Extension
+(fontspec)             = .otf,UprightFont = *-regular,ItalicFont =
+(fontspec)             *-italic,BoldFont = *-bold,BoldItalicFont =
+(fontspec)             *-bolditalic,Scale = MatchLowercase].
+(fontspec)              
+(fontspec)              This font family consists of the following NFSS
+(fontspec)             series/shapes:
+(fontspec)              
+(fontspec)             - 'normal' (m/n) with NFSS spec.:
+(fontspec)             <->s*[1.139085307169973]"[texgyrecursor-regular.otf]/OT:
+script=latn;language=dflt;"
+(fontspec)             - 'small caps'  (m/sc) with NFSS spec.:
+(fontspec)             <->s*[1.139085307169973]"[texgyrecursor-regular.otf]/OT:
+script=latn;language=dflt;+smcp;"
+(fontspec)             and font adjustment code:
+(fontspec)             \fontdimen 2\font =1\fontdimen 2\font \fontdimen 3\font
+(fontspec)             =0\fontdimen 3\font \fontdimen 4\font =0\fontdimen
+(fontspec)             4\font \fontdimen 7\font =0\fontdimen 2\font
+(fontspec)             \tex_hyphenchar:D \font =-1\scan_stop: 
+(fontspec)             - 'bold' (b/n) with NFSS spec.:
+(fontspec)             <->s*[1.086954719387755]"[texgyrecursor-bold.otf]/OT:scr
+ipt=latn;language=dflt;"
+(fontspec)             - 'bold small caps'  (b/sc) with NFSS spec.:
+(fontspec)             <->s*[1.086954719387755]"[texgyrecursor-bold.otf]/OT:scr
+ipt=latn;language=dflt;+smcp;"
+(fontspec)             and font adjustment code:
+(fontspec)             \fontdimen 2\font =1\fontdimen 2\font \fontdimen 3\font
+(fontspec)             =0\fontdimen 3\font \fontdimen 4\font =0\fontdimen
+(fontspec)             4\font \fontdimen 7\font =0\fontdimen 2\font
+(fontspec)             \tex_hyphenchar:D \font =-1\scan_stop: 
+(fontspec)             - 'italic' (m/it) with NFSS spec.:
+(fontspec)             <->s*[1.139085307169973]"[texgyrecursor-italic.otf]/OT:s
+cript=latn;language=dflt;"
+(fontspec)             - 'italic small caps'  (m/scit) with NFSS spec.:
+(fontspec)             <->s*[1.139085307169973]"[texgyrecursor-italic.otf]/OT:s
+cript=latn;language=dflt;+smcp;"
+(fontspec)             and font adjustment code:
+(fontspec)             \fontdimen 2\font =1\fontdimen 2\font \fontdimen 3\font
+(fontspec)             =0\fontdimen 3\font \fontdimen 4\font =0\fontdimen
+(fontspec)             4\font \fontdimen 7\font =0\fontdimen 2\font
+(fontspec)             \tex_hyphenchar:D \font =-1\scan_stop: 
+(fontspec)             - 'bold italic' (b/it) with NFSS spec.:
+(fontspec)             <->s*[1.086954719387755]"[texgyrecursor-bolditalic.otf]/
+OT:script=latn;language=dflt;"
+(fontspec)             - 'bold italic small caps'  (b/scit) with NFSS spec.:
+(fontspec)             <->s*[1.086954719387755]"[texgyrecursor-bolditalic.otf]/
+OT:script=latn;language=dflt;+smcp;"
+(fontspec)             and font adjustment code:
+(fontspec)             \fontdimen 2\font =1\fontdimen 2\font \fontdimen 3\font
+(fontspec)             =0\fontdimen 3\font \fontdimen 4\font =0\fontdimen
+(fontspec)             4\font \fontdimen 7\font =0\fontdimen 2\font
+(fontspec)             \tex_hyphenchar:D \font =-1\scan_stop: 
+
+
+
+Package xeCJK Warning: Redefining CJKfamily `\CJKrmdefault' (STSong(0)).
+
+
+Package fontspec Info: 
+(fontspec)             Could not resolve font "BabelStone Han/BI" (it probably
+(fontspec)             doesn't exist).
+
+
+Package fontspec Info: 
+(fontspec)             Could not resolve font "BabelStone Han/B" (it probably
+(fontspec)             doesn't exist).
+
+
+Package fontspec Info: 
+(fontspec)             Could not resolve font "BabelStone Han/I" (it probably
+(fontspec)             doesn't exist).
+
+
+Package fontspec Info: 
+(fontspec)             Font family 'BabelStoneHan(0)' created for font
+(fontspec)             'BabelStone Han' with options [Script={CJK}].
+(fontspec)              
+(fontspec)              This font family consists of the following NFSS
+(fontspec)             series/shapes:
+(fontspec)              
+(fontspec)             - 'normal' (m/n) with NFSS spec.: <->"BabelStone
+(fontspec)             Han/OT:script=hani;language=dflt;"
+
+(../../latex-jyutcitzi/load.tex (../../latex-jyutcitzi/johab.tex))
+
+Package xeCJK Warning: Redefining CJKfamily `\CJKsfdefault' (STXihei).
 
 
 Package fontspec Info: 
@@ -745,33 +865,53 @@ Package fontspec Info:
 (fontspec)             series/shapes:
 (fontspec)              
 (fontspec)             - 'normal' (m/n) with NFSS spec.:
-(fontspec)             <->"[../fonts/batang.ttf]/OT"
-(fontspec)             - 'small caps'  (m/sc) with NFSS spec.:
-(fontspec)             <->"[../fonts/batang.ttf]/OT"
+(fontspec)             <->"[../fonts/batang.ttf]/OT:language=dflt;"
 
-(/usr/local/texlive/2026/texmf-dist/tex/latex/epigraph/epigraph.sty
-Package: epigraph 2020/01/02 v1.5e typesetting epigraphs
+(/usr/local/texlive/2026/texmf-dist/tex/latex/microtype/microtype.sty
+Package: microtype 2026/03/01 v3.2d Micro-typographical refinements (RS)
 
-(/usr/local/texlive/2026/texmf-dist/tex/latex/nextpage/nextpage.sty
-Package: nextpage 2009/09/03 v1.1a additional page commands
+(/usr/local/texlive/2026/texmf-dist/tex/latex/etoolbox/etoolbox.sty
+Package: etoolbox 2025/10/02 v2.5m e-TeX tools for LaTeX (JAW)
+\etb@tempcnta=\count314
 )
-\beforeepigraphskip=\skip73
-\afterepigraphskip=\skip74
-\epigraphwidth=\skip75
-\epigraphrule=\skip76
+\MT@toks=\toks19
+\MT@tempbox=\box56
+\MT@count=\count315
+LaTeX Info: Redefining \noprotrusionifhmode on input line 1084.
+LaTeX Info: Redefining \leftprotrusion on input line 1085.
+\MT@prot@toks=\toks20
+LaTeX Info: Redefining \rightprotrusion on input line 1104.
+LaTeX Info: Redefining \textls on input line 1449.
+\MT@outer@kern=\dimen190
+LaTeX Info: Redefining \microtypecontext on input line 2053.
+LaTeX Info: Redefining \textmicrotypecontext on input line 2070.
+\MT@listname@count=\count316
+
+(/usr/local/texlive/2026/texmf-dist/tex/latex/microtype/microtype-xetex.def
+File: microtype-xetex.def 2026/03/01 v3.2d Definitions specific to xetex (RS)
+LaTeX Info: Redefining \lsstyle on input line 443.
+LaTeX Info: Redefining \lslig on input line 451.
+\MT@outer@space=\skip59
+)
+Package microtype Info: Loading configuration file microtype.cfg.
+
+(/usr/local/texlive/2026/texmf-dist/tex/latex/microtype/microtype.cfg
+File: microtype.cfg 2026/03/01 v3.2d microtype main configuration file (RS)
+)
+LaTeX Info: Redefining \microtypesetup on input line 3065.
 )
 (/usr/local/texlive/2026/texmf-dist/tex/latex/enumitem/enumitem.sty
 Package: enumitem 2025/02/06 v3.11 Customized lists
-\labelindent=\skip77
-\enit@outerparindent=\dimen190
-\enit@toks=\toks22
-\enit@inbox=\box56
-\enit@count@id=\count314
-\enitdp@description=\count315
+\labelindent=\skip60
+\enit@outerparindent=\dimen191
+\enit@toks=\toks21
+\enit@inbox=\box57
+\enit@count@id=\count317
+\enitdp@description=\count318
 )
 (/usr/local/texlive/2026/texmf-dist/tex/latex/amsmath/amsmath.sty
 Package: amsmath 2025/07/09 v2.17z AMS math features
-\@mathmargin=\skip78
+\@mathmargin=\skip61
 
 For additional information on amsmath, use the `?' option.
 (/usr/local/texlive/2026/texmf-dist/tex/latex/amsmath/amstext.sty
@@ -779,61 +919,61 @@ Package: amstext 2024/11/17 v2.01 AMS text
 
 (/usr/local/texlive/2026/texmf-dist/tex/latex/amsmath/amsgen.sty
 File: amsgen.sty 1999/11/30 v2.0 generic functions
-\@emptytoks=\toks23
-\ex@=\dimen191
+\@emptytoks=\toks22
+\ex@=\dimen192
 ))
 (/usr/local/texlive/2026/texmf-dist/tex/latex/amsmath/amsbsy.sty
 Package: amsbsy 1999/11/29 v1.2d Bold Symbols
-\pmbraise@=\dimen192
+\pmbraise@=\dimen193
 )
 (/usr/local/texlive/2026/texmf-dist/tex/latex/amsmath/amsopn.sty
 Package: amsopn 2022/04/08 v2.04 operator names
 )
-\inf@bad=\count316
+\inf@bad=\count319
 LaTeX Info: Redefining \frac on input line 233.
-\uproot@=\count317
-\leftroot@=\count318
+\uproot@=\count320
+\leftroot@=\count321
 LaTeX Info: Redefining \overline on input line 398.
 LaTeX Info: Redefining \colon on input line 409.
-\classnum@=\count319
-\DOTSCASE@=\count320
+\classnum@=\count322
+\DOTSCASE@=\count323
 LaTeX Info: Redefining \ldots on input line 495.
 LaTeX Info: Redefining \dots on input line 498.
 LaTeX Info: Redefining \cdots on input line 619.
-\Mathstrutbox@=\box57
-\strutbox@=\box58
+\Mathstrutbox@=\box58
+\strutbox@=\box59
 LaTeX Info: Redefining \big on input line 721.
 LaTeX Info: Redefining \Big on input line 722.
 LaTeX Info: Redefining \bigg on input line 723.
 LaTeX Info: Redefining \Bigg on input line 724.
-\big@size=\dimen193
+\big@size=\dimen194
 LaTeX Font Info:    Redeclaring font encoding OML on input line 742.
 LaTeX Font Info:    Redeclaring font encoding OMS on input line 743.
-\macc@depth=\count321
+\macc@depth=\count324
 LaTeX Info: Redefining \bmod on input line 904.
 LaTeX Info: Redefining \pmod on input line 909.
 LaTeX Info: Redefining \smash on input line 939.
 LaTeX Info: Redefining \relbar on input line 969.
 LaTeX Info: Redefining \Relbar on input line 970.
-\c@MaxMatrixCols=\count322
+\c@MaxMatrixCols=\count325
 \dotsspace@=\muskip17
-\c@parentequation=\count323
-\dspbrk@lvl=\count324
-\tag@help=\toks24
-\row@=\count325
-\column@=\count326
-\maxfields@=\count327
-\andhelp@=\toks25
-\eqnshift@=\dimen194
-\alignsep@=\dimen195
-\tagshift@=\dimen196
-\tagwidth@=\dimen197
-\totwidth@=\dimen198
-\lineht@=\dimen199
-\@envbody=\toks26
-\multlinegap=\skip79
-\multlinetaggap=\skip80
-\mathdisplay@stack=\toks27
+\c@parentequation=\count326
+\dspbrk@lvl=\count327
+\tag@help=\toks23
+\row@=\count328
+\column@=\count329
+\maxfields@=\count330
+\andhelp@=\toks24
+\eqnshift@=\dimen195
+\alignsep@=\dimen196
+\tagshift@=\dimen197
+\tagwidth@=\dimen198
+\totwidth@=\dimen199
+\lineht@=\dimen256
+\@envbody=\toks25
+\multlinegap=\skip62
+\multlinetaggap=\skip63
+\mathdisplay@stack=\toks26
 LaTeX Info: Redefining \[ on input line 2950.
 LaTeX Info: Redefining \] on input line 2951.
 )
@@ -865,183 +1005,183 @@ Package graphics Info: Driver file: xetex.def on input line 106.
 (/usr/local/texlive/2026/texmf-dist/tex/latex/graphics-def/xetex.def
 File: xetex.def 2025/11/01 v5.0p Graphics/color driver for xetex
 ))
-\Gin@req@height=\dimen256
-\Gin@req@width=\dimen257
+\Gin@req@height=\dimen257
+\Gin@req@width=\dimen258
 )
 (/usr/local/texlive/2026/texmf-dist/tex/latex/tools/array.sty
 Package: array 2025/09/25 v2.6n Tabular extension package (FMi)
-\col@sep=\dimen258
-\ar@mcellbox=\box59
-\extrarowheight=\dimen259
-\NC@list=\toks28
-\extratabsurround=\skip81
-\backup@length=\skip82
-\ar@cellbox=\box60
+\col@sep=\dimen259
+\ar@mcellbox=\box60
+\extrarowheight=\dimen260
+\NC@list=\toks27
+\extratabsurround=\skip64
+\backup@length=\skip65
+\ar@cellbox=\box61
 )
 (/usr/local/texlive/2026/texmf-dist/tex/latex/tools/tabularx.sty
 Package: tabularx 2023/12/11 v2.12a `tabularx' package (DPC)
-\TX@col@width=\dimen260
-\TX@old@table=\dimen261
-\TX@old@col=\dimen262
-\TX@target=\dimen263
-\TX@delta=\dimen264
-\TX@cols=\count328
-\TX@ftn=\toks29
+\TX@col@width=\dimen261
+\TX@old@table=\dimen262
+\TX@old@col=\dimen263
+\TX@target=\dimen264
+\TX@delta=\dimen265
+\TX@cols=\count331
+\TX@ftn=\toks28
 )
 (/usr/local/texlive/2026/texmf-dist/tex/latex/tabularray/tabularray.sty
 Package: tabularray 2025-11-27 v2025C Typeset tabulars and arrays with LaTeX3
-\g__tblr_nohyper_int=\count329
-\l__tblr_a_int=\count330
-\l__tblr_c_int=\count331
-\l__tblr_r_int=\count332
-\l__tblr_d_dim=\dimen265
-\l__tblr_h_dim=\dimen266
-\l__tblr_o_dim=\dimen267
-\l__tblr_p_dim=\dimen268
-\l__tblr_q_dim=\dimen269
-\l__tblr_r_dim=\dimen270
-\l__tblr_s_dim=\dimen271
-\l__tblr_t_dim=\dimen272
-\l__tblr_v_dim=\dimen273
-\l__tblr_w_dim=\dimen274
-\l__tblr_a_box=\box61
-\l__tblr_b_box=\box62
-\l__tblr_c_box=\box63
-\l__tblr_d_box=\box64
-\c@tblrcount=\count333
-\c@rownum=\count334
-\c@colnum=\count335
-\c@rowcount=\count336
-\c@colcount=\count337
-\abovesep=\dimen275
-\belowsep=\dimen276
-\leftsep=\dimen277
-\rightsep=\dimen278
-\gTblrLevelInt=\count338
-\g__tblr_data_row_key_count_int=\count339
-\g__tblr_data_column_key_count_int=\count340
-\g__tblr_data_cell_key_count_int=\count341
-\g__tblr_array_int=\count342
-\l__tblr_key_count_int=\count343
-\l__tblr_key_quotient_int=\count344
-\l__tblr_key_quotient_two_int=\count345
-\l__tblr_key_remainder_int=\count346
-\g__tblr_data_str_value_count_int=\count347
-\lTblrChildTotalInt=\count348
-\lTblrChildHtotalInt=\count349
-\lTblrChildVtotalInt=\count350
-\l__child_diff_h_int=\count351
-\l__child_diff_v_int=\count352
-\l__child_sign_h_int=\count353
-\l__child_sign_v_int=\count354
-\l__child_step_int=\count355
-\lTblrDefaultHruleWidthDim=\dimen279
-\lTblrDefaultVruleWidthDim=\dimen280
-\l__tblr_split_balance_int=\count356
-\l__tblr_strut_dp_dim=\dimen281
-\l__tblr_strut_ht_dim=\dimen282
-\g__tblr_cell_wd_dim=\dimen283
-\g__tblr_cell_ht_dim=\dimen284
-\g__tblr_cell_head_dim=\dimen285
-\g__tblr_cell_foot_dim=\dimen286
-\l__tblr_measured_cell_box=\box65
-\g__tblr_last_box=\box66
-\l__tblr_temp_box=\box67
-\l__tblr_column_target_dim=\dimen287
-\l__tblr_hfuzz_dim=\dimen288
-\l__tblr_caption_box=\box68
-\l__tblr_caption_left_box=\box69
-\lTblrRowHeadInt=\count357
-\lTblrRowFootInt=\count358
-\l__tblr_row_head_box=\box70
-\l__tblr_row_foot_box=\box71
-\l__tblr_row_head_foot_dim=\dimen289
-\lTblrTableWidthDim=\dimen290
-\l__tblr_table_firsthead_box=\box72
-\l__tblr_table_middlehead_box=\box73
-\l__tblr_table_lasthead_box=\box74
-\l__tblr_table_firstfoot_box=\box75
-\l__tblr_table_middlefoot_box=\box76
-\l__tblr_table_lastfoot_box=\box77
-\l__tblr_remain_height_dim=\dimen291
-\l__tblr_next_rows_dim=\dimen292
-\l__tblr_page_overfill_dim=\dimen293
-\l__tblr_long_from_int=\count359
-\l__tblr_long_to_int=\count360
-\l__tblr_curr_i_int=\count361
-\l__tblr_prev_i_int=\count362
-\lTblrTablePageInt=\count363
-\l__tblr_table_head_box=\box78
-\l__tblr_table_foot_box=\box79
-\l__tblr_table_head_foot_dim=\dimen294
-\l__tblr_table_head_body_foot_dim=\dimen295
-\l__tblr_table_box=\box80
-\lTblrRowFirstInt=\count364
-\lTblrRowLastInt=\count365
-\l__tblr_cover_box_a_dim=\dimen296
-\l__tblr_cover_box_b_dim=\dimen297
-\l__tblr_table_hlines_box=\box81
-\l__tblr_hline_box=\box82
-\l__tblr_row_box=\box83
-\l__tblr_col_o_wd_dim=\dimen298
-\l__tblr_col_b_wd_dim=\dimen299
-\l__tblr_hline_leftskip_dim=\dimen300
-\l__tblr_hline_rightskip_dim=\dimen301
-\l__tblr_row_ht_dim=\dimen302
-\l__tblr_row_dp_dim=\dimen303
-\l__tblr_row_abovesep_dim=\dimen304
-\l__tblr_row_belowsep_dim=\dimen305
-\l__tblr_row_vlines_box=\box84
-\l__tblr_vline_box=\box85
-\l__tblr_cell_box=\box86
-\l__tblr_row_upper_dim=\dimen306
-\l__tblr_row_lower_dim=\dimen307
-\l__tblr_row_vpace_dim=\dimen308
-\l__tblr_vline_aboveskip_dim=\dimen309
-\l__tblr_vline_belowskip_dim=\dimen310
-\lTblrCellRowSpanInt=\count366
-\lTblrCellColSpanInt=\count367
-\l__tblr_cell_wd_dim=\dimen311
-\l__tblr_cell_ht_dim=\dimen312
-\lTblrCellAboveBorderWidthDim=\dimen313
-\lTblrCellBelowBorderWidthDim=\dimen314
-\lTblrCellLeftBorderWidthDim=\dimen315
-\lTblrCellRightBorderWidthDim=\dimen316
-\l__tblr_diag_box=\box87
-\l__tblr_cell_inner_wd_dim=\dimen317
-\l__tblr_cell_inner_dp_dim=\dimen318
-\l__tblr_cell_hanchor_dim=\dimen319
-\l__tblr_last_cell_table_ht_dim=\dimen320
-\l__tblr_last_cell_table_dp_dim=\dimen321
-\l__tblr_last_vline_wd_dim=\dimen322
-\l__tblr_tikz_node_box=\box88
+\g__tblr_nohyper_int=\count332
+\l__tblr_a_int=\count333
+\l__tblr_c_int=\count334
+\l__tblr_r_int=\count335
+\l__tblr_d_dim=\dimen266
+\l__tblr_h_dim=\dimen267
+\l__tblr_o_dim=\dimen268
+\l__tblr_p_dim=\dimen269
+\l__tblr_q_dim=\dimen270
+\l__tblr_r_dim=\dimen271
+\l__tblr_s_dim=\dimen272
+\l__tblr_t_dim=\dimen273
+\l__tblr_v_dim=\dimen274
+\l__tblr_w_dim=\dimen275
+\l__tblr_a_box=\box62
+\l__tblr_b_box=\box63
+\l__tblr_c_box=\box64
+\l__tblr_d_box=\box65
+\c@tblrcount=\count336
+\c@rownum=\count337
+\c@colnum=\count338
+\c@rowcount=\count339
+\c@colcount=\count340
+\abovesep=\dimen276
+\belowsep=\dimen277
+\leftsep=\dimen278
+\rightsep=\dimen279
+\gTblrLevelInt=\count341
+\g__tblr_data_row_key_count_int=\count342
+\g__tblr_data_column_key_count_int=\count343
+\g__tblr_data_cell_key_count_int=\count344
+\g__tblr_array_int=\count345
+\l__tblr_key_count_int=\count346
+\l__tblr_key_quotient_int=\count347
+\l__tblr_key_quotient_two_int=\count348
+\l__tblr_key_remainder_int=\count349
+\g__tblr_data_str_value_count_int=\count350
+\lTblrChildTotalInt=\count351
+\lTblrChildHtotalInt=\count352
+\lTblrChildVtotalInt=\count353
+\l__child_diff_h_int=\count354
+\l__child_diff_v_int=\count355
+\l__child_sign_h_int=\count356
+\l__child_sign_v_int=\count357
+\l__child_step_int=\count358
+\lTblrDefaultHruleWidthDim=\dimen280
+\lTblrDefaultVruleWidthDim=\dimen281
+\l__tblr_split_balance_int=\count359
+\l__tblr_strut_dp_dim=\dimen282
+\l__tblr_strut_ht_dim=\dimen283
+\g__tblr_cell_wd_dim=\dimen284
+\g__tblr_cell_ht_dim=\dimen285
+\g__tblr_cell_head_dim=\dimen286
+\g__tblr_cell_foot_dim=\dimen287
+\l__tblr_measured_cell_box=\box66
+\g__tblr_last_box=\box67
+\l__tblr_temp_box=\box68
+\l__tblr_column_target_dim=\dimen288
+\l__tblr_hfuzz_dim=\dimen289
+\l__tblr_caption_box=\box69
+\l__tblr_caption_left_box=\box70
+\lTblrRowHeadInt=\count360
+\lTblrRowFootInt=\count361
+\l__tblr_row_head_box=\box71
+\l__tblr_row_foot_box=\box72
+\l__tblr_row_head_foot_dim=\dimen290
+\lTblrTableWidthDim=\dimen291
+\l__tblr_table_firsthead_box=\box73
+\l__tblr_table_middlehead_box=\box74
+\l__tblr_table_lasthead_box=\box75
+\l__tblr_table_firstfoot_box=\box76
+\l__tblr_table_middlefoot_box=\box77
+\l__tblr_table_lastfoot_box=\box78
+\l__tblr_remain_height_dim=\dimen292
+\l__tblr_next_rows_dim=\dimen293
+\l__tblr_page_overfill_dim=\dimen294
+\l__tblr_long_from_int=\count362
+\l__tblr_long_to_int=\count363
+\l__tblr_curr_i_int=\count364
+\l__tblr_prev_i_int=\count365
+\lTblrTablePageInt=\count366
+\l__tblr_table_head_box=\box79
+\l__tblr_table_foot_box=\box80
+\l__tblr_table_head_foot_dim=\dimen295
+\l__tblr_table_head_body_foot_dim=\dimen296
+\l__tblr_table_box=\box81
+\lTblrRowFirstInt=\count367
+\lTblrRowLastInt=\count368
+\l__tblr_cover_box_a_dim=\dimen297
+\l__tblr_cover_box_b_dim=\dimen298
+\l__tblr_table_hlines_box=\box82
+\l__tblr_hline_box=\box83
+\l__tblr_row_box=\box84
+\l__tblr_col_o_wd_dim=\dimen299
+\l__tblr_col_b_wd_dim=\dimen300
+\l__tblr_hline_leftskip_dim=\dimen301
+\l__tblr_hline_rightskip_dim=\dimen302
+\l__tblr_row_ht_dim=\dimen303
+\l__tblr_row_dp_dim=\dimen304
+\l__tblr_row_abovesep_dim=\dimen305
+\l__tblr_row_belowsep_dim=\dimen306
+\l__tblr_row_vlines_box=\box85
+\l__tblr_vline_box=\box86
+\l__tblr_cell_box=\box87
+\l__tblr_row_upper_dim=\dimen307
+\l__tblr_row_lower_dim=\dimen308
+\l__tblr_row_vpace_dim=\dimen309
+\l__tblr_vline_aboveskip_dim=\dimen310
+\l__tblr_vline_belowskip_dim=\dimen311
+\lTblrCellRowSpanInt=\count369
+\lTblrCellColSpanInt=\count370
+\l__tblr_cell_wd_dim=\dimen312
+\l__tblr_cell_ht_dim=\dimen313
+\lTblrCellAboveBorderWidthDim=\dimen314
+\lTblrCellBelowBorderWidthDim=\dimen315
+\lTblrCellLeftBorderWidthDim=\dimen316
+\lTblrCellRightBorderWidthDim=\dimen317
+\l__tblr_diag_box=\box88
+\l__tblr_cell_inner_wd_dim=\dimen318
+\l__tblr_cell_inner_dp_dim=\dimen319
+\l__tblr_cell_hanchor_dim=\dimen320
+\l__tblr_last_cell_table_ht_dim=\dimen321
+\l__tblr_last_cell_table_dp_dim=\dimen322
+\l__tblr_last_vline_wd_dim=\dimen323
+\l__tblr_tikz_node_box=\box89
 )
 (/usr/local/texlive/2026/texmf-dist/tex/latex/tools/longtable.sty
 Package: longtable 2025-10-13 v4.24 Multi-page Table package (DPC)
-\LTleft=\skip83
-\LTright=\skip84
-\LTpre=\skip85
-\LTpost=\skip86
-\LTchunksize=\count368
-\LTcapwidth=\dimen323
-\LT@head=\box89
-\LT@firsthead=\box90
-\LT@foot=\box91
-\LT@lastfoot=\box92
-\LT@gbox=\box93
-\LT@cols=\count369
-\LT@rows=\count370
-\c@LT@tables=\count371
-\c@LT@chunks=\count372
-\LT@p@ftn=\toks30
+\LTleft=\skip66
+\LTright=\skip67
+\LTpre=\skip68
+\LTpost=\skip69
+\LTchunksize=\count371
+\LTcapwidth=\dimen324
+\LT@head=\box90
+\LT@firsthead=\box91
+\LT@foot=\box92
+\LT@lastfoot=\box93
+\LT@gbox=\box94
+\LT@cols=\count372
+\LT@rows=\count373
+\c@LT@tables=\count374
+\c@LT@chunks=\count375
+\LT@p@ftn=\toks29
 )
 (/usr/local/texlive/2026/texmf-dist/tex/latex/float/float.sty
 Package: float 2001/11/08 v1.3d Float enhancements (AL)
-\c@float@type=\count373
-\float@exts=\toks31
-\float@box=\box94
-\@float@everytoks=\toks32
-\@floatcapt=\box95
+\c@float@type=\count376
+\float@exts=\toks30
+\float@box=\box95
+\@float@everytoks=\toks31
+\@floatcapt=\box96
 )
 (/usr/local/texlive/2026/texmf-dist/tex/latex/xcolor/xcolor.sty
 Package: xcolor 2024/09/29 v3.02 LaTeX color extensions (UK)
@@ -1063,8 +1203,8 @@ Package xcolor Info: Model `wave' substituted by `hsb' on input line 1372.
 )
 (/usr/local/texlive/2026/texmf-dist/tex/latex/colortbl/colortbl.sty
 Package: colortbl 2024/10/29 v1.0k Color table columns (DPC)
-\everycr=\toks33
-\minrowclearance=\skip87
+\everycr=\toks32
+\minrowclearance=\skip70
 )
 (/usr/local/texlive/2026/texmf-dist/tex/latex/ninecolors/ninecolors.sty
 Package: ninecolors 2022-02-13 v2022D Select colors with proper color contrast
@@ -1077,130 +1217,18 @@ Package ctexhook Warning: Package `CJK' can not be loaded with `xeCJK'.
 
 LaTeX Info: Package 'CJK.sty' has been disabled.
             Load request ignored on input line 31.
-\ruby@width=\dimen324
-) (./styles/numerals.tex)
-(/usr/local/texlive/2026/texmf-dist/tex/latex/tocloft/tocloft.sty
-Package: tocloft 2017/08/31 v2.3i parameterised ToC, etc., typesetting
-Package tocloft Info: The document has chapter divisions on input line 51.
-\cftparskip=\skip88
-\cftbeforetoctitleskip=\skip89
-\cftaftertoctitleskip=\skip90
-\cftbeforepartskip=\skip91
-\cftpartnumwidth=\skip92
-\cftpartindent=\skip93
-\cftbeforechapskip=\skip94
-\cftchapindent=\skip95
-\cftchapnumwidth=\skip96
-\cftbeforesecskip=\skip97
-\cftsecindent=\skip98
-\cftsecnumwidth=\skip99
-\cftbeforesubsecskip=\skip100
-\cftsubsecindent=\skip101
-\cftsubsecnumwidth=\skip102
-\cftbeforesubsubsecskip=\skip103
-\cftsubsubsecindent=\skip104
-\cftsubsubsecnumwidth=\skip105
-\cftbeforeparaskip=\skip106
-\cftparaindent=\skip107
-\cftparanumwidth=\skip108
-\cftbeforesubparaskip=\skip109
-\cftsubparaindent=\skip110
-\cftsubparanumwidth=\skip111
-\cftbeforeloftitleskip=\skip112
-\cftafterloftitleskip=\skip113
-\cftbeforefigskip=\skip114
-\cftfigindent=\skip115
-\cftfignumwidth=\skip116
-\c@lofdepth=\count374
-\c@lotdepth=\count375
-\cftbeforelottitleskip=\skip117
-\cftafterlottitleskip=\skip118
-\cftbeforetabskip=\skip119
-\cfttabindent=\skip120
-\cfttabnumwidth=\skip121
-)
-(/usr/local/texlive/2026/texmf-dist/tex/latex/base/makeidx.sty
-Package: makeidx 2021/10/04 v1.0m Standard LaTeX package
-)
-\@indexfile=\write3
-\openout3 = `main.idx'.
-
-
-Writing index file main.idx
-(/usr/local/texlive/2026/texmf-dist/tex/latex/titlesec/titlesec.sty
-Package: titlesec 2025/01/04 v2.17 Sectioning titles
-\ttl@box=\box96
-\beforetitleunit=\skip122
-\aftertitleunit=\skip123
-\ttl@plus=\dimen325
-\ttl@minus=\dimen326
-\ttl@toksa=\toks34
-\titlewidth=\dimen327
-\titlewidthlast=\dimen328
-\titlewidthfirst=\dimen329
-)
-(/usr/local/texlive/2026/texmf-dist/tex/latex/listings/listings.sty
-\lst@mode=\count376
-\lst@gtempboxa=\box97
-\lst@token=\toks35
-\lst@length=\count377
-\lst@currlwidth=\dimen330
-\lst@column=\count378
-\lst@pos=\count379
-\lst@lostspace=\dimen331
-\lst@width=\dimen332
-\lst@newlines=\count380
-\lst@lineno=\count381
-\lst@maxwidth=\dimen333
-
-(/usr/local/texlive/2026/texmf-dist/tex/latex/listings/lstpatch.sty
-File: lstpatch.sty 2025/11/14 1.11b (Carsten Heinz)
-)
-(/usr/local/texlive/2026/texmf-dist/tex/latex/listings/lstmisc.sty
-File: lstmisc.sty 2025/11/14 1.11b (Carsten Heinz)
-\c@lstnumber=\count382
-\lst@skipnumbers=\count383
-\lst@framebox=\box98
-)
-(/usr/local/texlive/2026/texmf-dist/tex/latex/listings/listings.cfg
-File: listings.cfg 2025/11/14 1.11b listings configuration
-))
-Package: listings 2025/11/14 1.11b (Carsten Heinz)
-
-(/usr/local/texlive/2026/texmf-dist/tex/xelatex/xecjk/xeCJK-listings.sty
-Package: xeCJK-listings 2022/08/05 v3.9.1 xeCJK patch file for listings
-\l__xeCJK_listings_max_char_int=\count384
-\l__xeCJK_listings_flag_int=\count385
-)
-==> First Aid for listings.sty no longer applied!
-    Expected:
-        2024/09/23 1.10c (Carsten Heinz)
-    but found:
-        2025/11/14 1.11b (Carsten Heinz)
-    so I'm assuming it got fixed.
-(/usr/local/texlive/2026/texmf-dist/tex/latex/listings/lstlang1.sty
-File: lstlang1.sty 2025/11/14 1.11b listings language file
-)
-(/usr/local/texlive/2026/texmf-dist/tex/latex/genealogytree/genealogytree.sty
-Package: genealogytree 2023/03/09 version 2.3.0 genealogy trees
-
-(/usr/local/texlive/2026/texmf-dist/tex/latex/l3packages/xfp/xfp.sty
-Package: xfp 2025-10-09 L3 Floating point unit
-)
-(/usr/local/texlive/2026/texmf-dist/tex/latex/tcolorbox/tcolorbox.sty
-Package: tcolorbox 2025/11/28 version 6.9.0 text color boxes
-
-(/usr/local/texlive/2026/texmf-dist/tex/latex/pgf/frontendlayer/tikz.sty
+\ruby@width=\dimen325
+))) (/usr/local/texlive/2026/texmf-dist/tex/latex/pgf/frontendlayer/tikz.sty
 (/usr/local/texlive/2026/texmf-dist/tex/latex/pgf/basiclayer/pgf.sty
 (/usr/local/texlive/2026/texmf-dist/tex/latex/pgf/utilities/pgfrcs.sty
 (/usr/local/texlive/2026/texmf-dist/tex/generic/pgf/utilities/pgfutil-common.te
 x
-\pgfutil@everybye=\toks36
-\pgfutil@tempdima=\dimen334
-\pgfutil@tempdimb=\dimen335
+\pgfutil@everybye=\toks33
+\pgfutil@tempdima=\dimen326
+\pgfutil@tempdimb=\dimen327
 )
 (/usr/local/texlive/2026/texmf-dist/tex/generic/pgf/utilities/pgfutil-latex.def
-\pgfutil@abb=\box99
+\pgfutil@abb=\box97
 ) (/usr/local/texlive/2026/texmf-dist/tex/generic/pgf/utilities/pgfrcs.code.tex
 (/usr/local/texlive/2026/texmf-dist/tex/generic/pgf/pgf.revision.tex)
 Package: pgfrcs 2025-08-29 v3.1.11a (3.1.11a)
@@ -1212,33 +1240,33 @@ Package: pgf 2025-08-29 v3.1.11a (3.1.11a)
 (/usr/local/texlive/2026/texmf-dist/tex/generic/pgf/systemlayer/pgfsys.code.tex
 Package: pgfsys 2025-08-29 v3.1.11a (3.1.11a)
 (/usr/local/texlive/2026/texmf-dist/tex/generic/pgf/utilities/pgfkeys.code.tex
-\pgfkeys@pathtoks=\toks37
-\pgfkeys@temptoks=\toks38
+\pgfkeys@pathtoks=\toks34
+\pgfkeys@temptoks=\toks35
 
 (/usr/local/texlive/2026/texmf-dist/tex/generic/pgf/utilities/pgfkeyslibraryfil
 tered.code.tex
-\pgfkeys@tmptoks=\toks39
+\pgfkeys@tmptoks=\toks36
 ))
-\pgf@x=\dimen336
-\pgf@y=\dimen337
-\pgf@xa=\dimen338
-\pgf@ya=\dimen339
-\pgf@xb=\dimen340
-\pgf@yb=\dimen341
-\pgf@xc=\dimen342
-\pgf@yc=\dimen343
-\pgf@xd=\dimen344
-\pgf@yd=\dimen345
-\w@pgf@writea=\write4
+\pgf@x=\dimen328
+\pgf@y=\dimen329
+\pgf@xa=\dimen330
+\pgf@ya=\dimen331
+\pgf@xb=\dimen332
+\pgf@yb=\dimen333
+\pgf@xc=\dimen334
+\pgf@yc=\dimen335
+\pgf@xd=\dimen336
+\pgf@yd=\dimen337
+\w@pgf@writea=\write3
 \r@pgf@reada=\read2
-\c@pgf@counta=\count386
-\c@pgf@countb=\count387
-\c@pgf@countc=\count388
-\c@pgf@countd=\count389
-\t@pgf@toka=\toks40
-\t@pgf@tokb=\toks41
-\t@pgf@tokc=\toks42
-\pgf@sys@id@count=\count390
+\c@pgf@counta=\count377
+\c@pgf@countb=\count378
+\c@pgf@countc=\count379
+\c@pgf@countd=\count380
+\t@pgf@toka=\toks37
+\t@pgf@tokb=\toks38
+\t@pgf@tokc=\toks39
+\pgf@sys@id@count=\count381
 
 (/usr/local/texlive/2026/texmf-dist/tex/generic/pgf/systemlayer/pgf.cfg
 File: pgf.cfg 2025-08-29 v3.1.11a (3.1.11a)
@@ -1257,13 +1285,13 @@ File: pgfsys-dvipdfmx.def 2025-08-29 v3.1.11a (3.1.11a)
 df.def
 File: pgfsys-common-pdf.def 2025-08-29 v3.1.11a (3.1.11a)
 )
-\pgfsys@objnum=\count391
+\pgfsys@objnum=\count382
 )))
 (/usr/local/texlive/2026/texmf-dist/tex/generic/pgf/systemlayer/pgfsyssoftpath.
 code.tex
 File: pgfsyssoftpath.code.tex 2025-08-29 v3.1.11a (3.1.11a)
-\pgfsyssoftpath@smallbuffer@items=\count392
-\pgfsyssoftpath@bigbuffer@items=\count393
+\pgfsyssoftpath@smallbuffer@items=\count383
+\pgfsyssoftpath@bigbuffer@items=\count384
 )
 (/usr/local/texlive/2026/texmf-dist/tex/generic/pgf/systemlayer/pgfsysprotocol.
 code.tex
@@ -1274,12 +1302,12 @@ Package: pgfcore 2025-08-29 v3.1.11a (3.1.11a)
 (/usr/local/texlive/2026/texmf-dist/tex/generic/pgf/math/pgfmath.code.tex
 (/usr/local/texlive/2026/texmf-dist/tex/generic/pgf/math/pgfmathutil.code.tex)
 (/usr/local/texlive/2026/texmf-dist/tex/generic/pgf/math/pgfmathparser.code.tex
-\pgfmath@dimen=\dimen346
-\pgfmath@count=\count394
-\pgfmath@box=\box100
-\pgfmath@toks=\toks43
-\pgfmath@stack@operand=\toks44
-\pgfmath@stack@operation=\toks45
+\pgfmath@dimen=\dimen338
+\pgfmath@count=\count385
+\pgfmath@box=\box98
+\pgfmath@toks=\toks40
+\pgfmath@stack@operand=\toks41
+\pgfmath@stack@operation=\toks42
 )
 (/usr/local/texlive/2026/texmf-dist/tex/generic/pgf/math/pgfmathfunctions.code.
 tex)
@@ -1301,57 +1329,57 @@ code.tex)
 erarithmetics.code.tex)
 (/usr/local/texlive/2026/texmf-dist/tex/generic/pgf/math/pgfmathcalc.code.tex)
 (/usr/local/texlive/2026/texmf-dist/tex/generic/pgf/math/pgfmathfloat.code.tex
-\c@pgfmathroundto@lastzeros=\count395
+\c@pgfmathroundto@lastzeros=\count386
 )) (/usr/local/texlive/2026/texmf-dist/tex/generic/pgf/math/pgfint.code.tex)
 (/usr/local/texlive/2026/texmf-dist/tex/generic/pgf/basiclayer/pgfcorepoints.co
 de.tex
 File: pgfcorepoints.code.tex 2025-08-29 v3.1.11a (3.1.11a)
-\pgf@picminx=\dimen347
-\pgf@picmaxx=\dimen348
-\pgf@picminy=\dimen349
-\pgf@picmaxy=\dimen350
-\pgf@pathminx=\dimen351
-\pgf@pathmaxx=\dimen352
-\pgf@pathminy=\dimen353
-\pgf@pathmaxy=\dimen354
-\pgf@xx=\dimen355
-\pgf@xy=\dimen356
-\pgf@yx=\dimen357
-\pgf@yy=\dimen358
-\pgf@zx=\dimen359
-\pgf@zy=\dimen360
+\pgf@picminx=\dimen339
+\pgf@picmaxx=\dimen340
+\pgf@picminy=\dimen341
+\pgf@picmaxy=\dimen342
+\pgf@pathminx=\dimen343
+\pgf@pathmaxx=\dimen344
+\pgf@pathminy=\dimen345
+\pgf@pathmaxy=\dimen346
+\pgf@xx=\dimen347
+\pgf@xy=\dimen348
+\pgf@yx=\dimen349
+\pgf@yy=\dimen350
+\pgf@zx=\dimen351
+\pgf@zy=\dimen352
 )
 (/usr/local/texlive/2026/texmf-dist/tex/generic/pgf/basiclayer/pgfcorepathconst
 ruct.code.tex
 File: pgfcorepathconstruct.code.tex 2025-08-29 v3.1.11a (3.1.11a)
-\pgf@path@lastx=\dimen361
-\pgf@path@lasty=\dimen362
+\pgf@path@lastx=\dimen353
+\pgf@path@lasty=\dimen354
 )
 (/usr/local/texlive/2026/texmf-dist/tex/generic/pgf/basiclayer/pgfcorepathusage
 .code.tex
 File: pgfcorepathusage.code.tex 2025-08-29 v3.1.11a (3.1.11a)
-\pgf@shorten@end@additional=\dimen363
-\pgf@shorten@start@additional=\dimen364
+\pgf@shorten@end@additional=\dimen355
+\pgf@shorten@start@additional=\dimen356
 )
 (/usr/local/texlive/2026/texmf-dist/tex/generic/pgf/basiclayer/pgfcorescopes.co
 de.tex
 File: pgfcorescopes.code.tex 2025-08-29 v3.1.11a (3.1.11a)
-\pgfpic=\box101
-\pgf@hbox=\box102
-\pgf@layerbox@main=\box103
-\pgf@picture@serial@count=\count396
+\pgfpic=\box99
+\pgf@hbox=\box100
+\pgf@layerbox@main=\box101
+\pgf@picture@serial@count=\count387
 )
 (/usr/local/texlive/2026/texmf-dist/tex/generic/pgf/basiclayer/pgfcoregraphicst
 ate.code.tex
 File: pgfcoregraphicstate.code.tex 2025-08-29 v3.1.11a (3.1.11a)
-\pgflinewidth=\dimen365
+\pgflinewidth=\dimen357
 )
 (/usr/local/texlive/2026/texmf-dist/tex/generic/pgf/basiclayer/pgfcoretransform
 ations.code.tex
 File: pgfcoretransformations.code.tex 2025-08-29 v3.1.11a (3.1.11a)
-\pgf@pt@x=\dimen366
-\pgf@pt@y=\dimen367
-\pgf@pt@temp=\dimen368
+\pgf@pt@x=\dimen358
+\pgf@pt@y=\dimen359
+\pgf@pt@temp=\dimen360
 )
 (/usr/local/texlive/2026/texmf-dist/tex/generic/pgf/basiclayer/pgfcorequick.cod
 e.tex
@@ -1368,14 +1396,14 @@ File: pgfcorepathprocessing.code.tex 2025-08-29 v3.1.11a (3.1.11a)
 (/usr/local/texlive/2026/texmf-dist/tex/generic/pgf/basiclayer/pgfcorearrows.co
 de.tex
 File: pgfcorearrows.code.tex 2025-08-29 v3.1.11a (3.1.11a)
-\pgfarrowsep=\dimen369
+\pgfarrowsep=\dimen361
 )
 (/usr/local/texlive/2026/texmf-dist/tex/generic/pgf/basiclayer/pgfcoreshade.cod
 e.tex
 File: pgfcoreshade.code.tex 2025-08-29 v3.1.11a (3.1.11a)
-\pgf@max=\dimen370
-\pgf@sys@shading@range@num=\count397
-\pgf@shadingcount=\count398
+\pgf@max=\dimen362
+\pgf@sys@shading@range@num=\count388
+\pgf@shadingcount=\count389
 )
 (/usr/local/texlive/2026/texmf-dist/tex/generic/pgf/basiclayer/pgfcoreimage.cod
 e.tex
@@ -1384,7 +1412,7 @@ File: pgfcoreimage.code.tex 2025-08-29 v3.1.11a (3.1.11a)
 (/usr/local/texlive/2026/texmf-dist/tex/generic/pgf/basiclayer/pgfcoreexternal.
 code.tex
 File: pgfcoreexternal.code.tex 2025-08-29 v3.1.11a (3.1.11a)
-\pgfexternal@startupbox=\box104
+\pgfexternal@startupbox=\box102
 )
 (/usr/local/texlive/2026/texmf-dist/tex/generic/pgf/basiclayer/pgfcorelayers.co
 de.tex
@@ -1405,7 +1433,7 @@ File: pgfcorerdf.code.tex 2025-08-29 v3.1.11a (3.1.11a)
 (/usr/local/texlive/2026/texmf-dist/tex/generic/pgf/modules/pgfmoduleshapes.cod
 e.tex
 File: pgfmoduleshapes.code.tex 2025-08-29 v3.1.11a (3.1.11a)
-\pgfnodeparttextbox=\box105
+\pgfnodeparttextbox=\box103
 )
 (/usr/local/texlive/2026/texmf-dist/tex/generic/pgf/modules/pgfmoduleplot.code.
 tex
@@ -1414,8 +1442,8 @@ File: pgfmoduleplot.code.tex 2025-08-29 v3.1.11a (3.1.11a)
 (/usr/local/texlive/2026/texmf-dist/tex/latex/pgf/compatibility/pgfcomp-version
 -0-65.sty
 Package: pgfcomp-version-0-65 2025-08-29 v3.1.11a (3.1.11a)
-\pgf@nodesepstart=\dimen371
-\pgf@nodesepend=\dimen372
+\pgf@nodesepstart=\dimen363
+\pgf@nodesepend=\dimen364
 )
 (/usr/local/texlive/2026/texmf-dist/tex/latex/pgf/compatibility/pgfcomp-version
 -1-18.sty
@@ -1428,10 +1456,10 @@ Package: pgfcomp-version-1-18 2025-08-29 v3.1.11a (3.1.11a)
 (/usr/local/texlive/2026/texmf-dist/tex/generic/pgf/math/pgfmath.code.tex))
 (/usr/local/texlive/2026/texmf-dist/tex/generic/pgf/utilities/pgffor.code.tex
 Package: pgffor 2025-08-29 v3.1.11a (3.1.11a)
-\pgffor@iter=\dimen373
-\pgffor@skip=\dimen374
-\pgffor@stack=\toks46
-\pgffor@toks=\toks47
+\pgffor@iter=\dimen365
+\pgffor@skip=\dimen366
+\pgffor@stack=\toks43
+\pgffor@toks=\toks44
 ))
 (/usr/local/texlive/2026/texmf-dist/tex/generic/pgf/frontendlayer/tikz/tikz.cod
 e.tex
@@ -1440,242 +1468,63 @@ Package: tikz 2025-08-29 v3.1.11a (3.1.11a)
 (/usr/local/texlive/2026/texmf-dist/tex/generic/pgf/libraries/pgflibraryplothan
 dlers.code.tex
 File: pgflibraryplothandlers.code.tex 2025-08-29 v3.1.11a (3.1.11a)
-\pgf@plot@mark@count=\count399
-\pgfplotmarksize=\dimen375
+\pgf@plot@mark@count=\count390
+\pgfplotmarksize=\dimen367
 )
-\tikz@lastx=\dimen376
-\tikz@lasty=\dimen377
-\tikz@lastxsaved=\dimen378
-\tikz@lastysaved=\dimen379
-\tikz@lastmovetox=\dimen380
-\tikz@lastmovetoy=\dimen381
-\tikzleveldistance=\dimen382
-\tikzsiblingdistance=\dimen383
-\tikz@figbox=\box106
-\tikz@figbox@bg=\box107
-\tikz@tempbox=\box108
-\tikz@tempbox@bg=\box109
-\tikztreelevel=\count400
-\tikznumberofchildren=\count401
-\tikznumberofcurrentchild=\count402
-\tikz@fig@count=\count403
+\tikz@lastx=\dimen368
+\tikz@lasty=\dimen369
+\tikz@lastxsaved=\dimen370
+\tikz@lastysaved=\dimen371
+\tikz@lastmovetox=\dimen372
+\tikz@lastmovetoy=\dimen373
+\tikzleveldistance=\dimen374
+\tikzsiblingdistance=\dimen375
+\tikz@figbox=\box104
+\tikz@figbox@bg=\box105
+\tikz@tempbox=\box106
+\tikz@tempbox@bg=\box107
+\tikztreelevel=\count391
+\tikznumberofchildren=\count392
+\tikznumberofcurrentchild=\count393
+\tikz@fig@count=\count394
 
 (/usr/local/texlive/2026/texmf-dist/tex/generic/pgf/modules/pgfmodulematrix.cod
 e.tex
 File: pgfmodulematrix.code.tex 2025-08-29 v3.1.11a (3.1.11a)
-\pgfmatrixcurrentrow=\count404
-\pgfmatrixcurrentcolumn=\count405
-\pgf@matrix@numberofcolumns=\count406
+\pgfmatrixcurrentrow=\count395
+\pgfmatrixcurrentcolumn=\count396
+\pgf@matrix@numberofcolumns=\count397
 )
-\tikz@expandcount=\count407
+\tikz@expandcount=\count398
 
 (/usr/local/texlive/2026/texmf-dist/tex/generic/pgf/frontendlayer/tikz/librarie
 s/tikzlibrarytopaths.code.tex
 File: tikzlibrarytopaths.code.tex 2025-08-29 v3.1.11a (3.1.11a)
 )))
-(/usr/local/texlive/2026/texmf-dist/tex/latex/tools/verbatim.sty
-Package: verbatim 2024-01-22 v1.5x LaTeX2e package for verbatim enhancements
-\every@verbatim=\toks48
-\verbatim@line=\toks49
-\verbatim@in@stream=\read3
-)
-(/usr/local/texlive/2026/texmf-dist/tex/latex/environ/environ.sty
-Package: environ 2014/05/04 v0.3 A new way to define environments
+\bleed=\skip71
+\trimwidth=\skip72
+\trimheight=\skip73
+\spinewidth=\skip74
+\safemargin=\skip75
+ (out/cover.aux)
+\openout1 = `cover.aux'.
 
-(/usr/local/texlive/2026/texmf-dist/tex/latex/trimspaces/trimspaces.sty
-Package: trimspaces 2009/09/17 v1.1 Trim spaces around a token list
-))
-(/usr/local/texlive/2026/texmf-dist/tex/latex/etoolbox/etoolbox.sty
-Package: etoolbox 2025/10/02 v2.5m e-TeX tools for LaTeX (JAW)
-\etb@tempcnta=\count408
-)
-\tcb@titlebox=\box110
-\tcb@upperbox=\box111
-\tcb@lowerbox=\box112
-\tcb@phantombox=\box113
-\c@tcbbreakpart=\count409
-\c@tcblayer=\count410
-\c@tcolorbox@number=\count411
-\l__tcobox_tmpa_box=\box114
-\l__tcobox_tmpa_dim=\dimen384
-\tcb@temp=\box115
-\tcb@temp=\box116
-\tcb@temp=\box117
-\tcb@temp=\box118
-)
-(/usr/local/texlive/2026/texmf-dist/tex/latex/tcolorbox/tcbskins.code.tex
-Library (tcolorbox): 'tcbskins.code.tex' version '6.9.0'
-(/usr/local/texlive/2026/texmf-dist/tex/latex/tikzfill/tikzfill.image.sty
-Package: tikzfill.image 2023/08/08 v1.0.1 Image filling library for TikZ
-
-(/usr/local/texlive/2026/texmf-dist/tex/latex/tikzfill/tikzfill-common.sty
-Package: tikzfill-common 2023/08/08 v1.0.1 Auxiliary code for tikzfill
-)
-(/usr/local/texlive/2026/texmf-dist/tex/latex/tikzfill/tikzlibraryfill.image.co
-de.tex
-File: tikzlibraryfill.image.code.tex 2023/08/08 v1.0.1 Image filling library
-\l__tikzfill_img_box=\box119
-))
-(/usr/local/texlive/2026/texmf-dist/tex/latex/tcolorbox/tcbskinsjigsaw.code.tex
-Library (tcolorbox): 'tcbskinsjigsaw.code.tex' version '6.9.0'
-)) (/usr/local/texlive/2026/texmf-dist/tex/latex/tcolorbox/tcbfitting.code.tex
-Library (tcolorbox): 'tcbfitting.code.tex' version '6.9.0'
-\tcbfitdim=\dimen385
-\tcb@lowerfitdim=\dimen386
-\tcb@upperfitdim=\dimen387
-\tcb@cur@hbadness=\count412
-) (/usr/local/texlive/2026/texmf-dist/tex/latex/tcolorbox/tcbexternal.code.tex
-Library (tcolorbox): 'tcbexternal.code.tex' version '6.9.0'
-(/usr/local/texlive/2026/texmf-dist/tex/latex/tcolorbox/tcbprocessing.code.tex
-Library (tcolorbox): 'tcbprocessing.code.tex' version '6.9.0'
-))
-(/usr/local/texlive/2026/texmf-dist/tex/generic/pgf/libraries/pgflibraryarrows.
-meta.code.tex
-File: pgflibraryarrows.meta.code.tex 2025-08-29 v3.1.11a (3.1.11a)
-\pgfarrowinset=\dimen388
-\pgfarrowlength=\dimen389
-\pgfarrowwidth=\dimen390
-\pgfarrowlinewidth=\dimen391
-)
-(/usr/local/texlive/2026/texmf-dist/tex/generic/pgf/frontendlayer/tikz/librarie
-s/tikzlibraryfit.code.tex
-File: tikzlibraryfit.code.tex 2025-08-29 v3.1.11a (3.1.11a)
-)
-(/usr/local/texlive/2026/texmf-dist/tex/latex/genealogytree/gtrcore.parser.code
-.tex
-Library (genealogytree): 'gtrcore.parser.code.tex' version '2.3.0'
-\gtr@c@level=\count413
-\gtr@c@family=\count414
-\gtr@c@pid=\count415
-)
-(/usr/local/texlive/2026/texmf-dist/tex/latex/genealogytree/gtrcore.processing.
-code.tex
-Library (genealogytree): 'gtrcore.processing.code.tex' version '2.3.0'
-)
-(/usr/local/texlive/2026/texmf-dist/tex/latex/genealogytree/gtrcore.contour.cod
-e.tex
-Library (genealogytree): 'gtrcore.contour.code.tex' version '2.3.0'
-)
-(/usr/local/texlive/2026/texmf-dist/tex/latex/genealogytree/gtrcore.node.code.t
-ex
-Library (genealogytree): 'gtrcore.node.code.tex' version '2.3.0'
-)
-(/usr/local/texlive/2026/texmf-dist/tex/latex/genealogytree/gtrcore.drawing.cod
-e.tex
-Library (genealogytree): 'gtrcore.drawing.code.tex' version '2.3.0'
-)
-(/usr/local/texlive/2026/texmf-dist/tex/latex/genealogytree/gtrcore.options.cod
-e.tex
-Library (genealogytree): 'gtrcore.options.code.tex' version '2.3.0'
-)
-(/usr/local/texlive/2026/texmf-dist/tex/latex/genealogytree/gtrcore.symbols.cod
-e.tex
-Library (genealogytree): 'gtrcore.symbols.code.tex' version '2.3.0'
-\gtr@sym@Born@box=\box120
-\gtr@sym@Baptized@box=\box121
-\gtr@sym@Engaged@box=\box122
-\gtr@sym@Married@box=\box123
-\gtr@sym@Divorced@box=\box124
-\gtr@sym@Partnership@box=\box125
-\gtr@sym@Floruit@box=\box126
-\gtr@sym@Died@box=\box127
-\gtr@sym@Killed@box=\box128
-\gtr@sym@Buried@box=\box129
-\gtr@sym@Funeralurn@box=\box130
-\gtr@sym@Female@box=\box131
-\gtr@sym@Male@box=\box132
-\gtr@sym@Neuter@box=\box133
-)
-(/usr/local/texlive/2026/texmf-dist/tex/latex/genealogytree/gtrlang.english.cod
-e.tex
-Library (genealogytree): 'gtrlang.english.code.tex' version '2.3.0'
-)
-(/usr/local/texlive/2026/texmf-dist/tex/latex/genealogytree/gtrlib.debug.code.t
-ex
-Library (genealogytree): 'gtrlib.debug.code.tex' version '2.3.0'
-(/usr/local/texlive/2026/texmf-dist/tex/latex/tcolorbox/tcbbreakable.code.tex
-Library (tcolorbox): 'tcbbreakable.code.tex' version '6.9.0'
-(/usr/local/texlive/2026/texmf-dist/tex/latex/pdfcol/pdfcol.sty
-Package: pdfcol 2022-09-21 v1.7 Handle new color stacks for pdfTeX (HO)
-
-(/usr/local/texlive/2026/texmf-dist/tex/generic/ltxcmds/ltxcmds.sty
-Package: ltxcmds 2023-12-04 v1.26 LaTeX kernel commands for general use (HO)
-)
-(/usr/local/texlive/2026/texmf-dist/tex/generic/infwarerr/infwarerr.sty
-Package: infwarerr 2019/12/03 v1.5 Providing info/warning/error messages (HO)
-)
-Package pdfcol Info: Interface disabled because of missing PDF mode of pdfTeX.
-)
-Package pdfcol Info: pdfTeX's color stacks are not available.
-\tcb@testbox=\box134
-\tcb@totalupperbox=\box135
-\tcb@totallowerbox=\box136
-))
-(/usr/local/texlive/2026/texmf-dist/tex/latex/genealogytree/gtrlib.templates.co
-de.tex
-Library (genealogytree): 'gtrlib.templates.code.tex' version '2.3.0'
-)
-(/usr/local/texlive/2026/texmf-dist/tex/latex/genealogytree/gtrlib.fanchart.cod
-e.tex
-Library (genealogytree): 'gtrlib.fanchart.code.tex' version '2.3.0'
-)) (./styles/idc.tex)
-(/usr/local/texlive/2026/texmf-dist/tex/latex/stackengine/stackengine.sty
-Package: stackengine 2021/07/22 v4.11\ Stacking text and objects in convenient 
-ways
-
-(/usr/local/texlive/2026/texmf-dist/tex/generic/listofitems/listofitems.sty
-(/usr/local/texlive/2026/texmf-dist/tex/generic/listofitems/listofitems.tex
-\loi_cnt_foreach_nest=\count416
-\loi_nestcnt=\count417
-)
-Package: listofitems 2024/03/09 v1.65 Grab items in lists using user-specified 
-sep char (CT)
-)
-(/usr/local/texlive/2026/texmf-dist/tex/latex/tools/calc.sty
-Package: calc 2025/03/01 v4.3b Infix arithmetic (KKT,FJ)
-\calc@Acount=\count418
-\calc@Bcount=\count419
-\calc@Adimen=\dimen392
-\calc@Bdimen=\dimen393
-\calc@Askip=\skip124
-\calc@Bskip=\skip125
-LaTeX Info: Redefining \setlength on input line 86.
-LaTeX Info: Redefining \addtolength on input line 87.
-\calc@Ccount=\count420
-\calc@Cskip=\skip126
-)
-\c@@stackindex=\count421
-\@boxshift=\skip127
-\stack@tmplength=\skip128
-\temp@stkl=\skip129
-\@stackedboxwidth=\skip130
-\@addedbox=\box137
-\@anchorbox=\box138
-\@insetbox=\box139
-\se@backgroundbox=\box140
-\stackedbox=\box141
-\@centerbox=\box142
-\c@ROWcellindex@=\count422
-)
-(/Users/bon/Documents/latex-books-grand-migration/book-jyutau/out/main.aux)
-\openout1 = `main.aux'.
-
-LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 203.
-LaTeX Font Info:    ... okay on input line 203.
-LaTeX Font Info:    Checking defaults for OMS/cmsy/m/n on input line 203.
-LaTeX Font Info:    ... okay on input line 203.
-LaTeX Font Info:    Checking defaults for OT1/cmr/m/n on input line 203.
-LaTeX Font Info:    ... okay on input line 203.
-LaTeX Font Info:    Checking defaults for T1/cmr/m/n on input line 203.
-LaTeX Font Info:    ... okay on input line 203.
-LaTeX Font Info:    Checking defaults for TS1/cmr/m/n on input line 203.
-LaTeX Font Info:    ... okay on input line 203.
-LaTeX Font Info:    Checking defaults for TU/lmr/m/n on input line 203.
-LaTeX Font Info:    ... okay on input line 203.
-LaTeX Font Info:    Checking defaults for OMX/cmex/m/n on input line 203.
-LaTeX Font Info:    ... okay on input line 203.
-LaTeX Font Info:    Checking defaults for U/cmr/m/n on input line 203.
-LaTeX Font Info:    ... okay on input line 203.
+LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 41.
+LaTeX Font Info:    ... okay on input line 41.
+LaTeX Font Info:    Checking defaults for OMS/cmsy/m/n on input line 41.
+LaTeX Font Info:    ... okay on input line 41.
+LaTeX Font Info:    Checking defaults for OT1/cmr/m/n on input line 41.
+LaTeX Font Info:    ... okay on input line 41.
+LaTeX Font Info:    Checking defaults for T1/cmr/m/n on input line 41.
+LaTeX Font Info:    ... okay on input line 41.
+LaTeX Font Info:    Checking defaults for TS1/cmr/m/n on input line 41.
+LaTeX Font Info:    ... okay on input line 41.
+LaTeX Font Info:    Checking defaults for TU/lmr/m/n on input line 41.
+LaTeX Font Info:    ... okay on input line 41.
+LaTeX Font Info:    Checking defaults for OMX/cmex/m/n on input line 41.
+LaTeX Font Info:    ... okay on input line 41.
+LaTeX Font Info:    Checking defaults for U/cmr/m/n on input line 41.
+LaTeX Font Info:    ... okay on input line 41.
 
 *geometry* driver: auto-detecting
 *geometry* detected driver: xetex
@@ -1684,30 +1533,30 @@ LaTeX Font Info:    ... okay on input line 203.
 * paper: custom
 * layout: <same size as paper>
 * layoutoffset:(h,v)=(0.0pt,0.0pt)
-* modes: twoside 
-* h-part:(L,W,R)=(62.59596pt, 322.3697pt, 36.13512pt)
-* v-part:(T,H,B)=(36.13512pt, 490.24088pt, 71.13188pt)
-* \paperwidth=421.10078pt
-* \paperheight=597.50787pt
-* \textwidth=322.3697pt
-* \textheight=490.24088pt
-* \oddsidemargin=-9.67403pt
-* \evensidemargin=-36.13487pt
-* \topmargin=-90.814pt
-* \headheight=12.0pt
-* \headsep=42.67912pt
-* \topskip=10.0pt
-* \footskip=42.67912pt
-* \marginparwidth=51.0pt
-* \marginparsep=7.0pt
+* modes: 
+* h-part:(L,W,R)=(0.0pt, 939.66658pt, 0.0pt)
+* v-part:(T,H,B)=(0.0pt, 668.4975pt, 0.0pt)
+* \paperwidth=939.66658pt
+* \paperheight=668.4975pt
+* \textwidth=939.66658pt
+* \textheight=668.4975pt
+* \oddsidemargin=-72.26999pt
+* \evensidemargin=-72.26999pt
+* \topmargin=-72.26999pt
+* \headheight=0.0pt
+* \headsep=0.0pt
+* \topskip=11.0pt
+* \footskip=0.0pt
+* \marginparwidth=59.0pt
+* \marginparsep=10.0pt
 * \columnsep=10.0pt
-* \skip\footins=9.0pt plus 4.0pt minus 2.0pt
+* \skip\footins=10.0pt plus 4.0pt minus 2.0pt
 * \hoffset=0.0pt
 * \voffset=0.0pt
 * \mag=1000
 * \@twocolumnfalse
-* \@twosidetrue
-* \@mparswitchtrue
+* \@twosidefalse
+* \@mparswitchfalse
 * \@reversemarginfalse
 * (1in=72.27pt=25.4mm, 1cm=28.453pt)
 
@@ -1718,242 +1567,105 @@ Package fontspec Info:
 
 \symlegacymaths=\mathgroup6
 LaTeX Font Info:    Overwriting symbol font `legacymaths' in version `bold'
-(Font)                  OT1/cmr/m/n --> OT1/cmr/bx/n on input line 203.
-LaTeX Font Info:    Redeclaring math accent \acute on input line 203.
-LaTeX Font Info:    Redeclaring math accent \grave on input line 203.
-LaTeX Font Info:    Redeclaring math accent \ddot on input line 203.
-LaTeX Font Info:    Redeclaring math accent \tilde on input line 203.
-LaTeX Font Info:    Redeclaring math accent \bar on input line 203.
-LaTeX Font Info:    Redeclaring math accent \breve on input line 203.
-LaTeX Font Info:    Redeclaring math accent \check on input line 203.
-LaTeX Font Info:    Redeclaring math accent \hat on input line 203.
-LaTeX Font Info:    Redeclaring math accent \dot on input line 203.
-LaTeX Font Info:    Redeclaring math accent \mathring on input line 203.
-LaTeX Font Info:    Redeclaring math symbol \Gamma on input line 203.
-LaTeX Font Info:    Redeclaring math symbol \Delta on input line 203.
-LaTeX Font Info:    Redeclaring math symbol \Theta on input line 203.
-LaTeX Font Info:    Redeclaring math symbol \Lambda on input line 203.
-LaTeX Font Info:    Redeclaring math symbol \Xi on input line 203.
-LaTeX Font Info:    Redeclaring math symbol \Pi on input line 203.
-LaTeX Font Info:    Redeclaring math symbol \Sigma on input line 203.
-LaTeX Font Info:    Redeclaring math symbol \Upsilon on input line 203.
-LaTeX Font Info:    Redeclaring math symbol \Phi on input line 203.
-LaTeX Font Info:    Redeclaring math symbol \Psi on input line 203.
-LaTeX Font Info:    Redeclaring math symbol \Omega on input line 203.
-LaTeX Font Info:    Redeclaring math symbol \mathdollar on input line 203.
-LaTeX Font Info:    Redeclaring symbol font `operators' on input line 203.
+(Font)                  OT1/cmr/m/n --> OT1/cmr/bx/n on input line 41.
+LaTeX Font Info:    Redeclaring math accent \acute on input line 41.
+LaTeX Font Info:    Redeclaring math accent \grave on input line 41.
+LaTeX Font Info:    Redeclaring math accent \ddot on input line 41.
+LaTeX Font Info:    Redeclaring math accent \tilde on input line 41.
+LaTeX Font Info:    Redeclaring math accent \bar on input line 41.
+LaTeX Font Info:    Redeclaring math accent \breve on input line 41.
+LaTeX Font Info:    Redeclaring math accent \check on input line 41.
+LaTeX Font Info:    Redeclaring math accent \hat on input line 41.
+LaTeX Font Info:    Redeclaring math accent \dot on input line 41.
+LaTeX Font Info:    Redeclaring math accent \mathring on input line 41.
+LaTeX Font Info:    Redeclaring math symbol \Gamma on input line 41.
+LaTeX Font Info:    Redeclaring math symbol \Delta on input line 41.
+LaTeX Font Info:    Redeclaring math symbol \Theta on input line 41.
+LaTeX Font Info:    Redeclaring math symbol \Lambda on input line 41.
+LaTeX Font Info:    Redeclaring math symbol \Xi on input line 41.
+LaTeX Font Info:    Redeclaring math symbol \Pi on input line 41.
+LaTeX Font Info:    Redeclaring math symbol \Sigma on input line 41.
+LaTeX Font Info:    Redeclaring math symbol \Upsilon on input line 41.
+LaTeX Font Info:    Redeclaring math symbol \Phi on input line 41.
+LaTeX Font Info:    Redeclaring math symbol \Psi on input line 41.
+LaTeX Font Info:    Redeclaring math symbol \Omega on input line 41.
+LaTeX Font Info:    Redeclaring math symbol \mathdollar on input line 41.
+LaTeX Font Info:    Redeclaring symbol font `operators' on input line 41.
 LaTeX Font Info:    Encoding `OT1' has changed to `TU' for symbol font
-(Font)              `operators' in the math version `normal' on input line 203.
-
+(Font)              `operators' in the math version `normal' on input line 41.
 LaTeX Font Info:    Overwriting symbol font `operators' in version `normal'
-(Font)                  OT1/cmr/m/n --> TU/lmr/m/n on input line 203.
+(Font)                  OT1/cmr/m/n --> TU/SourceSerif4(0)/m/n on input line 41
+.
 LaTeX Font Info:    Encoding `OT1' has changed to `TU' for symbol font
-(Font)              `operators' in the math version `bold' on input line 203.
+(Font)              `operators' in the math version `bold' on input line 41.
 LaTeX Font Info:    Overwriting symbol font `operators' in version `bold'
-(Font)                  OT1/cmr/bx/n --> TU/lmr/m/n on input line 203.
+(Font)                  OT1/cmr/bx/n --> TU/SourceSerif4(0)/m/n on input line 4
+1.
 LaTeX Font Info:    Overwriting symbol font `operators' in version `normal'
-(Font)                  TU/lmr/m/n --> TU/lmr/m/n on input line 203.
+(Font)                  TU/SourceSerif4(0)/m/n --> TU/SourceSerif4(0)/m/n on in
+put line 41.
 LaTeX Font Info:    Overwriting math alphabet `\mathit' in version `normal'
-(Font)                  OT1/cmr/m/it --> TU/lmr/m/it on input line 203.
+(Font)                  OT1/cmr/m/it --> TU/SourceSerif4(0)/m/it on input line 
+41.
 LaTeX Font Info:    Overwriting math alphabet `\mathbf' in version `normal'
-(Font)                  OT1/cmr/bx/n --> TU/lmr/b/n on input line 203.
+(Font)                  OT1/cmr/bx/n --> TU/SourceSerif4(0)/b/n on input line 4
+1.
 LaTeX Font Info:    Overwriting math alphabet `\mathsf' in version `normal'
-(Font)                  OT1/cmss/m/n --> TU/lmss/m/n on input line 203.
+(Font)                  OT1/cmss/m/n --> TU/texgyreheros(0)/m/n on input line 4
+1.
 LaTeX Font Info:    Overwriting math alphabet `\mathtt' in version `normal'
-(Font)                  OT1/cmtt/m/n --> TU/lmtt/m/n on input line 203.
+(Font)                  OT1/cmtt/m/n --> TU/texgyrecursor(0)/m/n on input line 
+41.
 LaTeX Font Info:    Overwriting symbol font `operators' in version `bold'
-(Font)                  TU/lmr/m/n --> TU/lmr/b/n on input line 203.
+(Font)                  TU/SourceSerif4(0)/m/n --> TU/SourceSerif4(0)/b/n on in
+put line 41.
 LaTeX Font Info:    Overwriting math alphabet `\mathit' in version `bold'
-(Font)                  OT1/cmr/bx/it --> TU/lmr/b/it on input line 203.
+(Font)                  OT1/cmr/bx/it --> TU/SourceSerif4(0)/b/it on input line
+ 41.
 LaTeX Font Info:    Overwriting math alphabet `\mathsf' in version `bold'
-(Font)                  OT1/cmss/bx/n --> TU/lmss/b/n on input line 203.
+(Font)                  OT1/cmss/bx/n --> TU/texgyreheros(0)/b/n on input line 
+41.
 LaTeX Font Info:    Overwriting math alphabet `\mathtt' in version `bold'
-(Font)                  OT1/cmtt/m/n --> TU/lmtt/b/n on input line 203.
-\c@lstlisting=\count423
+(Font)                  OT1/cmtt/m/n --> TU/texgyrecursor(0)/b/n on input line 
+41.
+LaTeX Info: Redefining \microtypecontext on input line 41.
+Package microtype Info: Applying patch `item' on input line 41.
+Package microtype Info: Applying patch `toc' on input line 41.
+Package microtype Info: Applying patch `eqnum' on input line 41.
+Package microtype Info: Applying patch `footnote' on input line 41.
+Package microtype Info: Applying patch `verbatim' on input line 41.
+LaTeX Info: Redefining \microtypesetup on input line 41.
+Package microtype Info: Character protrusion enabled (level 2).
+Package microtype Info: Using default protrusion set `alltext'.
+Package microtype Info: No adjustment of tracking.
+Package microtype Info: No adjustment of spacing.
+Package microtype Info: No adjustment of kerning.
+Package microtype Info: Loading generic protrusion settings for font family
+(microtype)             `SourceSerif4' (encoding: TU).
+(microtype)             For optimal results, create family-specific settings.
+(microtype)             See the microtype manual for details.
+File: ../pics/kowloon-publishing-logo.jpg Graphic file (type bmp)
+<../pics/kowloon-publishing-logo.jpg>
 
 LaTeX Font Warning: Font shape `TU/BabelStoneHan(0)/b/n' undefined
-(Font)              using `TU/BabelStoneHan(0)/m/n' instead on input line 211.
+(Font)              using `TU/BabelStoneHan(0)/m/n' instead on input line 55.
 
-(/Users/bon/Documents/latex-books-grand-migration/book-jyutau/out/main.toc
+LaTeX Font Info:    Font shape `TU/texgyreheros(0)/m/n' will be
+(Font)              scaled to size 7.25195pt on input line 57.
+Package microtype Info: Loading generic protrusion settings for font family
+(microtype)             `texgyreheros' (encoding: TU).
+(microtype)             For optimal results, create family-specific settings.
+(microtype)             See the microtype manual for details.
+Package microtype Info: Loading generic protrusion settings for font family
+(microtype)             `JyutcitziJohabPMingLiU' (encoding: TU).
+(microtype)             For optimal results, create family-specific settings.
+(microtype)             See the microtype manual for details.
+[1
 
-LaTeX Font Warning: Font shape `TU/JyutcitziJohabPMingLiU(0)/b/n' undefined
-(Font)              using `TU/JyutcitziJohabPMingLiU(0)/m/n' instead on input l
-ine 1.
-
-LaTeX Font Info:    Trying to load font information for U+msa on input line 1.
-(/usr/local/texlive/2026/texmf-dist/tex/latex/amsfonts/umsa.fd
-File: umsa.fd 2013/01/14 v3.01 AMS symbols A
-)
-LaTeX Font Info:    Trying to load font information for U+msb on input line 1.
-
-(/usr/local/texlive/2026/texmf-dist/tex/latex/amsfonts/umsb.fd
-File: umsb.fd 2013/01/14 v3.01 AMS symbols B
-))
-\tf@toc=\write5
-\openout5 = `main.toc'.
-
- [1
-
-]
-Chapter 1.
-
-Overfull \hbox (0.76302pt too wide) in paragraph at lines 256--256
- []\TU/lmr/m/n/10 aang 
- []
-
-
-Overfull \hbox (1.04301pt too wide) in paragraph at lines 256--256
- []\TU/lmr/m/n/10 /yu/ 
- []
-
-
-Overfull \hbox (0.76302pt too wide) in paragraph at lines 256--256
- []\TU/lmr/m/n/10 aang 
- []
-
-
-Overfull \hbox (1.04301pt too wide) in paragraph at lines 256--256
- []\TU/lmr/m/n/10 /yu/ 
- []
-
-
-Underfull \vbox (badness 10000) has occurred while \output is active []
-
- [2
-
-]
-Underfull \vbox (badness 10000) has occurred while \output is active []
-
- [3]
-[4]
-Missing character: There is no   (U+2003) in font Jyutcitzi Johab PMingLiU Regu
-lar/OT:script=DFLT;language=dflt;+ccmp,+liga,+rlig;!
-Missing character: There is no 󱌶 (U+F1336) in font Jyutcitzi Johab PMingLiU Reg
-ular/OT:script=DFLT;language=dflt;+ccmp,+liga,+rlig;!
-
-Underfull \vbox (badness 10000) has occurred while \output is active []
-
- [5]
-Underfull \vbox (badness 10000) has occurred while \output is active []
-
- [6]
-Missing character: There is no 󱌶 (U+F1336) in font Jyutcitzi Johab PMingLiU Reg
-ular/OT:script=DFLT;language=dflt;+ccmp,+liga,+rlig;!
-Missing character: There is no 󱌶 (U+F1336) in font Jyutcitzi Johab PMingLiU Reg
-ular/OT:script=DFLT;language=dflt;+ccmp,+liga,+rlig;!
-Missing character: There is no 󱌶 (U+F1336) in font Jyutcitzi Johab PMingLiU Reg
-ular/OT:script=DFLT;language=dflt;+ccmp,+liga,+rlig;!
-
-Underfull \vbox (badness 10000) has occurred while \output is active []
-
- [7]
-Missing character: There is no 󱌶 (U+F1336) in font Jyutcitzi Johab PMingLiU Reg
-ular/OT:script=DFLT;language=dflt;+ccmp,+liga,+rlig;!
-Missing character: There is no 󱌶 (U+F1336) in font Jyutcitzi Johab PMingLiU Reg
-ular/OT:script=DFLT;language=dflt;+ccmp,+liga,+rlig;!
-Missing character: There is no 󱌶 (U+F1336) in font Jyutcitzi Johab PMingLiU Reg
-ular/OT:script=DFLT;language=dflt;+ccmp,+liga,+rlig;!
-
-Underfull \vbox (badness 10000) has occurred while \output is active []
-
- [8]
-Underfull \vbox (badness 10000) has occurred while \output is active []
-
- [9]
-Underfull \vbox (badness 10000) has occurred while \output is active []
-
- [10]
-Underfull \vbox (badness 10000) has occurred while \output is active []
-
- [11]
-Missing character: There is no 󱌶 (U+F1336) in font Jyutcitzi Johab PMingLiU Reg
-ular/OT:script=DFLT;language=dflt;+ccmp,+liga,+rlig;!
-
-Underfull \vbox (badness 10000) has occurred while \output is active []
-
- [12]
-Underfull \vbox (badness 10000) has occurred while \output is active []
-
- [13]
-Underfull \vbox (badness 10000) has occurred while \output is active []
-
- [14]
-Underfull \vbox (badness 10000) has occurred while \output is active []
-
- [15]
-Underfull \vbox (badness 10000) has occurred while \output is active []
-
- [16]
-Missing character: There is no 󱌶 (U+F1336) in font Jyutcitzi Johab PMingLiU Reg
-ular/OT:script=DFLT;language=dflt;+ccmp,+liga,+rlig;!
-
-Underfull \vbox (badness 10000) has occurred while \output is active []
-
- [17]
-Missing character: There is no 󱌶 (U+F1336) in font Jyutcitzi Johab PMingLiU Reg
-ular/OT:script=DFLT;language=dflt;+ccmp,+liga,+rlig;!
-
-Underfull \vbox (badness 10000) has occurred while \output is active []
-
- [18]
-Underfull \vbox (badness 10000) has occurred while \output is active []
-
- [19]
-Underfull \vbox (badness 10000) has occurred while \output is active []
-
- [20]
-Underfull \vbox (badness 10000) has occurred while \output is active []
-
- [21]
-Underfull \vbox (badness 10000) has occurred while \output is active []
-
- [22]
-Missing character: There is no 󱌶 (U+F1336) in font Jyutcitzi Johab PMingLiU Reg
-ular/OT:script=DFLT;language=dflt;+ccmp,+liga,+rlig;!
-Missing character: There is no 󱌶 (U+F1336) in font Jyutcitzi Johab PMingLiU Reg
-ular/OT:script=DFLT;language=dflt;+ccmp,+liga,+rlig;!
-Missing character: There is no 󱌶 (U+F1336) in font Jyutcitzi Johab PMingLiU Reg
-ular/OT:script=DFLT;language=dflt;+ccmp,+liga,+rlig;!
-Missing character: There is no 󱌶 (U+F1336) in font Jyutcitzi Johab PMingLiU Reg
-ular/OT:script=DFLT;language=dflt;+ccmp,+liga,+rlig;!
-
-Underfull \vbox (badness 10000) has occurred while \output is active []
-
- [23]
-Underfull \vbox (badness 10000) has occurred while \output is active []
-
- [24]
-Underfull \vbox (badness 10000) has occurred while \output is active []
-
- [25]
-Underfull \vbox (badness 10000) has occurred while \output is active []
-
- [26]
-Underfull \vbox (badness 10000) has occurred while \output is active []
-
- [27]
-Underfull \vbox (badness 10000) has occurred while \output is active []
-
- [28]
-Underfull \vbox (badness 10000) has occurred while \output is active []
-
- [29]
-Underfull \vbox (badness 10000) has occurred while \output is active []
-
- [30]
-Missing character: There is no 󱌶 (U+F1336) in font Jyutcitzi Johab PMingLiU Reg
-ular/OT:script=DFLT;language=dflt;+ccmp,+liga,+rlig;!
-Missing character: There is no 󱌶 (U+F1336) in font Jyutcitzi Johab PMingLiU Reg
-ular/OT:script=DFLT;language=dflt;+ccmp,+liga,+rlig;!
-(/usr/local/texlive/2026/texmf-dist/tex/latex/tools/.tex File ignored)
-Underfull \vbox (badness 10000) has occurred while \output is active []
-
- [31]
-[32] (/Users/bon/Documents/latex-books-grand-migration/book-jyutau/out/main.aux
-)
+] (out/cover.aux)
  ***********
 LaTeX2e <2025-11-01>
-L3 programming layer <2022/08/05>
+L3 programming layer <2022/07/14>
  ***********
 
 
@@ -1961,13 +1673,12 @@ LaTeX Font Warning: Some font shapes were not available, defaults substituted.
 
  ) 
 Here is how much of TeX's memory you used:
- 33121 strings out of 468168
- 791725 string characters out of 5432815
- 1488412 words of memory out of 5000000
- 61270 multiletter control sequences out of 15000+600000
- 635229 words of font info for 107 fonts, out of 8000000 for 9000
+ 23960 strings out of 468168
+ 555565 string characters out of 5432815
+ 1306791 words of memory out of 5000000
+ 52225 multiletter control sequences out of 15000+600000
+ 629923 words of font info for 112 fonts, out of 8000000 for 9000
  1348 hyphenation exceptions out of 8191
- 116i,20n,124p,2722b,1488s stack positions out of 10000i,1000n,20000p,200000b,200000s
+ 99i,5n,127p,1002b,663s stack positions out of 10000i,1000n,20000p,200000b,200000s
 
-Output written on /Users/bon/Documents/latex-books-grand-migration/book-jyutau/
-out/main.pdf (32 pages).
+Output written on out/cover.pdf (1 page).

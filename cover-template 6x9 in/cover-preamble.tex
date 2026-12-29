@@ -1,0 +1,34 @@
+% -----------------------------------------------------------------------------
+% Cover preamble: imports shared fonts/ruby/jyutcitzi. No \documentclass.
+% Include this from outer-cover-template.tex (after ctex). Main book uses preamble/main.tex.
+% -----------------------------------------------------------------------------
+
+\usepackage{ctex}
+% Jyutcitzi Johab faces.
+\IfFileExists{../latex-jyutcitzi/load.tex}{%
+  \input{../latex-jyutcitzi/load.tex}%
+}{%
+  \IfFileExists{../../latex-jyutcitzi/load.tex}{%
+    \input{../../latex-jyutcitzi/load.tex}%
+  }{%
+    \IfFileExists{../../../latex-jyutcitzi/load.tex}{%
+      \input{../../../latex-jyutcitzi/load.tex}%
+    }{%
+      \input{../../../../latex-jyutcitzi/load.tex}%
+    }%
+  }%
+}
+% Shared preamble (fonts, \jcz, \ruby, CJK). Path works from template dir or project root.
+\IfFileExists{../preamble/fonts-and-ruby.tex}{%
+  \input{../preamble/fonts-and-ruby.tex}%
+}{%
+  \input{preamble/fonts-and-ruby.tex}%
+}
+% Ideographic stacking (\jtb, \jlr, \jin, etc.) — same as main book
+\IfFileExists{../submodules/latex-ideographic-description-character/styles/katakana-stacking.tex}{%
+  \input{../submodules/latex-ideographic-description-character/styles/katakana-stacking.tex}%
+}{%
+  \input{submodules/latex-ideographic-description-character/styles/katakana-stacking.tex}%
+}
+% Cover: ruby readings in Jyutcitzi so PUA displays
+\renewcommand{\ruby}[2]{\origRuby{#1}{\jcz{\rubyfont #2}}}

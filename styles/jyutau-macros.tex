@@ -1,0 +1,83 @@
+% Song layout: Cantonese on the left, Clementi's English on the right.
+
+\newcommand{\jyutausongheading}[1]{%
+  \section{#1}%
+}
+
+\newcommand{\jyutaupartheading}[1]{%
+  \subsection{#1}%
+}
+
+\newenvironment{jyutauverse}{%
+  \par\begingroup
+  \setlength{\parskip}{0.55em}%
+  \setlength{\parindent}{0pt}%
+  \raggedright
+}{%
+  \par\endgroup
+}
+
+\newcommand{\clementititle}[1]{%
+  \par\medskip
+  {\itshape #1\par}%
+  \medskip
+}
+
+\newenvironment{clementiverse}{%
+  \par\begingroup
+  \setlength{\parskip}{0.28em}%
+  \setlength{\parindent}{0pt}%
+  \raggedright
+  \normalsize
+}{%
+  \par\endgroup
+}
+
+\newenvironment{clementiprose}{%
+  \par\begingroup
+  \setlength{\parskip}{0.4em}%
+  \setlength{\parindent}{1.5em}%
+}{%
+  \par\endgroup
+}
+
+\newcommand{\clementinoteheading}[1]{%
+  \subsection*{#1}%
+  \addcontentsline{toc}{subsection}{#1}%
+}
+
+% Two-column song rows. A5 text width is narrow, so Chinese and ruby
+% are set a little smaller than the 12pt body.
+\newlength{\jyutaucol}
+\setlength{\LTleft}{0pt}
+\setlength{\LTright}{0pt}
+
+\newcommand{\jyutauzhcell}[1]{%
+  \begingroup
+  \fontsize{10}{16}\selectfont
+  \renewcommand{\rubyfont}{\fontsize{6}{8}\selectfont}%
+  \raggedright
+  #1%
+  \endgroup
+}
+
+\newcommand{\jyutauencell}[1]{%
+  \begingroup
+  \fontsize{10}{13}\selectfont
+  \raggedright
+  #1%
+  \endgroup
+}
+
+\newenvironment{jyutaupair}{%
+  \par\nopagebreak
+  \setlength{\parskip}{0pt}%
+  \setlength{\jyutaucol}{0.47\textwidth}%
+  \begin{longtable}{@{}>{\raggedright\arraybackslash}p{\jyutaucol}@{\hspace{0.06\textwidth}}>{\raggedright\arraybackslash}p{\jyutaucol}@{}}%
+}{%
+  \end{longtable}%
+}
+
+\newcommand{\jyutaupairrow}[2]{%
+  \jyutauzhcell{#1} & \jyutauencell{#2} \\[0.55em]
+}
